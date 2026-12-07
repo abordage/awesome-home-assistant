@@ -446,6 +446,7 @@ categories:
       - name: Frameworks
         repos:
           - url: https://github.com/aaliankhan/mushroom-strategy
+            description: "strategy to automatically generate a dashboard"
           - url: https://github.com/clooos/bubble-card
             description: "Bubble Card is a minimalist and customizable card collection"
           - url: https://github.com/custom-cards/button-card
@@ -575,6 +576,7 @@ categories:
           - url: https://github.com/benct/lovelace-multiple-entity-row
             description: "Show multiple entity states and attributes"
           - url: https://github.com/ciotlosm/custom-lovelace
+            description: "Thermostat card with a round and black feel"
           - url: https://github.com/custom-cards/secondaryinfo-entity-row
           - url: https://github.com/custom-cards/slider-button-card
           - url: https://github.com/dooz127/swipe-glance-card
@@ -935,6 +937,7 @@ categories:
           - url: https://github.com/dahlb/ha_kia_hyundai
           - url: https://github.com/epenet/hassrenaultze
           - url: https://github.com/fondberg/easee_hass
+            description: "Easee EV charger integration"
           - url: https://github.com/gndean/home-assistant-hypervolt-charger
             description: "integration for Hypervolt EV charger"
           - url: https://github.com/hyundai-kia-connect/kia_uvo
@@ -1087,6 +1090,7 @@ categories:
             description: "Inter RAO personal account integration"
           - url: https://github.com/alryaz/hass-moscow-pgu
           - url: https://github.com/alryaz/hass-pik-intercom
+            description: "PIK intercom"
           - url: https://github.com/alryaz/hass-tns-energo
           - url: https://github.com/amaximus/anniversary
           - url: https://github.com/amaximus/bkk_stop
@@ -1678,6 +1682,7 @@ categories:
           - url: https://github.com/alexdelprete/ha-abb-powerone-pvi-sunspec
             description: "ABB, Power-One, and FIMER SunSpec inverters"
           - url: https://github.com/aohzan/hass-prixcarburant
+            description: "Fuel prices at stations in France"
           - url: https://github.com/asantaga/lightwaverf_ha_energysensor
             description: "Sensor for the LightwaveRF energy monitor"
           - url: https://github.com/atymic/project_three_zero_ha
@@ -1834,6 +1839,7 @@ categories:
           - url: https://github.com/danielrosehill/zmanim-shabbat-ha-integration
             description: "Zmanim and Shabbat times"
           - url: https://github.com/droso-hass/idfm
+            description: "Ile-de-France transit"
           - url: https://github.com/elahd/ha-nyc311
           - url: https://github.com/fermartv/emt_madrid
             description: "Custom sensor to have the arrival time of the EMT Madrid buses"
@@ -1971,6 +1977,7 @@ categories:
             description: "feed recently added tv shows and movies to the \"Upcoming"
           - url: https://github.com/burnnat/media_player.screenly
           - url: https://github.com/custom-components/alexa_media_player
+            description: "allow control of Amazon Alexa devices"
           - url: https://github.com/custom-components/media_player.braviatv_psk
           - url: https://github.com/custom-components/sensor.trakt
           - url: https://github.com/dext0r/yandex_smart_home
