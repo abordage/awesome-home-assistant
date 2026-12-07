@@ -13,6 +13,9 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 
 **Daily process:** Merge community PRs -> Scan repos -> Filter stale projects -> Recalculate scores -> Rebuild list
 
+<details>
+<summary>Contents</summary>
+
 - [Add-ons](#add-ons)
 - [AppDaemon](#appdaemon)
   - [Lighting](#appdaemon--lighting)
@@ -82,6 +85,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - [Tools](#tools)
 - [Voice](#voice)
 
+
+</details>
 
 ## Add-ons
 
