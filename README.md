@@ -1028,18 +1028,18 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - [syssi/nextbike](https://github.com/syssi/nextbike) — Nextbike integration for Home Assistant ☆`26`
 - [sergeylysov/sst_cloud](https://github.com/sergeylysov/sst_cloud) — Unofficial SST Cloud integration for Home Assistant ☆`34`
 - [gregoryduckworth/GoogleGeocode-HASS](https://github.com/gregoryduckworth/GoogleGeocode-HASS) — Google Location for HASS using the Google Geocode ☆`23`
-- [Pouzor/freebox_player](https://github.com/Pouzor/freebox_player) — enable to remote Freebox Player ☆`22`
 - [dave-code-ruiz/uhomeuponor](https://github.com/dave-code-ruiz/uhomeuponor) — connect with Uhome Uponor Smatrix App ☆`26`
 - [ptimatth/GeorideHA](https://github.com/ptimatth/GeorideHA) — GeoRide integration for Home Assistant ☆`25`
 - [GuilleGF/hassio-ovh](https://github.com/GuilleGF/hassio-ovh) — OVH DynHost Updater Component ☆`23`
+- [Pouzor/freebox_player](https://github.com/Pouzor/freebox_player) — enable to remote Freebox Player ☆`22`
 - [plamish/xcomfort](https://github.com/plamish/xcomfort) — Eaton xComfort SHC integration for Home Assistant ☆`26`
 - [HCookie/Webhook-Service-home-assistant](https://github.com/HCookie/Webhook-Service-home-assistant) — Add a Webhook service to HomeAssistant. ☆`25`
 - [tefinger/hass-brematic](https://github.com/tefinger/hass-brematic) — Custom component for Home Assistant to support Brematic devices ☆`20`
 - [greghesp/ha-evonic](https://github.com/greghesp/ha-evonic) — Unofficial Evonic Fire integration for Home Assistant ☆`20`
 - [LaggAt/ha-jokes](https://github.com/LaggAt/ha-jokes) — Home Assistant Sensor providing a random joke every minute. ☆`23`
 - [lociii/homeassistant-csgo](https://github.com/lociii/homeassistant-csgo) — CS:GO gamestate reporting to Home Assistant ☆`22`
-- [toreamun/victorsmartkill-homeassistant](https://github.com/toreamun/victorsmartkill-homeassistant) — integration for Victor Smart-Kill WI-FI ☆`22`
 - [HrGaertner/HA-vent-optimization](https://github.com/HrGaertner/HA-vent-optimization) — integration for minimizing heat loss through ☆`18`
+- [toreamun/victorsmartkill-homeassistant](https://github.com/toreamun/victorsmartkill-homeassistant) — integration for Victor Smart-Kill WI-FI ☆`22`
 - [JurajNyiri/HomeAssistant-qBitTorrentAlternativeSpeed](https://github.com/JurajNyiri/HomeAssistant-qBitTorrentAlternativeSpeed) — Adds ability to switch alternative ☆`16`
 - [NickM-27/swatch-hass-integration](https://github.com/NickM-27/swatch-hass-integration) — Integration For Swatch: Color detection in images ☆`16`
 - [lindell/home-assistant-tv4-play](https://github.com/lindell/home-assistant-tv4-play) — Play videos from the Swedish channel 4 ☆`20`
