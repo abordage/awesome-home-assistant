@@ -85,8 +85,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - [Tools](#tools)
 - [Voice](#voice)
 
-
 </details>
+
 
 ## Add-ons
 
