@@ -29,7 +29,9 @@ categories:
       - url: https://github.com/home-assistant/apps
       - url: https://github.com/home-assistant/hassio-addons
       - url: https://github.com/homeassistant-apps/app-cloudflared
+        description: "Remote access without opening ports"
       - url: https://github.com/music-assistant/home-assistant-addon
+        description: "Music Assistant add-on"
       - url: https://github.com/zigbee2mqtt/hassio-zigbee2mqtt
   - name: AppDaemon
     subcategories:
@@ -117,6 +119,7 @@ categories:
           - url: https://github.com/EPMatt/awesome-ha-blueprints
             description: "curated collection of automation blueprints."
           - url: https://github.com/hvorragend/ha-blueprints
+            description: "Blueprint that automates window covers"
       - name: Runtimes
         repos:
           - url: https://github.com/custom-components/pyscript
@@ -136,10 +139,13 @@ categories:
   - name: Clients
     repos:
       - url: https://github.com/cgiesche/streamdeck-homeassistant
+        description: "Control devices from a Stream Deck"
       - url: https://github.com/home-assistant/android
       - url: https://github.com/home-assistant/ios
       - url: https://github.com/jxlarrea/kiosk-satellite
+        description: "Turns an Android device into a kiosk"
       - url: https://github.com/leukipp/touchkio
+        description: "Touch panel kiosk for a Linux device"
       - url: https://github.com/msp1974/viewassist_companion_app
         description: "Android app and integration to support the View"
       - url: https://github.com/piotrmachowski/home-assistant-taskbar-menu
@@ -291,6 +297,7 @@ categories:
           - url: https://github.com/r-renato/ha-card-waze-travel-time
           - url: https://github.com/rccoleman/lovelace-lamarzocco-config-card
           - url: https://github.com/reikanysora/helios
+            description: "Energy card drawn in 2.5D"
           - url: https://github.com/rejuvenate/lovelace-horizon-card
             description: "Sun Card successor: Visualize the position of the Sun"
           - url: https://github.com/rgc99/irrigation-unlimited-card
@@ -410,6 +417,7 @@ categories:
           - url: https://github.com/clooos/bubble-card
             description: "Bubble Card is a minimalist and customizable card collection"
           - url: https://github.com/clooos/home-assistant-mobile-first
+            description: "Minimal mobile-first dashboard"
           - url: https://github.com/custom-cards/button-card
           - url: https://github.com/custom-cards/check-button-card
           - url: https://github.com/digilive/mushroom-strategy
@@ -420,11 +428,14 @@ categories:
             description: "Control devices by mapping them onto an SVG"
           - url: https://github.com/gerardag/person-entity-card
           - url: https://github.com/matt8707/ha-fusion
+            description: "Modern, fast custom dashboard"
           - url: https://github.com/phischdev/lovelace-mushroom-better-sliders
           - url: https://github.com/piitaya/lovelace-mushroom
           - url: https://github.com/therealsimon42/simon42-dashboard-strategy
+            description: "Builds dashboards from your areas"
           - url: https://github.com/ui-lovelace-minimalist/ui
           - url: https://github.com/willsanderson/hemma
+            description: "Dashboard edited in a graphical UI"
       - name: Icons
         repos:
           - url: https://github.com/benct/lovelace-battery-entity-row
@@ -449,6 +460,7 @@ categories:
           - url: https://github.com/j-a-n/lovelace-wallpanel
             description: "Wall panel mode and photo screensaver for your Dashboards"
           - url: https://github.com/knoop7/ava-pro
+            description: "Voice-first kiosk for Android"
           - url: https://github.com/nemesisre/kiosk-mode
           - url: https://github.com/shreyas-r/lovelace-wallpanel-screensaver
       - name: Layout
@@ -467,6 +479,7 @@ categories:
           - url: https://github.com/gadgetchnnel/lovelace-header-cards
           - url: https://github.com/javawizard/ha-navbar-position
           - url: https://github.com/joseluis9595/lovelace-navbar-card
+            description: "Bottom nav on phones, side nav on desktop"
           - url: https://github.com/kinghat/tabbed-card
             description: "utilizes tabs to segregate individual cards."
           - url: https://github.com/maykar/compact-custom-header
@@ -511,8 +524,10 @@ categories:
             description: "Amap map card, a remake of the official map card"
           - url: https://github.com/hypfer/lovelace-valetudo-map-card
           - url: https://github.com/mastershort/neonplan3d
+            description: "3D floor plan you draw and control"
           - url: https://github.com/nathan-gs/ha-map-card
           - url: https://github.com/nicosandller/easy-floorplan
+            description: "Floorplan card with a drag-and-drop editor"
           - url: https://github.com/piotrmachowski/lovelace-xiaomi-vacuum-map-card
             description: "Controls map-based robot vacuums"
           - url: https://github.com/pkozul/ha-floorplan
@@ -589,6 +604,7 @@ categories:
           - url: https://github.com/3ative/3ative-blue-theme
           - url: https://github.com/78wesley/home-assistant-darkish-theme
           - url: https://github.com/acosta290/fluvy
+            description: "Theme and cards in light and dark palettes"
           - url: https://github.com/affekopp/dark_teal
           - url: https://github.com/affekopp/noctis
           - url: https://github.com/am80l/sundown
@@ -721,6 +737,7 @@ categories:
           - url: https://github.com/barrenechea/esphome-config-files
           - url: https://github.com/dmamontov/esphome-blekeyboard
           - url: https://github.com/esphome/bluetooth-proxies
+            description: "Tested devices that proxy Bluetooth"
       - name: Components
         repos:
           - url: https://github.com/dzikus/esphome-fiido-bms
@@ -741,6 +758,7 @@ categories:
           - url: https://github.com/emporia-vue-local/esphome
             description: "ESPHome to add support for the Emporia Vue 2 energy monitor"
           - url: https://github.com/fabian-schmidt/esphome-victron_ble
+            description: "Read Victron devices over Bluetooth"
           - url: https://github.com/kindr007/victronmppt-esphome
           - url: https://github.com/latonita/esphome-dlms-cosem
             description: "Supports DLMS/Cosem IEC IEC 62056-21 Mode E (Hdlc), session"
@@ -823,13 +841,16 @@ categories:
           - url: https://github.com/erditech/erdi-lrf-home-assistant
             description: "ESPHome component + integration for UART laser"
           - url: https://github.com/francescopace/espectre
+            description: "Wi-Fi motion sensing for ESP32"
           - url: https://github.com/krbaker/esphome-radsens
           - url: https://github.com/syssi/esphome-jbd-bms
+            description: "Monitor a JBD battery system over UART or BLE"
   - name: Example configurations
     repos:
       - url: https://github.com/arsaboo/homeassistant-config
         description: "Personal configuration"
       - url: https://github.com/basnijholt/home-assistant-config
+        description: "Personal config with documented automations"
       - url: https://github.com/ccostan/home-assistantconfig
         description: "Working configuration from Carlo Costanzo and the Bear"
       - url: https://github.com/daniele-athome/hass-config
@@ -865,10 +886,12 @@ categories:
       - name: Appliances
         repos:
           - url: https://github.com/3dg1luk43/ha_washdata
+            description: "Detects appliance cycles from a smart plug"
           - url: https://github.com/adamoutler/anycubic-homeassistant
           - url: https://github.com/andre0512/hon
           - url: https://github.com/astrandb/miele
           - url: https://github.com/banto6/haier
+            description: "Haier smart home appliances"
           - url: https://github.com/ekutner/home-connect-hass
             description: "Alternative (and improved) Home Connect integration"
           - url: https://github.com/elahd/ha-cyclepay
@@ -879,6 +902,7 @@ categories:
             description: "Get the status from your Electrolux devices connected"
           - url: https://github.com/mauro-midolo/homeassistant_electrolux_status
           - url: https://github.com/mbillow/localthings
+            description: "Control Samsung appliances on the local network"
           - url: https://github.com/modrzew/hass-flashforge-adventurer-3
           - url: https://github.com/rccoleman/lamarzocco
           - url: https://github.com/syssi/xiaomi_cooker
@@ -945,6 +969,7 @@ categories:
       - name: Cameras
         repos:
           - url: https://github.com/alexxit/go2rtc
+            description: "Low-latency camera streaming gateway"
           - url: https://github.com/alexxit/webrtc
             description: "Real-time camera streams over WebRTC"
           - url: https://github.com/blakeblackshear/frigate
@@ -961,9 +986,11 @@ categories:
           - url: https://github.com/fuatakgun/eufy_security
             description: "integration to manage Eufy Security devices as cameras, home"
           - url: https://github.com/jakowenko/double-take
+            description: "UI for facial recognition training"
           - url: https://github.com/jurajnyiri/homeassistant-tapo-control
             description: "Control for Tapo cameras as a component"
           - url: https://github.com/koush/scrypted
+            description: "Video integration and automation platform"
           - url: https://github.com/limych/ha-beward
             description: "Beward security Cameras and Doorbells"
           - url: https://github.com/maciej-or/hikvision_next
@@ -1002,6 +1029,7 @@ categories:
           - url: https://github.com/mandarons/ha-bouncie
             description: "Bouncie.com - track your car stuff"
           - url: https://github.com/marq24/ha-fordpass
+            description: "Ford and Lincoln vehicles, including EVs"
           - url: https://github.com/mbillow/ha-chargepoint
           - url: https://github.com/mletenay/home-assistant-ev-charge-control
           - url: https://github.com/msp1974/homeassistant-jlrincontrol
@@ -1132,6 +1160,7 @@ categories:
           - url: https://github.com/skarbo/hass-scinan-thermostat
           - url: https://github.com/slesinger/homeassistant-bmr
           - url: https://github.com/snazzybean/roommind
+            description: "Room climate control that learns the room"
           - url: https://github.com/snikch/climate.escea
           - url: https://github.com/sockless-coding/panasonic_cc
           - url: https://github.com/stackia/ha-deye-dehumidifier
@@ -1280,6 +1309,7 @@ categories:
             description: "integration to display info about energy plan"
           - url: https://github.com/stephanjoubert/home_assistant_solarman
           - url: https://github.com/suaveolent/ha-hoymiles-wifi
+            description: "Hoymiles inverters over Wi-Fi"
           - url: https://github.com/thomluther/ha-anker-solix
           - url: https://github.com/tijsverkoyen/homeassistant-fusionsolar
           - url: https://github.com/timsoethout/goodwe-sems-home-assistant
@@ -1316,6 +1346,7 @@ categories:
           - url: https://github.com/iatkachenko/ha-sleepasandroid
           - url: https://github.com/jxlarrea/ha-emfitqs
           - url: https://github.com/prestomation/resmed_myair_sensors
+            description: "Daily CPAP data from ResMed myAir"
           - url: https://github.com/yo-han/home-assistant-carelink
       - name: Lighting
         repos:
@@ -1414,6 +1445,7 @@ categories:
             description: "Google Home and Nest speakers: alarms, timers and Bluetooth"
           - url: https://github.com/music-assistant/hass-music-assistant
           - url: https://github.com/music-assistant/server
+            description: "Library manager for music and speakers"
           - url: https://github.com/mvdwetering/yamaha_ynca
             description: "support Yamaha AV receivers with the YNCA protocol"
           - url: https://github.com/n0ciple/hass-kef-connector
@@ -1447,6 +1479,7 @@ categories:
           - url: https://github.com/alexandrerohin/home-assistant-tplink-router
             description: "TP-Link and Mercusys router administration"
           - url: https://github.com/bastgau/ha-pi-hole-v6
+            description: "Pi-hole integration with extra controls"
           - url: https://github.com/cavefire/hass-openid
           - url: https://github.com/christiaangoossens/hass-oidc-auth
             description: "OpenID Connect authentication provider"
@@ -2044,6 +2077,7 @@ categories:
           - url: https://github.com/cyberjunky/home-assistant-arpscan_tracker
             description: "tracks devices using the arp-scan liinux"
           - url: https://github.com/espresense/espresense
+            description: "ESP32 nodes for indoor positioning"
           - url: https://github.com/gcobb321/icloud3
             description: "Device tracker using Apple iCloud account & HA Mobile App data"
           - url: https://github.com/geoffreylagaisse/hass-microsoft-graph
@@ -2202,6 +2236,7 @@ categories:
           - url: https://github.com/custom-components/weatheralerts
             description: "integration that gives you a sensor with weather"
           - url: https://github.com/cytech/home-assistant-wundergroundpws
+            description: "Personal weather station data"
           - url: https://github.com/danieldiazi/homeassistant-meteogalicia
             description: "integration that gives you weather info"
           - url: https://github.com/eifinger/hass-here-weather
@@ -2240,12 +2275,15 @@ categories:
       - url: https://github.com/dummylabs/thewatchman
         description: "keep track of missing entities and actions in your config files"
       - url: https://github.com/esphome/esp-web-tools
+        description: "Flash ESP devices in the browser"
       - url: https://github.com/home-assistant/core
         description: "Open source home automation that puts local control and privacy"
       - url: https://github.com/homeassistant-ai/ha-mcp
+        description: "Control the system from AI assistants"
       - url: https://github.com/jcwillox/hass-auto-backup
         description: "Improved Backup Service that can Automatically Remove"
       - url: https://github.com/koosoli/esphomedesigner
+        description: "Visual editor for ESPHome displays"
       - url: https://github.com/philhawthorne/ha-dockermon
         description: "NodeJS RESTful API which can be used to report the state"
       - url: https://github.com/robmarkcole/hass-data-detective
@@ -2262,12 +2300,16 @@ categories:
       - url: https://github.com/esphome/home-assistant-voice-pe
       - url: https://github.com/fhem/fhem-rhasspy
       - url: https://github.com/gamer92000/echo-dot-assist
+        description: "Local voice satellite on an Echo Dot"
       - url: https://github.com/huskerminion/techo5
+        description: "Local voice firmware for the Echo Show 5"
       - url: https://github.com/itspecialist111/ai_automation_suggester
         description: "Suggests automations for new devices with AI"
       - url: https://github.com/jarvyj/homeintent
       - url: https://github.com/jekalmin/extended_openai_conversation
+        description: "Conversation agent that controls devices"
       - url: https://github.com/ohf-voice/wyoming-faster-whisper
+        description: "Wyoming server for speech to text"
       - url: https://github.com/ohf-voice/wyoming-piper
       - url: https://github.com/patrickjane/hss-server
       - url: https://github.com/patrickjane/hss-skill
@@ -2277,5 +2319,7 @@ categories:
       - url: https://github.com/razzo04/rhasspy-mobile-app
       - url: https://github.com/rhasspy/rhasspy-hermes
       - url: https://github.com/rhasspy/wyoming-openwakeword
+        description: "Wyoming server for wake word detection"
       - url: https://github.com/romkabouter/esp32-rhasspy-satellite
       - url: https://github.com/wilbowes/echomuse
+        description: "Local voice assistant for old Echo devices"
