@@ -172,64 +172,63 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="dashboards--cameras"></a>
 **Cameras**
 
-- A comprehensive camera card for Home Assistant [dermotduffy/advanced-camera-card](https://github.com/dermotduffy/advanced-camera-card) ☆`1,239`
-- Advanced camera glance card for the AArlo integration. [twrecked/lovelace-hass-aarlo](https://github.com/twrecked/lovelace-hass-aarlo) ☆`76`
+- Live camera view, with clips and snapshots [dermotduffy/advanced-camera-card](https://github.com/dermotduffy/advanced-camera-card) ☆`1,239`
+- Camera glance card for the AArlo integration [twrecked/lovelace-hass-aarlo](https://github.com/twrecked/lovelace-hass-aarlo) ☆`76`
 
 <a id="dashboards--cards"></a>
 **Cards**
 
-- Automatically populate the entities-list of cards [thomasloven/lovelace-auto-entities](https://github.com/thomasloven/lovelace-auto-entities) ☆`1,848`
-- HA Lovelace card for control of scheduler entities [nielsfaber/scheduler-card](https://github.com/nielsfaber/scheduler-card) ☆`1,294`
-- Energy card drawn in 2.5D [ReikanYsora/Helios](https://github.com/ReikanYsora/Helios) ☆`1,083`
-- Sun Card successor: Visualize the position of the Sun [rejuvenate/lovelace-horizon-card](https://github.com/rejuvenate/lovelace-horizon-card) ☆`695`
-- Swipe through Home Assistant Dashboard views on mobile. [zanna-37/hass-swipe-navigation](https://github.com/zanna-37/hass-swipe-navigation) ☆`590`
-- Templatable Lovelace Configurations [iantrich/config-template-card](https://github.com/iantrich/config-template-card) ☆`576`
-- Lovelace Flower Card to match the custom plant integration [Olen/lovelace-flower-card](https://github.com/Olen/lovelace-flower-card) ☆`526`
+- Fills cards with entities that match a filter [thomasloven/lovelace-auto-entities](https://github.com/thomasloven/lovelace-auto-entities) ☆`1,848`
+- Edits device schedules for the scheduler component [nielsfaber/scheduler-card](https://github.com/nielsfaber/scheduler-card) ☆`1,294`
+- Shows production, storage, and use in 2.5D [ReikanYsora/Helios](https://github.com/ReikanYsora/Helios) ☆`1,083`
+- Sun position card, continued from the Sun Card [rejuvenate/lovelace-horizon-card](https://github.com/rejuvenate/lovelace-horizon-card) ☆`695`
+- Swipes between dashboard views [zanna-37/hass-swipe-navigation](https://github.com/zanna-37/hass-swipe-navigation) ☆`590`
+- Card config that can run JavaScript [iantrich/config-template-card](https://github.com/iantrich/config-template-card) ☆`576`
+- Plant cards for readings and care tasks [Olen/lovelace-flower-card](https://github.com/Olen/lovelace-flower-card) ☆`526`
 - Dynamically replace cards depending on occasion [thomasloven/lovelace-state-switch](https://github.com/thomasloven/lovelace-state-switch) ☆`480`
-- A SIP client inside home assistant! [TECH7Fox/sipcore-hass-integration](https://github.com/TECH7Fox/sipcore-hass-integration) ☆`340`
-- Apply restrictions to Lovelace cards [iantrich/restriction-card](https://github.com/iantrich/restriction-card) ☆`327`
-- Minimalistic uptime card for Home Assistant Lovelace UI [dylandoamaral/uptime-card](https://github.com/dylandoamaral/uptime-card) ☆`342`
+- Makes and receives SIP calls from the dashboard [TECH7Fox/sipcore-hass-integration](https://github.com/TECH7Fox/sipcore-hass-integration) ☆`340`
+- Restricts actions on the cards placed inside [iantrich/restriction-card](https://github.com/iantrich/restriction-card) ☆`327`
+- Uptime strip for binary sensors [dylandoamaral/uptime-card](https://github.com/dylandoamaral/uptime-card) ☆`342`
 - Table card with flexible columns and rows [custom-cards/flex-table-card](https://github.com/custom-cards/flex-table-card) ☆`286`
-- Streamline your configuration with with a card template [brunosabot/streamline-card](https://github.com/brunosabot/streamline-card) ☆`279`
-- Present the data of Formula One in a pretty way [marcokreeft87/formulaone-card](https://github.com/marcokreeft87/formulaone-card) ☆`256`
-- Card that shows a directional indicator on a compass [tomvanswam/compass-card](https://github.com/tomvanswam/compass-card) ☆`247`
-- Honeycomb menu is a module (not a card) that can be applied [Sian-Lee-SA/honeycomb-menu](https://github.com/Sian-Lee-SA/honeycomb-menu) ☆`231`
-- Improve the lovelace yaml parser for Home Assistant [thomasloven/hass-lovelace_gen](https://github.com/thomasloven/hass-lovelace_gen) ☆`242`
-- Logbook card for Home Assistant UI Lovelace [royto/logbook-card](https://github.com/royto/logbook-card) ☆`231`
-- Home Assistant card for controlling the Alarmo component [nielsfaber/alarmo-card](https://github.com/nielsfaber/alarmo-card) ☆`201`
-- Add templates and icon_color to Home Assistant UI [Mariusthvdb/custom-ui](https://github.com/Mariusthvdb/custom-ui) ☆`166`
-- Display sensor list data in a table [iantrich/list-card](https://github.com/iantrich/list-card) ☆`155`
-- Minimalistic area card with sensors [junalmeida/homeassistant-minimalistic-area-card](https://github.com/junalmeida/homeassistant-minimalistic-area-card) ☆`144`
-- Adds many useful extensions to, such as templating secondary [jcwillox/lovelace-canary](https://github.com/jcwillox/lovelace-canary) ☆`132`
+- Reuses one card template across the dashboard [brunosabot/streamline-card](https://github.com/brunosabot/streamline-card) ☆`279`
+- Shows Formula One data [marcokreeft87/formulaone-card](https://github.com/marcokreeft87/formulaone-card) ☆`256`
+- Shows a direction on a compass dial [tomvanswam/compass-card](https://github.com/tomvanswam/compass-card) ☆`247`
+- Hex menu of buttons that opens on a card [Sian-Lee-SA/honeycomb-menu](https://github.com/Sian-Lee-SA/honeycomb-menu) ☆`231`
+- Shows the history of one or more entities [royto/logbook-card](https://github.com/royto/logbook-card) ☆`231`
+- Controls an Alarmo panel, with the exit countdown [nielsfaber/alarmo-card](https://github.com/nielsfaber/alarmo-card) ☆`201`
+- Adds templates and icon colors; core discourages it [Mariusthvdb/custom-ui](https://github.com/Mariusthvdb/custom-ui) ☆`166`
+- Table built from a list inside an entity [iantrich/list-card](https://github.com/iantrich/list-card) ☆`155`
+- Sensors, lights, and switches in a room [junalmeida/homeassistant-minimalistic-area-card](https://github.com/junalmeida/homeassistant-minimalistic-area-card) ☆`144`
+- Adds style and theme options to existing cards [jcwillox/lovelace-canary](https://github.com/jcwillox/lovelace-canary) ☆`132`
 - Live scores for tracked teams [vasqued2/ha-teamtracker-card](https://github.com/vasqued2/ha-teamtracker-card) ☆`146`
-- Card showing air quality data from airvisual.com [dnguyen800/air-visual-card](https://github.com/dnguyen800/air-visual-card) ☆`111`
-- Replace input_number sliders with plus and minus buttons [junkfix/numberbox-card](https://github.com/junkfix/numberbox-card) ☆`134`
-- Quickly search for entities from a Lovelace card. [postlund/search-card](https://github.com/postlund/search-card) ☆`128`
-- Text Divider Row [iantrich/text-divider-row](https://github.com/iantrich/text-divider-row) ☆`108`
+- Shows the air quality index and the weather [dnguyen800/air-visual-card](https://github.com/dnguyen800/air-visual-card) ☆`111`
+- Plus and minus buttons for number entities [junkfix/numberbox-card](https://github.com/junkfix/numberbox-card) ☆`134`
+- Searches entities and runs a matched action [postlund/search-card](https://github.com/postlund/search-card) ☆`128`
+- Text divider as a row or a card [iantrich/text-divider-row](https://github.com/iantrich/text-divider-row) ☆`108`
 - Shows or hides a card [PiotrMachowski/Home-Assistant-Lovelace-Local-Conditional-card](https://github.com/PiotrMachowski/Home-Assistant-Lovelace-Local-Conditional-card) ☆`126`
-- Home Assistant Configuration Files Editor for Lovelace [junkfix/config-editor-card](https://github.com/junkfix/config-editor-card) ☆`102`
-- Wraps any other cards and renders [swingerman/lovelace-fluid-level-background-card](https://github.com/swingerman/lovelace-fluid-level-background-card) ☆`88`
-- Radial Menu Element [iantrich/radial-menu](https://github.com/iantrich/radial-menu) ☆`69`
-- Send notifications directly from the dashboard [bernikr/lovelace-notify-card](https://github.com/bernikr/lovelace-notify-card) ☆`64`
-- Group element for picture-elements with dynamic toggle [custom-cards/group-element](https://github.com/custom-cards/group-element) ☆`65`
-- A refreshable picture card for HACS [dimagoltsman/refreshable-picture-card](https://github.com/dimagoltsman/refreshable-picture-card) ☆`42`
-- Show Tracking Numbers from the Email Sensor [ljmerza/tracking-number-card](https://github.com/ljmerza/tracking-number-card) ☆`40`
-- Xiaomi Smartmi Fan Lovelace card for HASS/Home Assistant. [fineemb/lovelace-fan-xiaomi](https://github.com/fineemb/lovelace-fan-xiaomi) ☆`41`
-- Create cards that can be re-used, updated, and handle [daredoes/linked-lovelace-ui](https://github.com/daredoes/linked-lovelace-ui) ☆`34`
-- Custom Transmission card for Home Assistant/Lovelace [amaximus/transmission-card](https://github.com/amaximus/transmission-card) ☆`42`
+- Edits configuration YAML from the dashboard [junkfix/config-editor-card](https://github.com/junkfix/config-editor-card) ☆`102`
+- Fills a card background to a sensor level [swingerman/lovelace-fluid-level-background-card](https://github.com/swingerman/lovelace-fluid-level-background-card) ☆`88`
+- Round menu of commands on a picture element [iantrich/radial-menu](https://github.com/iantrich/radial-menu) ☆`69`
+- Sends a notification from the dashboard [bernikr/lovelace-notify-card](https://github.com/bernikr/lovelace-notify-card) ☆`64`
+- Groups picture elements and toggles them [custom-cards/group-element](https://github.com/custom-cards/group-element) ☆`65`
+- Picture that reloads from a URL or an entity [dimagoltsman/refreshable-picture-card](https://github.com/dimagoltsman/refreshable-picture-card) ☆`42`
+- Lists package tracking numbers, as links [ljmerza/tracking-number-card](https://github.com/ljmerza/tracking-number-card) ☆`40`
+- Controls a Xiaomi pedestal fan [fineemb/lovelace-fan-xiaomi](https://github.com/fineemb/lovelace-fan-xiaomi) ☆`41`
+- Reusable card templates, synced across dashboards [daredoes/linked-lovelace-ui](https://github.com/daredoes/linked-lovelace-ui) ☆`34`
+- Shows torrents and can start or stop them [amaximus/transmission-card](https://github.com/amaximus/transmission-card) ☆`42`
 - Days between a date and today [a-p-z/datetime-card](https://github.com/a-p-z/datetime-card) ☆`23`
-- StarLine custom card for Home Assistant [Anonym-tsk/lovelace-starline-card](https://github.com/Anonym-tsk/lovelace-starline-card) ☆`38`
-- Control your browser from a card: full [mathoudebine/homeassistant-browser-control-card](https://github.com/mathoudebine/homeassistant-browser-control-card) ☆`27`
-- Lovelace Departure Card for the HASL Platform [hasl-sensor/lovelace-hasl-departure-card](https://github.com/hasl-sensor/lovelace-hasl-departure-card) ☆`24`
+- Controls a StarLine car alarm [Anonym-tsk/lovelace-starline-card](https://github.com/Anonym-tsk/lovelace-starline-card) ☆`38`
+- Fullscreen, zoom, and screen lock [mathoudebine/homeassistant-browser-control-card](https://github.com/mathoudebine/homeassistant-browser-control-card) ☆`27`
+- Shows departures and delays from HASL sensors [hasl-sensor/lovelace-hasl-departure-card](https://github.com/hasl-sensor/lovelace-hasl-departure-card) ☆`24`
 - Companion card for the Irrigation Unlimited integration [rgc99/irrigation-unlimited-card](https://github.com/rgc99/irrigation-unlimited-card) ☆`23`
-- Custom card for Budapest Public Transportation [amaximus/bkk-stop-card](https://github.com/amaximus/bkk-stop-card) ☆`17`
+- Upcoming departures from a Budapest stop [amaximus/bkk-stop-card](https://github.com/amaximus/bkk-stop-card) ☆`17`
 
 <a id="dashboards--charts"></a>
 **Charts**
 
-- Minimalistic graph card for Home Assistant Lovelace UI [kalkih/mini-graph-card](https://github.com/kalkih/mini-graph-card) ☆`3,929`
-- Highly customisable card to plot interactive graphs [dbuezas/lovelace-plotly-graph-card](https://github.com/dbuezas/lovelace-plotly-graph-card) ☆`720`
-- Card to display a sankey chart. For example for power [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) ☆`687`
+- Line graph and the current value of a sensor [kalkih/mini-graph-card](https://github.com/kalkih/mini-graph-card) ☆`3,929`
+- Plots interactive graphs [dbuezas/lovelace-plotly-graph-card](https://github.com/dbuezas/lovelace-plotly-graph-card) ☆`720`
+- Sankey chart of flows between numeric entities [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) ☆`687`
 - A progress bar display for Home Assistant timers [rianadon/timer-bar-card](https://github.com/rianadon/timer-bar-card) ☆`614`
 - Custom weather card with charts. [mlamberts78/weather-chart-card](https://github.com/mlamberts78/weather-chart-card) ☆`461`
 - Flexible Horseshoe card. A card with a user definable [AmoebeLabs/flex-horseshoe-card](https://github.com/AmoebeLabs/flex-horseshoe-card) ☆`402`
@@ -873,6 +872,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - A Hubitat integration for Home Assistant [jason0x43/hacs-hubitat](https://github.com/jason0x43/hacs-hubitat) ☆`237`
 - Virtual devices, mock hardware, and physics simulation engines [twrecked/hass-virtual](https://github.com/twrecked/hass-virtual) ☆`232`
 - Home Assistant integration for MyEnergi devices [CJNE/ha-myenergi](https://github.com/CJNE/ha-myenergi) ☆`220`
+- Extends the Lovelace YAML parser [thomasloven/hass-lovelace_gen](https://github.com/thomasloven/hass-lovelace_gen) ☆`242`
 - Toshiba AC integration into home-assistant.io [h4de5/home-assistant-toshiba_ac](https://github.com/h4de5/home-assistant-toshiba_ac) ☆`210`
 - Home Assistant Integration for Hatch Rest Mini [dahlb/ha_hatch](https://github.com/dahlb/ha_hatch) ☆`200`
 - Office 365 integration for Home Assistant [RogerSelwyn/O365-HomeAssistant](https://github.com/RogerSelwyn/O365-HomeAssistant) ☆`231`
@@ -924,8 +924,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Rental Control system for Home Assistant [tykeal/homeassistant-rental-control](https://github.com/tykeal/homeassistant-rental-control) ☆`82`
 - Update and display the status of your healthchecks.io [custom-components/healthchecksio](https://github.com/custom-components/healthchecksio) ☆`80`
 - Custom_component for controlling the go-eCharger [cathiele/homeassistant-goecharger](https://github.com/cathiele/homeassistant-goecharger) ☆`99`
-- Provides access to Rademacher Devices connected [peribeir/homeassistant-rademacher](https://github.com/peribeir/homeassistant-rademacher) ☆`87`
 - Home Assistant custom component for openHASP [HASwitchPlate/openHASP-custom-component](https://github.com/HASwitchPlate/openHASP-custom-component) ☆`72`
+- Provides access to Rademacher Devices connected [peribeir/homeassistant-rademacher](https://github.com/peribeir/homeassistant-rademacher) ☆`87`
 - Integration for NETGEAR Meural Canvas digital art frame [GuySie/ha-meural](https://github.com/GuySie/ha-meural) ☆`72`
 - Neerslag app. All-in-one package (Sensors + Card). [aex351/home-assistant-neerslag-app](https://github.com/aex351/home-assistant-neerslag-app) ☆`89`
 - Nilan integration for Home Assistant [veista/nilan](https://github.com/veista/nilan) ☆`81`
@@ -933,13 +933,13 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Component for ecowatt api exposed by french company RTE [kamaradclimber/rte-ecowatt](https://github.com/kamaradclimber/rte-ecowatt) ☆`72`
 - Vaillant vSMART. [MislavMandaric/home-assistant-vaillant-vsmart](https://github.com/MislavMandaric/home-assistant-vaillant-vsmart) ☆`91`
 - Retrieving sensor information from Weishaupt WEM Portal [erikkastelec/hass-WEM-Portal](https://github.com/erikkastelec/hass-WEM-Portal) ☆`69`
-- Custom component for Zoom. Tracks when you are connected [raman325/ha-zoom-automation](https://github.com/raman325/ha-zoom-automation) ☆`66`
 - Niu scooter integration. [marcelwestrahome/home-assistant-niu-component](https://github.com/marcelwestrahome/home-assistant-niu-component) ☆`75`
-- Home Assistant Integration for Leviton LDATA and LWHEM [rwoldberg/ldata-ha](https://github.com/rwoldberg/ldata-ha) ☆`67`
+- Custom component for Zoom. Tracks when you are connected [raman325/ha-zoom-automation](https://github.com/raman325/ha-zoom-automation) ☆`66`
 - Car Wash Binary Sensor for Home Assistant [Limych/ha-car_wash](https://github.com/Limych/ha-car_wash) ☆`92`
-- Integration to pull Eskom loadshedding status [swartjean/ha-eskom-loadshedding](https://github.com/swartjean/ha-eskom-loadshedding) ☆`80`
+- Home Assistant Integration for Leviton LDATA and LWHEM [rwoldberg/ldata-ha](https://github.com/rwoldberg/ldata-ha) ☆`67`
 - Componente para que calcula el Balance Neto Horario para [miguelangellv/ha-balance-neto](https://github.com/miguelangellv/ha-balance-neto) ☆`67`
 - Custom integration to read data from a C.M.I. [DeerMaximum/Technische-Alternative-CMI](https://github.com/DeerMaximum/Technische-Alternative-CMI) ☆`68`
+- Integration to pull Eskom loadshedding status [swartjean/ha-eskom-loadshedding](https://github.com/swartjean/ha-eskom-loadshedding) ☆`80`
 - Tracks P2000 emergency events in The Netherlands. [cyberjunky/home-assistant-p2000](https://github.com/cyberjunky/home-assistant-p2000) ☆`65`
 - Zwift Sensor Integration for HomeAssistant [snicker/zwift_hass](https://github.com/snicker/zwift_hass) ☆`79`
 - Get online and game status of Discord users [LordBoos/discord_game](https://github.com/LordBoos/discord_game) ☆`65`
@@ -958,8 +958,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Retrieving sensor information from Resol KM1/KM2 [dm82m/hass-Deltasol-KM2](https://github.com/dm82m/hass-Deltasol-KM2) ☆`43`
 - Home Assistant Configuration Editor Helper [junkfix/config-editor](https://github.com/junkfix/config-editor) ☆`56`
 - HomeAssistant Sensor for Oilfox [chises/ha-oilfox](https://github.com/chises/ha-oilfox) ☆`44`
-- Xiaomi cloud service integration [fineemb/xiaomi-cloud](https://github.com/fineemb/xiaomi-cloud) ☆`56`
 - Pod Point charger status and schedule [mattrayner/pod-point-home-assistant-component](https://github.com/mattrayner/pod-point-home-assistant-component) ☆`41`
+- Xiaomi cloud service integration [fineemb/xiaomi-cloud](https://github.com/fineemb/xiaomi-cloud) ☆`56`
 - Myjdownloader integration for home assistant [doudz/homeassistant-myjdownloader](https://github.com/doudz/homeassistant-myjdownloader) ☆`43`
 - Home Assistant integration for Intex Spa [mathieu-mp/homeassistant-intex-spa](https://github.com/mathieu-mp/homeassistant-intex-spa) ☆`62`
 - Ecotrend-ista Home Assistant Integration [Ludy87/ecotrend-ista](https://github.com/Ludy87/ecotrend-ista) ☆`39`
@@ -972,8 +972,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Precos dos Combustiveis Online [netsoft-ruidias/ha-custom-component-precoscombustiveis](https://github.com/netsoft-ruidias/ha-custom-component-precoscombustiveis) ☆`34`
 - A custom component for Home Assistant which automates your areas. [c-st/auto_areas](https://github.com/c-st/auto_areas) ☆`33`
 - (HA) sensor that returns a string based on a defined schedule [aneeshd/schedule_state](https://github.com/aneeshd/schedule_state) ☆`52`
-- Integration that displays the next event of an ics link [KoljaWindeler/ics](https://github.com/KoljaWindeler/ics) ☆`55`
 - VIMAR by-me integration into home-assistant.io [h4de5/home-assistant-vimar](https://github.com/h4de5/home-assistant-vimar) ☆`51`
+- Integration that displays the next event of an ics link [KoljaWindeler/ics](https://github.com/KoljaWindeler/ics) ☆`55`
 - Home Assistant Daily Schedule Custom Component [amitfin/daily_schedule](https://github.com/amitfin/daily_schedule) ☆`32`
 - Home Assistant 1-Wire via sysbus [thecode/ha-onewire-sysbus](https://github.com/thecode/ha-onewire-sysbus) ☆`30`
 - Control your Chroma-enabled devices from Home Assistant [Vaskivskyi/ha-chroma](https://github.com/Vaskivskyi/ha-chroma) ☆`31`
@@ -1003,16 +1003,16 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Home Assistant custom component for GCE Eco-Devices [Aohzan/ecodevices](https://github.com/Aohzan/ecodevices) ☆`20`
 - Kingspan Connect Sensor integration [masaccio/ha-kingspan-watchman-sensit](https://github.com/masaccio/ha-kingspan-watchman-sensit) ☆`21`
 - Netgear Home Assistant Integration [rroller/netgear](https://github.com/rroller/netgear) ☆`20`
-- Gree Extension for built in integration [mullerdavid/hass_GreeExt](https://github.com/mullerdavid/hass_GreeExt) ☆`20`
 - Experimental integration supporting D-Link devices [postlund/dlink_hnap](https://github.com/postlund/dlink_hnap) ☆`44`
-- Skolmat the food menu in Swedish schools and other institutions [Kaptensanders/skolmat](https://github.com/Kaptensanders/skolmat) ☆`33`
+- Gree Extension for built in integration [mullerdavid/hass_GreeExt](https://github.com/mullerdavid/hass_GreeExt) ☆`20`
 - Controlling vSmart in Vaillant+ cn app. [daxingplay/home-assistant-vaillant-plus](https://github.com/daxingplay/home-assistant-vaillant-plus) ☆`17`
+- Skolmat the food menu in Swedish schools and other institutions [Kaptensanders/skolmat](https://github.com/Kaptensanders/skolmat) ☆`33`
 - Sinope manage Sinope devices directly via the GT125 gateway [claudegel/sinope-gt125](https://github.com/claudegel/sinope-gt125) ☆`18`
 - Elro Connects K1 for Home Assistant via HACS [jbouwh/ha-elro-connects](https://github.com/jbouwh/ha-elro-connects) ☆`18`
 - Next five rocket launches [djtimca/harocketlaunchlive](https://github.com/djtimca/harocketlaunchlive) ☆`18`
 - Tdarr Home Assistant Integration [itchannel/tdarr_ha](https://github.com/itchannel/tdarr_ha) ☆`32`
-- OpenEI integration for Home Assistant [firstof9/ha-openei](https://github.com/firstof9/ha-openei) ☆`17`
 - Atag One Custom components for Home-Assistant [herikw/home-assistant-custom-components](https://github.com/herikw/home-assistant-custom-components) ☆`17`
+- OpenEI integration for Home Assistant [firstof9/ha-openei](https://github.com/firstof9/ha-openei) ☆`17`
 - Anniversary integration for Home Assistant [amaximus/anniversary](https://github.com/amaximus/anniversary) ☆`17`
 - TapHome integration into Home Assistant. [martindybal/taphome-homeassistant](https://github.com/martindybal/taphome-homeassistant) ☆`17`
 - Integration that monitors games on sale on your Steam wishlist. [boralyl/steam-wishlist](https://github.com/boralyl/steam-wishlist) ☆`37`
@@ -1202,7 +1202,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. MQTT gateway for 433MHz, IR, and BLE [1technophile/OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) ☆`4,137`
 1. Home Assistant Companion for Android [home-assistant/android](https://github.com/home-assistant/android) ☆`4,112`
 1. Local handling for Tuya devices [rospogrigio/localtuya](https://github.com/rospogrigio/localtuya) ☆`4,044`
-1. Minimalistic graph card for Home Assistant Lovelace UI [kalkih/mini-graph-card](https://github.com/kalkih/mini-graph-card) ☆`3,929`
+1. Line graph and the current value of a sensor [kalkih/mini-graph-card](https://github.com/kalkih/mini-graph-card) ☆`3,929`
 1. Local support for Tuya devices in Home Assistant [make-all/tuya-local](https://github.com/make-all/tuya-local) ☆`3,827`
 1. Adaptive Lighting custom component for Home Assistant [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting) ☆`3,615`
 1. Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,437`
@@ -1236,7 +1236,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Personal configuration [arsaboo/homeassistant-config](https://github.com/arsaboo/homeassistant-config) ☆`1,965`
 1. Add CSS styles to (almost) any lovelace card [thomasloven/lovelace-card-mod](https://github.com/thomasloven/lovelace-card-mod) ☆`1,871`
 1. Integration to turn your browser into a controllable [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) ☆`1,863`
-1. Automatically populate the entities-list of cards [thomasloven/lovelace-auto-entities](https://github.com/thomasloven/lovelace-auto-entities) ☆`1,848`
+1. Fills cards with entities that match a filter [thomasloven/lovelace-auto-entities](https://github.com/thomasloven/lovelace-auto-entities) ☆`1,848`
 1. Local voice satellite on an Echo Dot [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) ☆`1,784`
 1. Minimalistic media card for Home Assistant Lovelace UI [kalkih/mini-media-player](https://github.com/kalkih/mini-media-player) ☆`1,736`
 1. Community app repository, added by default [hassio-addons/repository](https://github.com/hassio-addons/repository) ☆`1,720`
@@ -1264,12 +1264,12 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Full featured Thermostat: presets, window, motion [jmcollin78/versatile_thermostat](https://github.com/jmcollin78/versatile_thermostat) ☆`1,323`
 1. Battery state card for Home Assistant [maxwroc/battery-state-card](https://github.com/maxwroc/battery-state-card) ☆`1,299`
 1. Links multiple home-assistant instances [custom-components/remote_homeassistant](https://github.com/custom-components/remote_homeassistant) ☆`1,297`
-1. HA Lovelace card for control of scheduler entities [nielsfaber/scheduler-card](https://github.com/nielsfaber/scheduler-card) ☆`1,294`
+1. Edits device schedules for the scheduler component [nielsfaber/scheduler-card](https://github.com/nielsfaber/scheduler-card) ☆`1,294`
 1. The power of energy measurements in your house [klaasnicolaas/home-assistant-glow](https://github.com/klaasnicolaas/home-assistant-glow) ☆`1,284`
 1. Vacuum cleaner card for Home Assistant Lovelace UI [denysdovhan/vacuum-card](https://github.com/denysdovhan/vacuum-card) ☆`1,275`
 1. Haier smart home appliances [banto6/haier](https://github.com/banto6/haier) ☆`1,268`
 1. Get more control over the placement of cards. [thomasloven/lovelace-layout-card](https://github.com/thomasloven/lovelace-layout-card) ☆`1,266`
-1. A comprehensive camera card for Home Assistant [dermotduffy/advanced-camera-card](https://github.com/dermotduffy/advanced-camera-card) ☆`1,239`
+1. Live camera view, with clips and snapshots [dermotduffy/advanced-camera-card](https://github.com/dermotduffy/advanced-camera-card) ☆`1,239`
 1. Integration to provide battery details of devices [andrew-codechimp/HA-Battery-Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) ☆`1,237`
 1. Power distribution card inspired by the official Energy [flixlix/power-flow-card-plus](https://github.com/flixlix/power-flow-card-plus) ☆`1,227`
 1. Python automations, with state bound to variables [custom-components/pyscript](https://github.com/custom-components/pyscript) ☆`1,202`
@@ -1281,7 +1281,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Control devices through Alice or Marusia [dext0r/yandex_smart_home](https://github.com/dext0r/yandex_smart_home) ☆`1,106`
 1. Home Assistant Presence Simulation [slashback100/presence_simulation](https://github.com/slashback100/presence_simulation) ☆`1,105`
 1. Beautiful and modern Theme [wessamlauf/homeassistant-frosted-glass-themes](https://github.com/wessamlauf/homeassistant-frosted-glass-themes) ☆`1,086`
-1. Energy card drawn in 2.5D [ReikanYsora/Helios](https://github.com/ReikanYsora/Helios) ☆`1,083`
+1. Shows production, storage, and use in 2.5D [ReikanYsora/Helios](https://github.com/ReikanYsora/Helios) ☆`1,083`
 1. ESPHome component to monitor and control a Jikong Battery [syssi/esphome-jk-bms](https://github.com/syssi/esphome-jk-bms) ☆`1,066`
 
 
