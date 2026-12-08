@@ -208,6 +208,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Searches entities and runs a matched action [postlund/search-card](https://github.com/postlund/search-card) ☆`128`
 - Text divider as a row or a card [iantrich/text-divider-row](https://github.com/iantrich/text-divider-row) ☆`108`
 - Shows or hides a card [PiotrMachowski/Home-Assistant-Lovelace-Local-Conditional-card](https://github.com/PiotrMachowski/Home-Assistant-Lovelace-Local-Conditional-card) ☆`126`
+- Slider for lights, covers, fans, and climate [nicufarmache/lovelace-big-slider-card](https://github.com/nicufarmache/lovelace-big-slider-card) ☆`104`
 - Edits configuration YAML from the dashboard [junkfix/config-editor-card](https://github.com/junkfix/config-editor-card) ☆`102`
 - Fills a card background to a sensor level [swingerman/lovelace-fluid-level-background-card](https://github.com/swingerman/lovelace-fluid-level-background-card) ☆`88`
 - Round menu of commands on a picture element [iantrich/radial-menu](https://github.com/iantrich/radial-menu) ☆`69`
@@ -286,6 +287,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 **Icons**
 
 - Brand icons you call with the phu: prefix [elax46/custom-brand-icons](https://github.com/elax46/custom-brand-icons) ☆`1,134`
+- Additional vector icons to model Philips Hue bulbs [arallsopp/hass-hue-icons](https://github.com/arallsopp/hass-hue-icons) ☆`401`
 - SF Symbols icons, more than 3000 of them [menahishayan/HomeAssistant-Cupertino-Icons](https://github.com/menahishayan/HomeAssistant-Cupertino-Icons) ☆`230`
 - Additional icons to accompany the MDI icons [hulkhaugen/hass-bha-icons](https://github.com/hulkhaugen/hass-bha-icons) ☆`181`
 - Icons for Yandex devices [iswitch/ha-yandex-icons](https://github.com/iswitch/ha-yandex-icons) ☆`80`
@@ -306,19 +308,17 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Bottom bar on a phone, side bar on a desktop [joseluis9595/lovelace-navbar-card](https://github.com/joseluis9595/lovelace-navbar-card) ☆`898`
 - Hides extra rows inside an entities card [thomasloven/lovelace-fold-entity-row](https://github.com/thomasloven/lovelace-fold-entity-row) ☆`707`
 - Adds a configurable sidebar to every dashboard page [DBuit/sidebar-card](https://github.com/DBuit/sidebar-card) ☆`501`
-- Expander card for HomeAssistant [Alia5/lovelace-expander-card](https://github.com/Alia5/lovelace-expander-card) ☆`423`
+- Hides other cards until you expand it [Alia5/lovelace-expander-card](https://github.com/Alia5/lovelace-expander-card) ☆`423`
 - Per-user sidebar for dashboards [elchininet/custom-sidebar](https://github.com/elchininet/custom-sidebar) ☆`309`
-- Utilizes tabs to segregate individual cards. [kinghat/tabbed-card](https://github.com/kinghat/tabbed-card) ☆`192`
+- Puts groups of cards on separate tabs [kinghat/tabbed-card](https://github.com/kinghat/tabbed-card) ☆`192`
 - Redirects a dashboard view based on entity state [ben8p/lovelace-tab-redirect-card](https://github.com/ben8p/lovelace-tab-redirect-card) ☆`28`
 
 <a id="dashboards--lighting"></a>
 **Lighting**
 
-- A Home Assistant card for RGB lights [bokub/rgb-light-card](https://github.com/bokub/rgb-light-card) ☆`582`
-- Provides a Hue-like way to control your lights. [Gh61/lovelace-hue-like-light-card](https://github.com/Gh61/lovelace-hue-like-light-card) ☆`396`
-- Additional vector icons to model Philips Hue bulbs [arallsopp/hass-hue-icons](https://github.com/arallsopp/hass-hue-icons) ☆`401`
-- Control any light or switch entity [ljmerza/light-entity-card](https://github.com/ljmerza/light-entity-card) ☆`289`
-- A card with a big slider for Home Assistant [nicufarmache/lovelace-big-slider-card](https://github.com/nicufarmache/lovelace-big-slider-card) ☆`104`
+- Controls an RGB light [bokub/rgb-light-card](https://github.com/bokub/rgb-light-card) ☆`582`
+- Light controls laid out like the Hue app [Gh61/lovelace-hue-like-light-card](https://github.com/Gh61/lovelace-hue-like-light-card) ☆`396`
+- Controls a light or switch, with a color wheel [ljmerza/light-entity-card](https://github.com/ljmerza/light-entity-card) ☆`289`
 - Three brightness presets for dimmable lights [finity69x2/light-brightness-preset-row](https://github.com/finity69x2/light-brightness-preset-row) ☆`37`
 
 <a id="dashboards--maps"></a>
@@ -327,59 +327,59 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Controls map-based robot vacuums [PiotrMachowski/lovelace-xiaomi-vacuum-map-card](https://github.com/PiotrMachowski/lovelace-xiaomi-vacuum-map-card) ☆`1,965`
 - 3D floor plan you draw and control [Mastershort/neonplan3d](https://github.com/Mastershort/neonplan3d) ☆`1,372`
 - Floorplan card with a drag-and-drop editor [nicosandller/easy-floorplan](https://github.com/nicosandller/easy-floorplan) ☆`710`
-- Show Zigbee2mqtt network map [azuwis/zigbee2mqtt-networkmap](https://github.com/azuwis/zigbee2mqtt-networkmap) ☆`340`
-- A Map Card for Home Assistant [nathan-gs/ha-map-card](https://github.com/nathan-gs/ha-map-card) ☆`142`
+- Draws the Zigbee2MQTT network map [azuwis/zigbee2mqtt-networkmap](https://github.com/azuwis/zigbee2mqtt-networkmap) ☆`340`
+- Map of entities, with history and extra layers [nathan-gs/ha-map-card](https://github.com/nathan-gs/ha-map-card) ☆`142`
 - Amap map card, a remake of the official map card [fineemb/lovelace-cn-map-card](https://github.com/fineemb/lovelace-cn-map-card) ☆`52`
 
 <a id="dashboards--media"></a>
 **Media**
 
 - Minimalistic media card for Home Assistant Lovelace UI [kalkih/mini-media-player](https://github.com/kalkih/mini-media-player) ☆`1,736`
-- Completely customizable universal remote card [Nerwyn/universal-remote-card](https://github.com/Nerwyn/universal-remote-card) ☆`642`
-- Home Assistant custom lovelace sonos card [punxaphil/custom-sonos-card](https://github.com/punxaphil/custom-sonos-card) ☆`334`
-- Integrates plex and makes it possible to launch [JurajNyiri/PlexMeetsHomeAssistant](https://github.com/JurajNyiri/PlexMeetsHomeAssistant) ☆`153`
+- Controls Sonos players, the queue, and a sleep timer [punxaphil/custom-sonos-card](https://github.com/punxaphil/custom-sonos-card) ☆`334`
+- Launches a Plex movie or show on the TV [JurajNyiri/PlexMeetsHomeAssistant](https://github.com/JurajNyiri/PlexMeetsHomeAssistant) ☆`153`
 
 <a id="dashboards--remotes"></a>
 **Remotes**
 
-- Apple TV, Amazon Fire TV, Chromecast, Homatics, NVIDIA Shield [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,122`
+- Remotes drawn to look like the physical ones [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,122`
+- Universal remote for TVs and media players [Nerwyn/universal-remote-card](https://github.com/Nerwyn/universal-remote-card) ☆`642`
 - Remote Control for LG TV WebOS [madmicio/LG-WebOS-Remote-Control](https://github.com/madmicio/LG-WebOS-Remote-Control) ☆`602`
-- Generic Remote control card for HACS [dimagoltsman/generic-remote-control-card](https://github.com/dimagoltsman/generic-remote-control-card) ☆`104`
+- Sends IR commands from an on-screen remote [dimagoltsman/generic-remote-control-card](https://github.com/dimagoltsman/generic-remote-control-card) ☆`104`
 
 <a id="dashboards--status"></a>
 **Status**
 
-- Battery state card for Home Assistant [maxwroc/battery-state-card](https://github.com/maxwroc/battery-state-card) ☆`1,299`
-- Show multiple entity states and attributes [benct/lovelace-multiple-entity-row](https://github.com/benct/lovelace-multiple-entity-row) ☆`960`
-- Add sliders to entity cards [thomasloven/lovelace-slider-entity-row](https://github.com/thomasloven/lovelace-slider-entity-row) ☆`930`
-- Custom features for tile cards and more [Nerwyn/custom-card-features](https://github.com/Nerwyn/custom-card-features) ☆`456`
-- Adds highly configurable buttons that use actions [jcwillox/lovelace-paper-buttons-row](https://github.com/jcwillox/lovelace-paper-buttons-row) ☆`370`
-- Lovelace custom card for tracking Vehicle status [ngocjohn/vehicle-status-card](https://github.com/ngocjohn/vehicle-status-card) ☆`314`
+- Shows the battery level of devices [maxwroc/battery-state-card](https://github.com/maxwroc/battery-state-card) ☆`1,299`
+- States, attributes, and icons on one entity row [benct/lovelace-multiple-entity-row](https://github.com/benct/lovelace-multiple-entity-row) ☆`960`
+- Slider on a row of an entities card [thomasloven/lovelace-slider-entity-row](https://github.com/thomasloven/lovelace-slider-entity-row) ☆`930`
+- Buttons, sliders, and inputs that run actions [Nerwyn/custom-card-features](https://github.com/Nerwyn/custom-card-features) ☆`456`
+- Buttons with tap, double-tap, and hold actions [jcwillox/lovelace-paper-buttons-row](https://github.com/jcwillox/lovelace-paper-buttons-row) ☆`370`
+- Vehicle range, status, and a small map [ngocjohn/vehicle-status-card](https://github.com/ngocjohn/vehicle-status-card) ☆`314`
 - Slider and button cards [AnthonMS/my-cards](https://github.com/AnthonMS/my-cards) ☆`174`
-- Custom, "neumorphism" Lovelace card [Savjee/button-text-card](https://github.com/Savjee/button-text-card) ☆`131`
-- Home Assistant card for collecting OpenSprinkler status [rianadon/opensprinkler-card](https://github.com/rianadon/opensprinkler-card) ☆`88`
-- Frontend plugin to control fans using percent values [finity69x2/fan-percent-button-row](https://github.com/finity69x2/fan-percent-button-row) ☆`40`
-- Github stats card for Home Assistant [maxwroc/github-flexi-card](https://github.com/maxwroc/github-flexi-card) ☆`33`
-- Provides a customizable button row [finity69x2/binary-control-button-row](https://github.com/finity69x2/binary-control-button-row) ☆`26`
-- Frontend plugin to control fans using preset modes [finity69x2/fan-mode-button-row](https://github.com/finity69x2/fan-mode-button-row) ☆`18`
+- Neumorphic card with templated text [Savjee/button-text-card](https://github.com/Savjee/button-text-card) ☆`131`
+- Collects OpenSprinkler status on one card [rianadon/opensprinkler-card](https://github.com/rianadon/opensprinkler-card) ☆`88`
+- Two or three preset speeds for a fan [finity69x2/fan-percent-button-row](https://github.com/finity69x2/fan-percent-button-row) ☆`40`
+- Shows the GitHub stats you choose [maxwroc/github-flexi-card](https://github.com/maxwroc/github-flexi-card) ☆`33`
+- On and off buttons for any binary entity [finity69x2/binary-control-button-row](https://github.com/finity69x2/binary-control-button-row) ☆`26`
+- Two or three preset modes for a fan [finity69x2/fan-mode-button-row](https://github.com/finity69x2/fan-mode-button-row) ☆`18`
 
 <a id="dashboards--themes"></a>
 **Themes**
 
 - Themes inspired by iOS Dark and Light Mode [basnijholt/lovelace-ios-themes](https://github.com/basnijholt/lovelace-ios-themes) ☆`892`
-- Neumorphic theme for Home Assistant Lovelace [qiz-li/lovelace-soft-ui](https://github.com/qiz-li/lovelace-soft-ui) ☆`892`
-- LCARS theme for Home Assistant [th3jesta/ha-lcars](https://github.com/th3jesta/ha-lcars) ☆`618`
+- Neumorphic theme, no longer maintained [qiz-li/lovelace-soft-ui](https://github.com/qiz-li/lovelace-soft-ui) ☆`892`
+- Star Trek LCARS theme [th3jesta/ha-lcars](https://github.com/th3jesta/ha-lcars) ☆`618`
 - Theme and cards in light and dark palettes [acosta290/fluvy](https://github.com/acosta290/fluvy) ☆`534`
 - Soothing pastel theme for Home Assistant [catppuccin/home-assistant](https://github.com/catppuccin/home-assistant) ☆`523`
 - Material Design 3 Theme for Home Assistant [Nerwyn/material-you-theme](https://github.com/Nerwyn/material-you-theme) ☆`491`
-- A Calm and Clean Theme for Home Assistant [TilmanGriesel/graphite](https://github.com/TilmanGriesel/graphite) ☆`483`
-- Theme inspired by visionOS for Home Assistant [Nezz/homeassistant-visionos-theme](https://github.com/Nezz/homeassistant-visionos-theme) ☆`454`
+- Dark, light, and e-ink theme [TilmanGriesel/graphite](https://github.com/TilmanGriesel/graphite) ☆`483`
+- Liquid Glass theme for iOS and visionOS [Nezz/homeassistant-visionos-theme](https://github.com/Nezz/homeassistant-visionos-theme) ☆`454`
 - Dark Blue Theme for Home Assistant [aFFekopp/noctis](https://github.com/aFFekopp/noctis) ☆`314`
-- Additional themes for Lovelace Mushroom Cards [piitaya/lovelace-mushroom-themes](https://github.com/piitaya/lovelace-mushroom-themes) ☆`314`
-- Synthwave inspired theme for Home Assistant [bbbenji/synthwave-hass](https://github.com/bbbenji/synthwave-hass) ☆`208`
+- Only the square and shadow Mushroom themes [piitaya/lovelace-mushroom-themes](https://github.com/piitaya/lovelace-mushroom-themes) ☆`314`
+- Synthwave theme, no longer maintained [bbbenji/synthwave-hass](https://github.com/bbbenji/synthwave-hass) ☆`208`
 - A Dark Theme for Home Assistant [seangreen2/slate_theme](https://github.com/seangreen2/slate_theme) ☆`142`
-- Theme - A dark, electric blue theme that reminds the movie Your Name. [Nihvel/your_name](https://github.com/Nihvel/your_name) ☆`61`
-- Cyberpunk 2077 GUI inspied Home Assistant theme [flejz/hass-cyberpunk-2077-theme](https://github.com/flejz/hass-cyberpunk-2077-theme) ☆`73`
+- Dark theme inspired by the film Your Name [Nihvel/your_name](https://github.com/Nihvel/your_name) ☆`61`
+- Cyberpunk 2077 interface theme [flejz/hass-cyberpunk-2077-theme](https://github.com/flejz/hass-cyberpunk-2077-theme) ☆`73`
 - Midnight theme for Home Assistant [home-assistant-community-themes/midnight](https://github.com/home-assistant-community-themes/midnight) ☆`55`
 - Nordic-inspired light and dark themes with blue variants. [coltondick/nordic-theme-main](https://github.com/coltondick/nordic-theme-main) ☆`45`
 - Animated icons for default Home Assistant weather card [wowgamr/animated-weather-card](https://github.com/wowgamr/animated-weather-card) ☆`30`
@@ -1262,7 +1262,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. SmartThinQ LG devices [ollo69/ha-smartthinq-sensors](https://github.com/ollo69/ha-smartthinq-sensors) ☆`1,335`
 1. Frigate integration for Home Assistant [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) ☆`1,325`
 1. Full featured Thermostat: presets, window, motion [jmcollin78/versatile_thermostat](https://github.com/jmcollin78/versatile_thermostat) ☆`1,323`
-1. Battery state card for Home Assistant [maxwroc/battery-state-card](https://github.com/maxwroc/battery-state-card) ☆`1,299`
+1. Shows the battery level of devices [maxwroc/battery-state-card](https://github.com/maxwroc/battery-state-card) ☆`1,299`
 1. Links multiple home-assistant instances [custom-components/remote_homeassistant](https://github.com/custom-components/remote_homeassistant) ☆`1,297`
 1. Edits device schedules for the scheduler component [nielsfaber/scheduler-card](https://github.com/nielsfaber/scheduler-card) ☆`1,294`
 1. The power of energy measurements in your house [klaasnicolaas/home-assistant-glow](https://github.com/klaasnicolaas/home-assistant-glow) ☆`1,284`
@@ -1277,12 +1277,12 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Visual editor for ESPHome displays [koosoli/ESPHomeDesigner](https://github.com/koosoli/ESPHomeDesigner) ☆`1,171`
 1. Home Assistant integration for Anker Solix Power devices [thomluther/ha-anker-solix](https://github.com/thomluther/ha-anker-solix) ☆`1,146`
 1. Brand icons you call with the phu: prefix [elax46/custom-brand-icons](https://github.com/elax46/custom-brand-icons) ☆`1,134`
-1. Apple TV, Amazon Fire TV, Chromecast, Homatics, NVIDIA Shield [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,122`
+1. Remotes drawn to look like the physical ones [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,122`
 1. Control devices through Alice or Marusia [dext0r/yandex_smart_home](https://github.com/dext0r/yandex_smart_home) ☆`1,106`
 1. Home Assistant Presence Simulation [slashback100/presence_simulation](https://github.com/slashback100/presence_simulation) ☆`1,105`
 1. Beautiful and modern Theme [wessamlauf/homeassistant-frosted-glass-themes](https://github.com/wessamlauf/homeassistant-frosted-glass-themes) ☆`1,086`
 1. Shows production, storage, and use in 2.5D [ReikanYsora/Helios](https://github.com/ReikanYsora/Helios) ☆`1,083`
-1. ESPHome component to monitor and control a Jikong Battery [syssi/esphome-jk-bms](https://github.com/syssi/esphome-jk-bms) ☆`1,066`
+1. Controls entities from a Stream Deck and shows state [cgiesche/streamdeck-homeassistant](https://github.com/cgiesche/streamdeck-homeassistant) ☆`1,066`
 
 
 ---
