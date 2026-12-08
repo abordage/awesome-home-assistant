@@ -219,6 +219,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Controls a Xiaomi pedestal fan [fineemb/lovelace-fan-xiaomi](https://github.com/fineemb/lovelace-fan-xiaomi) ☆`41`
 - Reusable card templates, synced across dashboards [daredoes/linked-lovelace-ui](https://github.com/daredoes/linked-lovelace-ui) ☆`34`
 - Shows torrents and can start or stop them [amaximus/transmission-card](https://github.com/amaximus/transmission-card) ☆`42`
+- Analog clock with a localized date [tomasrudh/analogclock](https://github.com/tomasrudh/analogclock) ☆`28`
 - Days between a date and today [a-p-z/datetime-card](https://github.com/a-p-z/datetime-card) ☆`23`
 - Controls a StarLine car alarm [Anonym-tsk/lovelace-starline-card](https://github.com/Anonym-tsk/lovelace-starline-card) ☆`38`
 - Fullscreen, zoom, and screen lock [mathoudebine/homeassistant-browser-control-card](https://github.com/mathoudebine/homeassistant-browser-control-card) ☆`27`
@@ -381,73 +382,73 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Dark theme inspired by the film Your Name [Nihvel/your_name](https://github.com/Nihvel/your_name) ☆`61`
 - Cyberpunk 2077 interface theme [flejz/hass-cyberpunk-2077-theme](https://github.com/flejz/hass-cyberpunk-2077-theme) ☆`73`
 - Midnight theme for Home Assistant [home-assistant-community-themes/midnight](https://github.com/home-assistant-community-themes/midnight) ☆`55`
-- Nordic-inspired light and dark themes with blue variants. [coltondick/nordic-theme-main](https://github.com/coltondick/nordic-theme-main) ☆`45`
+- Nordic light and dark themes, with blue variants [coltondick/nordic-theme-main](https://github.com/coltondick/nordic-theme-main) ☆`45`
 - Animated icons for default Home Assistant weather card [wowgamr/animated-weather-card](https://github.com/wowgamr/animated-weather-card) ☆`30`
-- Transparent Blue is a sleek, modern theme featuring a transparent [JOHLC/transparentblue](https://github.com/JOHLC/transparentblue) ☆`33`
-- Home Assistant theme based on Whatsapp's colors [robinwittebol/whatsapp-theme](https://github.com/robinwittebol/whatsapp-theme) ☆`18`
+- Transparent blue theme [JOHLC/transparentblue](https://github.com/JOHLC/transparentblue) ☆`33`
+- Light and dark theme in WhatsApp colors [robinwittebol/whatsapp-theme](https://github.com/robinwittebol/whatsapp-theme) ☆`18`
 
 <a id="dashboards--vacuums"></a>
 **Vacuums**
 
-- Vacuum cleaner card for Home Assistant Lovelace UI [denysdovhan/vacuum-card](https://github.com/denysdovhan/vacuum-card) ☆`1,275`
+- Shows and controls a robot vacuum [denysdovhan/vacuum-card](https://github.com/denysdovhan/vacuum-card) ☆`1,275`
 
 <a id="dashboards--weather"></a>
 **Weather**
 
-- Animated weather radar: RainViewer, NOAA and DWD radar [jpettitt/weather-radar-card](https://github.com/jpettitt/weather-radar-card) ☆`480`
+- Animated rain radar from RainViewer, NOAA, and DWD [jpettitt/weather-radar-card](https://github.com/jpettitt/weather-radar-card) ☆`480`
 - Upcoming weather as a colored hourly bar [decompil3d/lovelace-hourly-weather](https://github.com/decompil3d/lovelace-hourly-weather) ☆`411`
-- Weather condition card. [r-renato/ha-card-weather-conditions](https://github.com/r-renato/ha-card-weather-conditions) ☆`300`
+- Weather, forecast, marine data, and alerts [r-renato/ha-card-weather-conditions](https://github.com/r-renato/ha-card-weather-conditions) ☆`300`
 - Meteoalarm, Meteo-France and DWD severe weather warnings [MrBartusek/MeteoalarmCard](https://github.com/MrBartusek/MeteoalarmCard) ☆`169`
-- Card for the ColorfulClouds weather [fineemb/lovelace-colorfulclouds-weather-card](https://github.com/fineemb/lovelace-colorfulclouds-weather-card) ☆`123`
-- Carte dediee a l'integration Meteo-France [hacf-fr/lovelace-meteofrance-weather-card](https://github.com/hacf-fr/lovelace-meteofrance-weather-card) ☆`92`
-- Lovalace Card for the AstroWeather Integration [mawinkler/astroweather-card](https://github.com/mawinkler/astroweather-card) ☆`40`
-- An analog clock for Home Assistant Lovelace [tomasrudh/analogclock](https://github.com/tomasrudh/analogclock) ☆`28`
+- 15-day ColorfulClouds weather forecast [fineemb/lovelace-colorfulclouds-weather-card](https://github.com/fineemb/lovelace-colorfulclouds-weather-card) ☆`123`
+- Meteo-France forecast, rain, and alerts [hacf-fr/lovelace-meteofrance-weather-card](https://github.com/hacf-fr/lovelace-meteofrance-weather-card) ☆`92`
+- Astrophotography conditions from AstroWeather [mawinkler/astroweather-card](https://github.com/mawinkler/astroweather-card) ☆`40`
 ## ESPHome
 
 
 <a id="esphome--appliances"></a>
 **Appliances**
 
-- Interact with Tesla vehicles over BLE using ESPHome [yoziru/esphome-tesla-ble](https://github.com/yoziru/esphome-tesla-ble) ☆`376`
 - Philips 2200 and 3200 coffee machines [TillFleisch/ESPHome-Philips-Smart-Coffee](https://github.com/TillFleisch/ESPHome-Philips-Smart-Coffee) ☆`314`
-- ESPHome Custom Component for the iGrill Bluetooth Thermometers [bendikwa/esphome-igrill](https://github.com/bendikwa/esphome-igrill) ☆`76`
+- Reads iGrill and Pulse BBQ thermometer values [bendikwa/esphome-igrill](https://github.com/bendikwa/esphome-igrill) ☆`76`
 
 <a id="esphome--bluetooth"></a>
 **Bluetooth**
 
+- Controls a Tesla over Bluetooth, on an ESP32 [yoziru/esphome-tesla-ble](https://github.com/yoziru/esphome-tesla-ble) ☆`376`
 - Tested devices that proxy Bluetooth [esphome/bluetooth-proxies](https://github.com/esphome/bluetooth-proxies) ☆`373`
-- Custom components for ESPHome [aronsky/esphome-components](https://github.com/aronsky/esphome-components) ☆`100`
-- All of my ESPHome configuration files [barrenechea/esphome-config-files](https://github.com/barrenechea/esphome-config-files) ☆`18`
+- Controls lamps and fans over BLE advertising [aronsky/esphome-components](https://github.com/aronsky/esphome-components) ☆`100`
+- ESPHome configs, including AirTag-style trackers [barrenechea/esphome-config-files](https://github.com/barrenechea/esphome-config-files) ☆`18`
 
 <a id="esphome--components"></a>
 **Components**
 
-- ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 [esphome/esphome](https://github.com/esphome/esphome) ☆`12,251`
-- Drivers / components for ESPHome [slimcdk/esphome-custom-components](https://github.com/slimcdk/esphome-custom-components) ☆`76`
+- Controls ESP32, ESP8266, BK72xx, and RP2040 from config files [esphome/esphome](https://github.com/esphome/esphome) ☆`12,251`
+- Personal ESPHome components, some now upstream [ssieb/esphome_components](https://github.com/ssieb/esphome_components) ☆`253`
+- ESPHome components for MIoT devices [dhewg/esphome-miot](https://github.com/dhewg/esphome-miot) ☆`244`
+- Trinamic stepper drivers for ESPHome [slimcdk/esphome-custom-components](https://github.com/slimcdk/esphome-custom-components) ☆`76`
 
 <a id="esphome--energy"></a>
 **Energy**
 
 - ESPHome component to monitor and control a Jikong Battery [syssi/esphome-jk-bms](https://github.com/syssi/esphome-jk-bms) ☆`1,066`
-- ESPHome to add support for the Emporia Vue 2 energy monitor [emporia-vue-local/esphome](https://github.com/emporia-vue-local/esphome) ☆`824`
-- Victron Mppt charger ve.direct to esphome node [KinDR007/VictronMPPT-ESPHOME](https://github.com/KinDR007/VictronMPPT-ESPHOME) ☆`419`
-- Read Victron devices over Bluetooth [Fabian-Schmidt/esphome-victron_ble](https://github.com/Fabian-Schmidt/esphome-victron_ble) ☆`419`
-- ESPHome for reading P1 data from electricity meters. [psvanstrom/esphome-p1reader](https://github.com/psvanstrom/esphome-p1reader) ☆`348`
+- Local Emporia Vue readings, every 5 seconds [emporia-vue-local/esphome](https://github.com/emporia-vue-local/esphome) ☆`824`
+- Reads Victron devices over the VE.Direct port [KinDR007/VictronMPPT-ESPHOME](https://github.com/KinDR007/VictronMPPT-ESPHOME) ☆`419`
+- Victron sensor data from Bluetooth ads [Fabian-Schmidt/esphome-victron_ble](https://github.com/Fabian-Schmidt/esphome-victron_ble) ☆`419`
+- ESPHome components for wireless M-Bus meter reading [SzczepanLeon/esphome-components](https://github.com/SzczepanLeon/esphome-components) ☆`362`
+- Reads Swedish electricity meters over the P1 port [psvanstrom/esphome-p1reader](https://github.com/psvanstrom/esphome-p1reader) ☆`348`
 - ESPHome component to monitor and control a pipsolar inverter [syssi/esphome-pipsolar](https://github.com/syssi/esphome-pipsolar) ☆`162`
-- ESPHome components for UPS monitoring and other hardware [bullshit/esphome-components](https://github.com/bullshit/esphome-components) ☆`109`
-- Supports DLMS/Cosem IEC IEC 62056-21 Mode E (Hdlc), session [latonita/esphome-dlms-cosem](https://github.com/latonita/esphome-dlms-cosem) ☆`46`
+- Monitors an APC or CyberPower UPS over USB [bullshit/esphome-components](https://github.com/bullshit/esphome-components) ☆`109`
+- Reads DLMS/COSEM electricity meters [latonita/esphome-dlms-cosem](https://github.com/latonita/esphome-dlms-cosem) ☆`46`
 
 <a id="esphome--environment"></a>
 **Environment**
 
 - Local control for Panasonic air conditioners [DomiStyle/esphome-panasonic-ac](https://github.com/DomiStyle/esphome-panasonic-ac) ☆`419`
-- Esphome-econet is a package for controlling a Rheem [esphome-econet/esphome-econet](https://github.com/esphome-econet/esphome-econet) ☆`384`
-- ESPHome component for AUX based air conditioners. [GrKoR/esphome_aux_ac_component](https://github.com/GrKoR/esphome_aux_ac_component) ☆`383`
+- Controls Rheem heaters and HVAC without the cloud [esphome-econet/esphome-econet](https://github.com/esphome-econet/esphome-econet) ☆`384`
+- ESPHome component for AUX air conditioners [GrKoR/esphome_aux_ac_component](https://github.com/GrKoR/esphome_aux_ac_component) ☆`383`
 - Controls Samsung HVAC units over the bus [omerfaruk-aran/esphome_samsung_hvac_bus](https://github.com/omerfaruk-aran/esphome_samsung_hvac_bus) ☆`330`
-- VoIP Stack and ESPHome: SIP audio/video calls, dashboard [n-IA-hane/esphome-intercom](https://github.com/n-IA-hane/esphome-intercom) ☆`312`
 - Wired controller for LG HVAC units using ESPHome [JanM321/esphome-lg-controller](https://github.com/JanM321/esphome-lg-controller) ☆`303`
-- ESPHome Ecodan heatpump [gekkekoe/esphome-ecodan-hp](https://github.com/gekkekoe/esphome-ecodan-hp) ☆`238`
-- ESPHome components for MIoT devices [dhewg/esphome-miot](https://github.com/dhewg/esphome-miot) ☆`244`
+- Controls an Ecodan heat pump over CN105 [gekkekoe/esphome-ecodan-hp](https://github.com/gekkekoe/esphome-ecodan-hp) ☆`238`
 - Esphome components for nibe heat pumps [elupus/esphome-nibe](https://github.com/elupus/esphome-nibe) ☆`129`
 - Local control for Panasonic fresh-air units [ShadowZZP/esphome-panasonic-erv](https://github.com/ShadowZZP/esphome-panasonic-erv) ☆`21`
 
@@ -455,23 +456,22 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 **Light**
 
 - ESPHome integration for the Xiaomi Mijia Bedside Lamp [mmakaay/esphome-xiaomi_bslamp2](https://github.com/mmakaay/esphome-xiaomi_bslamp2) ☆`314`
-- My collection of components for esphome [ssieb/esphome_components](https://github.com/ssieb/esphome_components) ☆`253`
-- ESPHome custom firmware for ESP32 based Yeelight [syssi/esphome-yeelight-ceiling-light](https://github.com/syssi/esphome-yeelight-ceiling-light) ☆`243`
-- ESPHOME to control DMX-512 devices via UART + RS485 module [andyboeh/esphome-dmx512](https://github.com/andyboeh/esphome-dmx512) ☆`76`
+- Firmware for Yeelight ceiling lights [syssi/esphome-yeelight-ceiling-light](https://github.com/syssi/esphome-yeelight-ceiling-light) ☆`243`
+- Controls DMX512 devices over UART and RS485 [andyboeh/esphome-dmx512](https://github.com/andyboeh/esphome-dmx512) ☆`76`
 
 <a id="esphome--network"></a>
 **Network**
 
-- ESPHome components for wireless M-Bus meter reading [SzczepanLeon/esphome-components](https://github.com/SzczepanLeon/esphome-components) ☆`362`
-- Apple HomeKit for ESPHome - Alpha WIP [rednblkx/HAP-ESPHome](https://github.com/rednblkx/HAP-ESPHome) ☆`341`
+- HomeKit support for ESPHome on an ESP32 [rednblkx/HAP-ESPHome](https://github.com/rednblkx/HAP-ESPHome) ☆`341`
+- SIP phone system for Home Assistant and ESP32 [n-IA-hane/esphome-intercom](https://github.com/n-IA-hane/esphome-intercom) ☆`312`
 - ESPHome UART-over-TCP components and transparent UART [nebulous/esphome-uart-link](https://github.com/nebulous/esphome-uart-link) ☆`30`
-- ESPHome GPS/PPS driven NTP server for home lab use [tiehfood/esphome-gps-pps-ntp-server](https://github.com/tiehfood/esphome-gps-pps-ntp-server) ☆`20`
+- Stratum-1 NTP server timed by GPS and PPS [tiehfood/esphome-gps-pps-ntp-server](https://github.com/tiehfood/esphome-gps-pps-ntp-server) ☆`20`
 
 <a id="esphome--security"></a>
 **Security**
 
-- Ratgdo for ESPHome [ratgdo/esphome-ratgdo](https://github.com/ratgdo/esphome-ratgdo) ☆`569`
-- ESPHome firmware configuration and recipes [konnected-io/konnected-esphome](https://github.com/konnected-io/konnected-esphome) ☆`146`
+- Controls a garage door opener over Wi-Fi [ratgdo/esphome-ratgdo](https://github.com/ratgdo/esphome-ratgdo) ☆`569`
+- ESPHome firmware for Konnected alarm hardware [konnected-io/konnected-esphome](https://github.com/konnected-io/konnected-esphome) ☆`146`
 - ESPHome lock platform for Nuki Smartlock [uriyacovy/ESPHome_nuki_lock](https://github.com/uriyacovy/ESPHome_nuki_lock) ☆`132`
 - Various esphome external components for auto loading [Dilbert66/esphome-components](https://github.com/Dilbert66/esphome-components) ☆`26`
 
@@ -1189,7 +1189,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Xiaomi Home Integration for Home Assistant [XiaoMi/ha_xiaomi_home](https://github.com/XiaoMi/ha_xiaomi_home) ☆`22,408`
 1. Zigbee to MQTT bridge, get rid of your proprietary Zigbee [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,901`
 1. Low-latency camera streaming gateway [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`14,845`
-1. ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 [esphome/esphome](https://github.com/esphome/esphome) ☆`12,251`
+1. Controls ESP32, ESP8266, BK72xx, and RP2040 from config files [esphome/esphome](https://github.com/esphome/esphome) ☆`12,251`
 1. Cloud replacement for vacuum robots enabling local-only operation [Hypfer/Valetudo](https://github.com/Hypfer/Valetudo) ☆`10,113`
 1. Wi-Fi motion sensing for ESP32 [francescopace/espectre](https://github.com/francescopace/espectre) ☆`9,942`
 1. Control the system from AI assistants [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,347`
@@ -1239,8 +1239,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Fills cards with entities that match a filter [thomasloven/lovelace-auto-entities](https://github.com/thomasloven/lovelace-auto-entities) ☆`1,848`
 1. Local voice satellite on an Echo Dot [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) ☆`1,784`
 1. Minimalistic media card for Home Assistant Lovelace UI [kalkih/mini-media-player](https://github.com/kalkih/mini-media-player) ☆`1,736`
-1. Touch panel kiosk for a Linux device [leukipp/touchkio](https://github.com/leukipp/touchkio) ☆`1,720`
 1. Community app repository, added by default [hassio-addons/repository](https://github.com/hassio-addons/repository) ☆`1,720`
+1. Touch panel kiosk for a Linux device [leukipp/touchkio](https://github.com/leukipp/touchkio) ☆`1,720`
 1. Calculate estimated power consumption of lights [bramstroker/homeassistant-powercalc](https://github.com/bramstroker/homeassistant-powercalc) ☆`1,671`
 1. Control devices by mapping them onto an SVG [ExperienceLovelace/ha-floorplan](https://github.com/ExperienceLovelace/ha-floorplan) ☆`1,668`
 1. Local voice assistant for old Echo devices [wilbowes/EchoMuse](https://github.com/wilbowes/EchoMuse) ☆`1,648`
@@ -1266,7 +1266,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Links multiple home-assistant instances [custom-components/remote_homeassistant](https://github.com/custom-components/remote_homeassistant) ☆`1,297`
 1. Edits device schedules for the scheduler component [nielsfaber/scheduler-card](https://github.com/nielsfaber/scheduler-card) ☆`1,294`
 1. The power of energy measurements in your house [klaasnicolaas/home-assistant-glow](https://github.com/klaasnicolaas/home-assistant-glow) ☆`1,284`
-1. Vacuum cleaner card for Home Assistant Lovelace UI [denysdovhan/vacuum-card](https://github.com/denysdovhan/vacuum-card) ☆`1,275`
+1. Shows and controls a robot vacuum [denysdovhan/vacuum-card](https://github.com/denysdovhan/vacuum-card) ☆`1,275`
 1. Haier smart home appliances [banto6/haier](https://github.com/banto6/haier) ☆`1,268`
 1. Controls how cards are placed on a view [thomasloven/lovelace-layout-card](https://github.com/thomasloven/lovelace-layout-card) ☆`1,266`
 1. Live camera view, with clips and snapshots [dermotduffy/advanced-camera-card](https://github.com/dermotduffy/advanced-camera-card) ☆`1,239`
@@ -1282,7 +1282,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Home Assistant Presence Simulation [slashback100/presence_simulation](https://github.com/slashback100/presence_simulation) ☆`1,105`
 1. Beautiful and modern Theme [wessamlauf/homeassistant-frosted-glass-themes](https://github.com/wessamlauf/homeassistant-frosted-glass-themes) ☆`1,086`
 1. Shows production, storage, and use in 2.5D [ReikanYsora/Helios](https://github.com/ReikanYsora/Helios) ☆`1,083`
-1. Controls entities from a Stream Deck and shows state [cgiesche/streamdeck-homeassistant](https://github.com/cgiesche/streamdeck-homeassistant) ☆`1,066`
+1. ESPHome component to monitor and control a Jikong Battery [syssi/esphome-jk-bms](https://github.com/syssi/esphome-jk-bms) ☆`1,066`
 
 
 ---
