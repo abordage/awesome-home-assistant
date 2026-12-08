@@ -90,84 +90,84 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 
 ## Add-ons
 
-- My homeassistant addons [alexbelgium/hassio-addons](https://github.com/alexbelgium/hassio-addons) ☆`2,671`
+- Repository of extra add-ons from one maintainer [alexbelgium/hassio-addons](https://github.com/alexbelgium/hassio-addons) ☆`2,671`
 - The official Apps repository for Home Assistant [home-assistant/apps](https://github.com/home-assistant/apps) ☆`2,286`
 - Official Zigbee2MQTT Home Assistant add-on [zigbee2mqtt/hassio-zigbee2mqtt](https://github.com/zigbee2mqtt/hassio-zigbee2mqtt) ☆`2,046`
-- Home Assistant Community Apps [hassio-addons/repository](https://github.com/hassio-addons/repository) ☆`1,720`
-- Remote access without opening ports [homeassistant-apps/app-cloudflared](https://github.com/homeassistant-apps/app-cloudflared) ☆`1,600`
-- Studio Code Server - Home Assistant Community Apps [hassio-addons/app-vscode](https://github.com/hassio-addons/app-vscode) ☆`698`
-- Node-RED - Home Assistant Community Apps [hassio-addons/app-node-red](https://github.com/hassio-addons/app-node-red) ☆`663`
-- Tailscale - Home Assistant Community App [hassio-addons/app-tailscale](https://github.com/hassio-addons/app-tailscale) ☆`579`
-- AdGuard Home - Home Assistant Community Apps [hassio-addons/app-adguard-home](https://github.com/hassio-addons/app-adguard-home) ☆`566`
-- Advanced SSH & Web Terminal - Home Assistant Community Apps [hassio-addons/app-ssh](https://github.com/hassio-addons/app-ssh) ☆`553`
-- Grocy - Home Assistant Community Apps [hassio-addons/app-grocy](https://github.com/hassio-addons/app-grocy) ☆`466`
-- UniFi Network Application - Home Assistant Community Apps [hassio-addons/app-unifi](https://github.com/hassio-addons/app-unifi) ☆`394`
-- AirCast - Home Assistant Community Apps [hassio-addons/app-aircast](https://github.com/hassio-addons/app-aircast) ☆`412`
-- MotionEye - Home Assistant Community Apps [hassio-addons/app-motioneye](https://github.com/hassio-addons/app-motioneye) ☆`340`
-- Grafana - Home Assistant Community Apps [hassio-addons/app-grafana](https://github.com/hassio-addons/app-grafana) ☆`284`
-- Spotify Connect - Home Assistant Community Apps [hassio-addons/app-spotify-connect](https://github.com/hassio-addons/app-spotify-connect) ☆`265`
-- TasmoAdmin - Home Assistant Community Apps [hassio-addons/app-tasmoadmin](https://github.com/hassio-addons/app-tasmoadmin) ☆`262`
-- Music Assistant add-on [music-assistant/home-assistant-addon](https://github.com/music-assistant/home-assistant-addon) ☆`222`
-- InfluxDB - Home Assistant Community Apps [hassio-addons/app-influxdb](https://github.com/hassio-addons/app-influxdb) ☆`205`
-- Plex Media Server - Home Assistant Community Apps [hassio-addons/app-plex](https://github.com/hassio-addons/app-plex) ☆`195`
-- Glances - Home Assistant Community Apps [hassio-addons/app-glances](https://github.com/hassio-addons/app-glances) ☆`193`
-- Traccar - Home Assistant Community Apps [hassio-addons/app-traccar](https://github.com/hassio-addons/app-traccar) ☆`160`
-- AirSonos - Home Assistant Community Apps [hassio-addons/app-airsonos](https://github.com/hassio-addons/app-airsonos) ☆`123`
-- Home Assistant Crowdsec Addons [crowdsecurity/home-assistant-addons](https://github.com/crowdsecurity/home-assistant-addons) ☆`100`
-- JupyterLab - Home Assistant Community Apps [hassio-addons/app-jupyterlab](https://github.com/hassio-addons/app-jupyterlab) ☆`71`
-- Tor - Home Assistant Community Apps [hassio-addons/app-tor](https://github.com/hassio-addons/app-tor) ☆`63`
-- Tautulli - Home Assistant Community Add-ons [hassio-addons/app-tautulli](https://github.com/hassio-addons/app-tautulli) ☆`46`
+- Community app repository, added by default [hassio-addons/repository](https://github.com/hassio-addons/repository) ☆`1,720`
+- Cloudflare tunnel for remote access, no open ports [homeassistant-apps/app-cloudflared](https://github.com/homeassistant-apps/app-cloudflared) ☆`1,600`
+- Browser VS Code with Home Assistant completion [hassio-addons/app-vscode](https://github.com/hassio-addons/app-vscode) ☆`698`
+- Wires devices, APIs, and services in a flow editor [hassio-addons/app-node-red](https://github.com/hassio-addons/app-node-red) ☆`663`
+- VPN that joins devices without opening ports [hassio-addons/app-tailscale](https://github.com/hassio-addons/app-tailscale) ☆`579`
+- DNS that blocks ads and trackers on the network [hassio-addons/app-adguard-home](https://github.com/hassio-addons/app-adguard-home) ☆`566`
+- SSH server and a web terminal in the frontend [hassio-addons/app-ssh](https://github.com/hassio-addons/app-ssh) ☆`553`
+- Stock, shopping lists, recipes, and chores [hassio-addons/app-grocy](https://github.com/hassio-addons/app-grocy) ☆`466`
+- Manages a UniFi network in the browser [hassio-addons/app-unifi](https://github.com/hassio-addons/app-unifi) ☆`394`
+- Sends AirPlay audio to Chromecast speakers [hassio-addons/app-aircast](https://github.com/hassio-addons/app-aircast) ☆`412`
+- Camera monitor and recorder on top of motion [hassio-addons/app-motioneye](https://github.com/hassio-addons/app-motioneye) ☆`340`
+- Queries, charts, and alerts on metrics [hassio-addons/app-grafana](https://github.com/hassio-addons/app-grafana) ☆`284`
+- Plays Spotify on the host, as a Connect target [hassio-addons/app-spotify-connect](https://github.com/hassio-addons/app-spotify-connect) ☆`265`
+- Manages Tasmota devices and updates their firmware [hassio-addons/app-tasmoadmin](https://github.com/hassio-addons/app-tasmoadmin) ☆`262`
+- Music library for local and online tracks [music-assistant/home-assistant-addon](https://github.com/music-assistant/home-assistant-addon) ☆`222`
+- InfluxDB 1.x database with Chronograf and Kapacitor [hassio-addons/app-influxdb](https://github.com/hassio-addons/app-influxdb) ☆`205`
+- Organizes and streams video, music, and photos [hassio-addons/app-plex](https://github.com/hassio-addons/app-plex) ☆`195`
+- System monitor in the browser, with export to InfluxDB [hassio-addons/app-glances](https://github.com/hassio-addons/app-glances) ☆`193`
+- GPS tracking server with no cloud [hassio-addons/app-traccar](https://github.com/hassio-addons/app-traccar) ☆`160`
+- Sends AirPlay audio to Sonos and UPnP players [hassio-addons/app-airsonos](https://github.com/hassio-addons/app-airsonos) ☆`123`
+- Runs CrowdSec and a firewall bouncer [crowdsecurity/home-assistant-addons](https://github.com/crowdsecurity/home-assistant-addons) ☆`100`
+- Notebooks with live code, equations, and charts [hassio-addons/app-jupyterlab](https://github.com/hassio-addons/app-jupyterlab) ☆`71`
+- Onion address for remote access, plus a SOCKS proxy [hassio-addons/app-tor](https://github.com/hassio-addons/app-tor) ☆`63`
+- Watches who played what on a Plex server [hassio-addons/app-tautulli](https://github.com/hassio-addons/app-tautulli) ☆`46`
 ## AppDaemon
 
 
 <a id="appdaemon--lighting"></a>
 **Lighting**
 
-- AppDaemon app that synchronizes rgb lights [NiklasReiche/ad-spotify-mood-lights-sync](https://github.com/NiklasReiche/ad-spotify-mood-lights-sync) ☆`46`
+- Spotify mood lights, closed to new users [NiklasReiche/ad-spotify-mood-lights-sync](https://github.com/NiklasReiche/ad-spotify-mood-lights-sync) ☆`46`
 
 <a id="appdaemon--other"></a>
 **Other**
 
-- Python Apps for Home Automation [AppDaemon/appdaemon](https://github.com/AppDaemon/appdaemon) ☆`970`
+- Runs Python automation apps and a wall dashboard [AppDaemon/appdaemon](https://github.com/AppDaemon/appdaemon) ☆`970`
 - NSPanel firmware styled like a dashboard [joBr99/nspanel-lovelace-ui](https://github.com/joBr99/nspanel-lovelace-ui) ☆`998`
-- Create controller-based automations with ease to control your home [xaviml/controllerx](https://github.com/xaviml/controllerx) ☆`372`
-- Qolsys IQ Panel 2+ gateway to an Home Assistant Alarm Control Panel [xaf/qolsysgw](https://github.com/xaf/qolsysgw) ☆`223`
-- Alexa (or other Smart Speakers) tell you the time [UbhiTS/ad-alexatalkingclock](https://github.com/UbhiTS/ad-alexatalkingclock) ☆`41`
+- Maps buttons and remotes to lights and scenes [xaviml/controllerx](https://github.com/xaviml/controllerx) ☆`372`
+- Gateway from a Qolsys IQ Panel to alarm entities [xaf/qolsysgw](https://github.com/xaf/qolsysgw) ☆`223`
+- Speaks the time and reminders on smart speakers [UbhiTS/ad-alexatalkingclock](https://github.com/UbhiTS/ad-alexatalkingclock) ☆`41`
 ## Automations
 
 
 <a id="automations--blueprints"></a>
 **Blueprints**
 
-- Curated collection of automation blueprints. [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,485`
-- Blueprint that automates window covers [hvorragend/ha-blueprints](https://github.com/hvorragend/ha-blueprints) ☆`179`
+- Importable automation blueprints, maintained as a set [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,485`
+- Window cover blueprint, with a trace analyzer [hvorragend/ha-blueprints](https://github.com/hvorragend/ha-blueprints) ☆`179`
 
 <a id="automations--runtimes"></a>
 **Runtimes**
 
-- Pyscript adds rich Python scripting to HASS [custom-components/pyscript](https://github.com/custom-components/pyscript) ☆`1,202`
-- HA that enables the creation of scheduler entities [nielsfaber/scheduler-component](https://github.com/nielsfaber/scheduler-component) ☆`936`
-- Companion component for Node-RED [zachowj/hass-node-red](https://github.com/zachowj/hass-node-red) ☆`591`
+- Python automations, with state bound to variables [custom-components/pyscript](https://github.com/custom-components/pyscript) ☆`1,202`
+- Runs device actions on a schedule [nielsfaber/scheduler-component](https://github.com/nielsfaber/scheduler-component) ☆`936`
+- Creates and updates entities from Node-RED [zachowj/hass-node-red](https://github.com/zachowj/hass-node-red) ☆`591`
 ## Clients
 
 - Home Assistant Companion for Android [home-assistant/android](https://github.com/home-assistant/android) ☆`4,112`
-- Turns an Android device into a kiosk [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite) ☆`3,226`
+- Android kiosk with voice, music, and a photo screen [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite) ☆`3,226`
 - Home Assistant for Apple platforms [home-assistant/iOS](https://github.com/home-assistant/iOS) ☆`2,438`
 - Touch panel kiosk for a Linux device [leukipp/touchkio](https://github.com/leukipp/touchkio) ☆`1,720`
-- Control devices from a Stream Deck [cgiesche/streamdeck-homeassistant](https://github.com/cgiesche/streamdeck-homeassistant) ☆`1,066`
-- Android app and integration to support the View [msp1974/ViewAssist_Companion_App](https://github.com/msp1974/ViewAssist_Companion_App) ☆`556`
-- Free, open-source desktop app and widget for Windows [Robertg761/HA-Desktop-Widget](https://github.com/Robertg761/HA-Desktop-Widget) ☆`112`
+- Controls entities from a Stream Deck and shows state [cgiesche/streamdeck-homeassistant](https://github.com/cgiesche/streamdeck-homeassistant) ☆`1,066`
+- Turns an Android device into a voice-controlled display [msp1974/ViewAssist_Companion_App](https://github.com/msp1974/ViewAssist_Companion_App) ☆`556`
+- Desktop widget for devices on Windows, macOS, and Linux [Robertg761/HA-Desktop-Widget](https://github.com/Robertg761/HA-Desktop-Widget) ☆`112`
 ## Dashboards
 
 
 <a id="dashboards--calendar"></a>
 **Calendar**
 
-- Sleek and highly customizable calendar card [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) ☆`1,353`
-- Advanced calendar card. [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive) ☆`692`
-- Custom card displaying a responsive overview [FamousWolf/week-planner-card](https://github.com/FamousWolf/week-planner-card) ☆`529`
-- TrashCard - indicates what type of trash will be picked [idaho/hassio-trash-card](https://github.com/idaho/hassio-trash-card) ☆`391`
-- A beautiful, custom Home Assistant calendar card [superdingo101/daylight-calendar-card](https://github.com/superdingo101/daylight-calendar-card) ☆`310`
+- Calendar card with four layouts and a visual editor [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) ☆`1,353`
+- Calendar card with an event list and a month view [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive) ☆`692`
+- Week view of events from one or more calendars [FamousWolf/week-planner-card](https://github.com/FamousWolf/week-planner-card) ☆`529`
+- Shows which trash is collected, from calendar events [idaho/hassio-trash-card](https://github.com/idaho/hassio-trash-card) ☆`391`
+- Calendar card with month, week, and agenda views [superdingo101/daylight-calendar-card](https://github.com/superdingo101/daylight-calendar-card) ☆`310`
 
 <a id="dashboards--cameras"></a>
 **Cameras**
@@ -1207,11 +1207,11 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Adaptive Lighting custom component for Home Assistant [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting) ☆`3,615`
 1. Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,437`
 1. Control Sonoff Devices with eWeLink (original) firmware over LAN [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) ☆`3,366`
-1. Turns an Android device into a kiosk [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite) ☆`3,226`
+1. Android kiosk with voice, music, and a photo screen [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite) ☆`3,226`
 1. Modern, fast custom dashboard [matt8707/ha-fusion](https://github.com/matt8707/ha-fusion) ☆`3,022`
 1. Integration to manage climate systems, TVs, fans and lights [smartHomeHub/SmartIR](https://github.com/smartHomeHub/SmartIR) ☆`2,878`
 1. Local control for Xiaomi and Aqara gateways [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) ☆`2,817`
-1. My homeassistant addons [alexbelgium/hassio-addons](https://github.com/alexbelgium/hassio-addons) ☆`2,671`
+1. Repository of extra add-ons from one maintainer [alexbelgium/hassio-addons](https://github.com/alexbelgium/hassio-addons) ☆`2,671`
 1. Lovelace button-card for home assistant [custom-cards/button-card](https://github.com/custom-cards/button-card) ☆`2,544`
 1. A Home Assistant Integration for Bambu Lab Printers [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) ☆`2,505`
 1. Home Assistant for Apple platforms [home-assistant/iOS](https://github.com/home-assistant/iOS) ☆`2,438`
@@ -1239,26 +1239,26 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Automatically populate the entities-list of cards [thomasloven/lovelace-auto-entities](https://github.com/thomasloven/lovelace-auto-entities) ☆`1,848`
 1. Local voice satellite on an Echo Dot [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) ☆`1,784`
 1. Minimalistic media card for Home Assistant Lovelace UI [kalkih/mini-media-player](https://github.com/kalkih/mini-media-player) ☆`1,736`
-1. Home Assistant Community Apps [hassio-addons/repository](https://github.com/hassio-addons/repository) ☆`1,720`
+1. Community app repository, added by default [hassio-addons/repository](https://github.com/hassio-addons/repository) ☆`1,720`
 1. Touch panel kiosk for a Linux device [leukipp/touchkio](https://github.com/leukipp/touchkio) ☆`1,720`
 1. Calculate estimated power consumption of lights [bramstroker/homeassistant-powercalc](https://github.com/bramstroker/homeassistant-powercalc) ☆`1,671`
 1. Control devices by mapping them onto an SVG [ExperienceLovelace/ha-floorplan](https://github.com/ExperienceLovelace/ha-floorplan) ☆`1,668`
 1. Local voice assistant for old Echo devices [wilbowes/EchoMuse](https://github.com/wilbowes/EchoMuse) ☆`1,648`
 1. Extra features for thermostatic radiator valves [KartoffelToby/better_thermostat](https://github.com/KartoffelToby/better_thermostat) ☆`1,609`
-1. Remote access without opening ports [homeassistant-apps/app-cloudflared](https://github.com/homeassistant-apps/app-cloudflared) ☆`1,600`
+1. Cloudflare tunnel for remote access, no open ports [homeassistant-apps/app-cloudflared](https://github.com/homeassistant-apps/app-cloudflared) ☆`1,600`
 1. ESP32 nodes for indoor positioning [ESPresense/ESPresense](https://github.com/ESPresense/ESPresense) ☆`1,554`
 1. Visual intelligence for your home. [valentinfrlch/ha-llmvision](https://github.com/valentinfrlch/ha-llmvision) ☆`1,543`
 1. Detects appliance cycles from a smart plug [3dg1luk43/ha_washdata](https://github.com/3dg1luk43/ha_washdata) ☆`1,535`
 1. Control Samsung appliances on the local network [mbillow/localthings](https://github.com/mbillow/localthings) ☆`1,527`
 1. Example Home Assistant Configs [geekofweek/homeassistant](https://github.com/geekofweek/homeassistant) ☆`1,492`
-1. Curated collection of automation blueprints. [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,485`
+1. Importable automation blueprints, maintained as a set [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,485`
 1. Conversation agent that controls devices [jekalmin/extended_openai_conversation](https://github.com/jekalmin/extended_openai_conversation) ☆`1,465`
 1. UI for facial recognition training [jakowenko/double-take](https://github.com/jakowenko/double-take) ☆`1,448`
 1. Cloud map [PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) ☆`1,439`
 1. Integration to manage Eufy Security devices as cameras, home [fuatakgun/eufy_security](https://github.com/fuatakgun/eufy_security) ☆`1,415`
 1. Minimal mobile-first dashboard [Clooos/Home-Assistant-Mobile-First](https://github.com/Clooos/Home-Assistant-Mobile-First) ☆`1,395`
 1. 3D floor plan you draw and control [Mastershort/neonplan3d](https://github.com/Mastershort/neonplan3d) ☆`1,372`
-1. Sleek and highly customizable calendar card [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) ☆`1,353`
+1. Calendar card with four layouts and a visual editor [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) ☆`1,353`
 1. SmartThinQ LG devices [ollo69/ha-smartthinq-sensors](https://github.com/ollo69/ha-smartthinq-sensors) ☆`1,335`
 1. Frigate integration for Home Assistant [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) ☆`1,325`
 1. Full featured Thermostat: presets, window, motion [jmcollin78/versatile_thermostat](https://github.com/jmcollin78/versatile_thermostat) ☆`1,323`
@@ -1272,7 +1272,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. A comprehensive camera card for Home Assistant [dermotduffy/advanced-camera-card](https://github.com/dermotduffy/advanced-camera-card) ☆`1,239`
 1. Integration to provide battery details of devices [andrew-codechimp/HA-Battery-Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) ☆`1,237`
 1. Power distribution card inspired by the official Energy [flixlix/power-flow-card-plus](https://github.com/flixlix/power-flow-card-plus) ☆`1,227`
-1. Pyscript adds rich Python scripting to HASS [custom-components/pyscript](https://github.com/custom-components/pyscript) ☆`1,202`
+1. Python automations, with state bound to variables [custom-components/pyscript](https://github.com/custom-components/pyscript) ☆`1,202`
 1. OpenID Connect authentication provider [christiaangoossens/hass-oidc-auth](https://github.com/christiaangoossens/hass-oidc-auth) ☆`1,199`
 1. Visual editor for ESPHome displays [koosoli/ESPHomeDesigner](https://github.com/koosoli/ESPHomeDesigner) ☆`1,171`
 1. Home Assistant integration for Anker Solix Power devices [thomluther/ha-anker-solix](https://github.com/thomluther/ha-anker-solix) ☆`1,146`
