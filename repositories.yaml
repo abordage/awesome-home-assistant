@@ -697,7 +697,7 @@ categories:
           - url: https://github.com/catppuccin/home-assistant
           - url: https://github.com/chaptergy/noctis-grey
           - url: https://github.com/coltondick/nordic-theme-main
-            description: "Nordic-inspired light and dark themes with blue variants."
+            description: "Nordic light and dark themes, with blue variants"
           - url: https://github.com/dickswart/swart_ninja_dark_theme
           - url: https://github.com/digitaljamie/google-theme
           - url: https://github.com/einschmidt/github_dark_theme
@@ -728,7 +728,7 @@ categories:
           - url: https://github.com/home-assistant-community-themes/vaporwave-pink
           - url: https://github.com/houtknots/uglychristmas-theme
           - url: https://github.com/johlc/transparentblue
-            description: "Transparent Blue is a sleek, modern theme featuring a transparent"
+            description: "Transparent blue theme"
           - url: https://github.com/juanmtech/google-theme
           - url: https://github.com/juanmtech/google_dark_theme
           - url: https://github.com/juanmtech/google_light_theme
@@ -760,6 +760,7 @@ categories:
           - url: https://github.com/qiz-li/lovelace-soft-ui
             description: "Neumorphic theme, no longer maintained"
           - url: https://github.com/robinwittebol/whatsapp-theme
+            description: "Light and dark theme in WhatsApp colors"
           - url: https://github.com/seangreen2/slate_theme
           - url: https://github.com/snakefist007/ha_vastayan_bond
           - url: https://github.com/tgcowell/waves
@@ -773,6 +774,7 @@ categories:
         repos:
           - url: https://github.com/benct/lovelace-xiaomi-vacuum-card
           - url: https://github.com/denysdovhan/vacuum-card
+            description: "Shows and controls a robot vacuum"
           - url: https://github.com/jeremywillans/lovelace-roomba-vacuum-card
       - name: Weather
         repos:
@@ -781,26 +783,28 @@ categories:
           - url: https://github.com/decompil3d/lovelace-hourly-weather
             description: "Upcoming weather as a colored hourly bar"
           - url: https://github.com/fineemb/lovelace-colorfulclouds-weather-card
-            description: "Card for the ColorfulClouds weather"
+            description: "15-day ColorfulClouds weather forecast"
           - url: https://github.com/fufar/simple-clock-card
           - url: https://github.com/georgesg/lovelace-time-picker-card
           - url: https://github.com/hacf-fr/lovelace-meteofrance-weather-card
-            description: "Carte dediee a l'integration Meteo-France"
+            description: "Meteo-France forecast, rain, and alerts"
           - url: https://github.com/imbuzi/meteo-france-weather-card
           - url: https://github.com/ironsheep/lovelace-lightning-detector-card
           - url: https://github.com/kalkih/simple-weather-card
           - url: https://github.com/makin-things/platinum-weather-card
           - url: https://github.com/makin-things/weather-radar-card
-            description: "Animated weather radar: RainViewer, NOAA and DWD radar"
+            description: "Animated rain radar from RainViewer, NOAA, and DWD"
           - url: https://github.com/mawinkler/astroweather-card
+            description: "Astrophotography conditions from AstroWeather"
           - url: https://github.com/mrbartusek/meteoalarmcard
             description: "Meteoalarm, Meteo-France and DWD severe weather warnings"
           - url: https://github.com/pkscout/simple-weather-clock
           - url: https://github.com/r-renato/ha-card-weather-conditions
-            description: "Weather condition card."
+            description: "Weather, forecast, marine data, and alerts"
           - url: https://github.com/sopelj/lovelace-kanji-clock-card
             description: "simple clock widget using Japanese Kanji for date"
           - url: https://github.com/tomasrudh/analogclock
+            description: "Analog clock with a localized date"
           - url: https://github.com/villhellm/lovelace-clock-card
           - url: https://github.com/wassy92x/lovelace-digital-clock
   - name: ESPHome
@@ -808,16 +812,19 @@ categories:
       - name: Appliances
         repos:
           - url: https://github.com/bendikwa/esphome-igrill
+            description: "Reads iGrill and Pulse BBQ thermometer values"
           - url: https://github.com/harryzz/jura-uart-esphome
           - url: https://github.com/lizbit-official/esphome-pumpsaver
           - url: https://github.com/tillfleisch/esphome-philips-smart-coffee
             description: "Philips 2200 and 3200 coffee machines"
           - url: https://github.com/yoziru/esphome-tesla-ble
-            description: "Interact with Tesla vehicles over BLE using ESPHome"
+            description: "Controls a Tesla over Bluetooth, on an ESP32"
       - name: Bluetooth
         repos:
           - url: https://github.com/aronsky/esphome-components
+            description: "Controls lamps and fans over BLE advertising"
           - url: https://github.com/barrenechea/esphome-config-files
+            description: "ESPHome configs, including AirTag-style trackers"
           - url: https://github.com/dmamontov/esphome-blekeyboard
           - url: https://github.com/esphome/bluetooth-proxies
             description: "Tested devices that proxy Bluetooth"
@@ -831,22 +838,24 @@ categories:
           - url: https://github.com/dzikus/esphome-xbot
             description: "ESPHome external component for electric scooters built around"
           - url: https://github.com/esphome/esphome
-            description: "ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040"
+            description: "Controls ESP32, ESP8266, BK72xx, and RP2040 from config files"
           - url: https://github.com/hostcc/esphome-component-dynamic-on-time
           - url: https://github.com/slimcdk/esphome-custom-components
+            description: "Trinamic stepper drivers for ESPHome"
       - name: Energy
         repos:
           - url: https://github.com/bullshit/esphome-components
-            description: "ESPHome components for UPS monitoring and other hardware"
+            description: "Monitors an APC or CyberPower UPS over USB"
           - url: https://github.com/emporia-vue-local/esphome
-            description: "ESPHome to add support for the Emporia Vue 2 energy monitor"
+            description: "Local Emporia Vue readings, every 5 seconds"
           - url: https://github.com/fabian-schmidt/esphome-victron_ble
-            description: "Read Victron devices over Bluetooth"
+            description: "Victron sensor data from Bluetooth ads"
           - url: https://github.com/kindr007/victronmppt-esphome
+            description: "Reads Victron devices over the VE.Direct port"
           - url: https://github.com/latonita/esphome-dlms-cosem
-            description: "Supports DLMS/Cosem IEC IEC 62056-21 Mode E (Hdlc), session"
+            description: "Reads DLMS/COSEM electricity meters"
           - url: https://github.com/psvanstrom/esphome-p1reader
-            description: "ESPHome for reading P1 data from electricity meters."
+            description: "Reads Swedish electricity meters over the P1 port"
           - url: https://github.com/samoswall/esphome-apc-ups
           - url: https://github.com/shammysha/esphome-mercury-200-2
           - url: https://github.com/syssi/esphome-jk-bms
@@ -860,17 +869,18 @@ categories:
             description: "Local control for Panasonic air conditioners"
           - url: https://github.com/elupus/esphome-nibe
           - url: https://github.com/esphome-econet/esphome-econet
-            description: "esphome-econet is a package for controlling a Rheem"
+            description: "Controls Rheem heaters and HVAC without the cloud"
           - url: https://github.com/gduteil/openthermgateway
           - url: https://github.com/gekkekoe/esphome-ecodan-hp
+            description: "Controls an Ecodan heat pump over CN105"
           - url: https://github.com/grkor/esphome_aux_ac_component
-            description: "ESPHome component for AUX based air conditioners."
+            description: "ESPHome component for AUX air conditioners"
           - url: https://github.com/janm321/esphome-lg-controller
             description: "Wired controller for LG HVAC units using ESPHome"
           - url: https://github.com/kpwhiver/opentherm-gateway-esphome
           - url: https://github.com/mvdnes/esphome-otgw
           - url: https://github.com/n-ia-hane/esphome-intercom
-            description: "VoIP Stack and ESPHome: SIP audio/video calls, dashboard"
+            description: "SIP phone system for Home Assistant and ESP32"
           - url: https://github.com/omerfaruk-aran/esphome_samsung_hvac_bus
             description: "Controls Samsung HVAC units over the bus"
           - url: https://github.com/palakis/esphome-native-hdmi-cec
@@ -880,14 +890,15 @@ categories:
         repos:
           - url: https://github.com/andrewjswan/esphome-components
           - url: https://github.com/andyboeh/esphome-dmx512
-            description: "ESPHOME to control DMX-512 devices via UART + RS485 module"
+            description: "Controls DMX512 devices over UART and RS485"
           - url: https://github.com/inspectortrinket/advanced_ac_dimmer
           - url: https://github.com/mdvorak/esphome-adaptive-lighting
           - url: https://github.com/mmakaay/esphome-xiaomi_bslamp2
             description: "ESPHome integration for the Xiaomi Mijia Bedside Lamp"
           - url: https://github.com/ssieb/esphome_components
+            description: "Personal ESPHome components, some now upstream"
           - url: https://github.com/syssi/esphome-yeelight-ceiling-light
-            description: "ESPHome custom firmware for ESP32 based Yeelight"
+            description: "Firmware for Yeelight ceiling lights"
       - name: Network
         repos:
           - url: https://github.com/gheine/esphome-airplay
@@ -901,20 +912,22 @@ categories:
           - url: https://github.com/nebulous/esphome-uart-link
             description: "ESPHome UART-over-TCP components and transparent UART"
           - url: https://github.com/rednblkx/hap-esphome
+            description: "HomeKit support for ESPHome on an ESP32"
           - url: https://github.com/robomagus/esphome-telnet-server
             description: "Telnet server implementation for ESPHome that implements"
           - url: https://github.com/szczepanleon/esphome-components
             description: "ESPHome components for wireless M-Bus meter reading"
           - url: https://github.com/tiehfood/esphome-gps-pps-ntp-server
-            description: "ESPHome GPS/PPS driven NTP server for home lab use"
+            description: "Stratum-1 NTP server timed by GPS and PPS"
       - name: Security
         repos:
           - url: https://github.com/bazuchan/esphome-ttlock
           - url: https://github.com/dilbert66/esphome-components
             description: "Various esphome external components for auto loading"
           - url: https://github.com/konnected-io/konnected-esphome
-            description: "ESPHome firmware configuration and recipes"
+            description: "ESPHome firmware for Konnected alarm hardware"
           - url: https://github.com/ratgdo/esphome-ratgdo
+            description: "Controls a garage door opener over Wi-Fi"
           - url: https://github.com/uriyacovy/esphome_nuki_lock
       - name: Sensors
         repos:
