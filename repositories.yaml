@@ -336,7 +336,7 @@ categories:
           - url: https://github.com/nielsfaber/scheduler-card
             description: "Edits device schedules for the scheduler component"
           - url: https://github.com/nyaran/myjdownloader-card
-            description: "displays downloads information provided by the MyJDownloader"
+            description: "JDownloader downloads, speed limit, play, and pause"
           - url: https://github.com/olen/lovelace-flower-card
             description: "Plant cards for readings and care tasks"
           - url: https://github.com/peetereczek/ztm-stop-card
@@ -457,7 +457,7 @@ categories:
           - url: https://github.com/finity69x2/cover-position-preset-row
             description: "Three preset positions for a cover"
           - url: https://github.com/frozenwizard/onlylocklock
-            description: "Custom entity rows that prevent users from unlocking a lock"
+            description: "Rows that allow lock, close, or arm, not the reverse"
           - url: https://github.com/georgezhao2010/lovelace-curtain-card
           - url: https://github.com/konnectedvn/lovelace-vertical-slider-cover-card
             description: "Vertical slider for a cover position"
@@ -810,7 +810,7 @@ categories:
           - url: https://github.com/r-renato/ha-card-weather-conditions
             description: "Weather, forecast, marine data, and alerts"
           - url: https://github.com/sopelj/lovelace-kanji-clock-card
-            description: "simple clock widget using Japanese Kanji for date"
+            description: "Clock card with the date and time in kanji"
           - url: https://github.com/villhellm/lovelace-clock-card
           - url: https://github.com/wassy92x/lovelace-digital-clock
   - name: ESPHome
@@ -842,11 +842,13 @@ categories:
           - url: https://github.com/dzikus/esphome-oclean
             description: "ESPHome component for Oclean toothbrushes: battery, dock state"
           - url: https://github.com/dzikus/esphome-omron
+            description: "Reads an Omron blood pressure cuff over BLE"
           - url: https://github.com/dzikus/esphome-xbot
             description: "ESPHome external component for electric scooters built around"
           - url: https://github.com/esphome/esphome
             description: "Controls ESP32, ESP8266, BK72xx, and RP2040 from config files"
           - url: https://github.com/hostcc/esphome-component-dynamic-on-time
+            description: "ESPHome schedule whose time can change"
           - url: https://github.com/slimcdk/esphome-custom-components
             description: "Trinamic stepper drivers for ESPHome"
           - url: https://github.com/ssieb/esphome_components
@@ -912,13 +914,13 @@ categories:
           - url: https://github.com/gheine/esphome-airplay
             description: "ESPHome external component: AirPlay 1 (RAOP) receiver as a media"
           - url: https://github.com/hencou/esphome_components
-            description: "ESPHome external components: Itho ventilation, MiLight/MiBoxer"
+            description: "Itho fans, MiLight, LD2410S, DCF77, and an I2C sniffer"
           - url: https://github.com/moellere/lorawan-for-esphome
             description: "LoRaWAN MAC for ESPHome - OTAA join + sensor uplinks"
           - url: https://github.com/n-ia-hane/esphome-intercom
             description: "SIP phone system for Home Assistant and ESP32"
           - url: https://github.com/n-ia-hane/esphome-voip-stack
-            description: "SIP phone component for ESPHome and ESP32: SIP/SDP/RTP"
+            description: "ESP32 SIP phone with calls and optional video"
           - url: https://github.com/nebulous/esphome-uart-link
             description: "ESPHome UART-over-TCP components and transparent UART"
           - url: https://github.com/rednblkx/hap-esphome
@@ -940,7 +942,7 @@ categories:
       - name: Sensors
         repos:
           - url: https://github.com/ananyevgv/esphome-components
-            description: "ESPHome component MQ sensor"
+            description: "Gas, particle, touch, wind, and radiation sensors"
           - url: https://github.com/djterentjev/esphome_jhm1200
           - url: https://github.com/erditech/erdi-lrf-home-assistant
             description: "ESPHome component + integration for UART laser"
@@ -1313,7 +1315,7 @@ categories:
           - url: https://github.com/custom-components/climate.programmable_thermostat
             description: "Target temperature follows a sensor"
           - url: https://github.com/cyberjunky/home-assistant-toon_boilerstatus
-            description: "reads and displays the boiler status values"
+            description: "Rooted Toon boiler temperature and pressure"
           - url: https://github.com/cyberjunky/home-assistant-toon_climate
             description: "Controls a rooted Toon thermostat"
           - url: https://github.com/cyr-ius/hass-heatzy
@@ -1566,7 +1568,7 @@ categories:
           - url: https://github.com/klaasnicolaas/home-assistant-glow
             description: "Reads a meter pulse LED with an ESPHome sensor"
           - url: https://github.com/kleinrotti/hass-senertec
-            description: "integration for Senertec energy units."
+            description: "Read-only sensors for Senertec Dachs heating units"
           - url: https://github.com/knudsvik/energyscore
             description: "score how energy is utilized based on price point"
           - url: https://github.com/kpoppel/homeassistant-eforsyning
@@ -1728,7 +1730,7 @@ categories:
           - url: https://github.com/dave-code-ruiz/elkbledom
             description: "BLE LED strips and bulbs: ELK, MELK, LEDBLE, and Xrocker"
           - url: https://github.com/dougrathbone/cgateweb-homeassistant
-            description: "add-on: Bridge Clipsal C-Bus lighting systems"
+            description: "Add-on that bridges Clipsal C-Bus to MQTT"
           - url: https://github.com/fsaris/home-assistant-awox
             description: "AwoX and Eglo mesh lights, development on hold"
           - url: https://github.com/hellqvio86/home_assistant_casambi
@@ -1991,7 +1993,7 @@ categories:
           - url: https://github.com/claudegel/sinope-gt125
             description: "Sinope MiWi devices on a local GT125"
           - url: https://github.com/cm000n/qss
-            description: "QuestDB State Storage (QSS) store entity states inside a QuestDB."
+            description: "Stores entity states in QuestDB"
           - url: https://github.com/creasoltech/home-assistant-creasol-dombus
           - url: https://github.com/crowbarz/ha-sql_json
           - url: https://github.com/custom-components/brewdog
@@ -2132,6 +2134,7 @@ categories:
           - url: https://github.com/kalanda/homeassistant-aemet-sensor
           - url: https://github.com/kartax/home-assistant-binance
           - url: https://github.com/killer0071234/ha-hiq
+            description: "Local HIQ lights, blinds, climate, and scenes"
           - url: https://github.com/kodi1/esp_wd
           - url: https://github.com/kodi1/meteoalarm
           - url: https://github.com/kodi1/songpal_m
@@ -2235,7 +2238,7 @@ categories:
           - url: https://github.com/rospogrigio/localtuya
             description: "Local Tuya switches, lights, covers, fans, and climate"
           - url: https://github.com/rrooggiieerr/homeassistant-xyscreens
-            description: "integration for XY Screens, See Max (and others?)"
+            description: "XY Screens and See Max projector screens and lifts"
           - url: https://github.com/rsnodgrass/hass-adtpulse
           - url: https://github.com/rsnodgrass/hass-helium
           - url: https://github.com/rsnodgrass/hass-integrations
@@ -2519,7 +2522,7 @@ categories:
           - url: https://github.com/stephan192/hochwasserportal
             description: "German river gauges from the state portals"
           - url: https://github.com/tamaygz/ha-catalunya-beaches
-            description: "Provides realtime catalan beach & bathing data from gencat"
+            description: "Catalan beach water, weather, and safety"
           - url: https://github.com/tomasmcguinness/homeassistant-mixergy
             description: "Mixergy tank charge, temperatures, and boost"
           - url: https://github.com/vinteo/hass-opensprinkler
@@ -2533,37 +2536,39 @@ categories:
           - url: https://github.com/astrandb/viva
             description: "modern integration for ViVa weather service from Swedish Sjofartsverket"
           - url: https://github.com/bremor/bureau_of_meteorology
-            description: "retrieving weather information from the Bureau"
+            description: "Australian Bureau of Meteorology weather"
           - url: https://github.com/briis/meteobridge
           - url: https://github.com/briis/weatherbit
           - url: https://github.com/caiosweet/home-assistant-custom-components-dpc-alert
-            description: "Italian Civil Protection weather"
+            description: "Italian civil protection alerts"
           - url: https://github.com/custom-components/weatheralerts
-            description: "integration that gives you a sensor with weather"
+            description: "US alerts from alerts.weather.gov"
           - url: https://github.com/cytech/home-assistant-wundergroundpws
             description: "Weather Underground station and forecast"
           - url: https://github.com/danieldiazi/homeassistant-meteogalicia
-            description: "integration that gives you weather info"
+            description: "Forecast for a chosen Galician municipality"
           - url: https://github.com/dolezsa/thermal_comfort
             description: "Dew point, heat index, and feels-like temperatures"
           - url: https://github.com/eifinger/hass-here-weather
           - url: https://github.com/fineemb/colorfulclouds-weather
-            description: "ColorfulClouds weather integration"
+            description: "Caiyun forecast and the rest of its weather data"
           - url: https://github.com/finity69x2/nws_alerts
             description: "US National Weather Service alerts"
           - url: https://github.com/fl550/dwd_weather
             description: "German DWD forecast, radar, pollen, and warnings"
           - url: https://github.com/garbled1/homeassistant_ecowitt
           - url: https://github.com/golles/ha-knmi
-            description: "integrates KNMI weather service (via Weerlive.nl)"
+            description: "KNMI weather for the Netherlands via Weerlive"
           - url: https://github.com/hellowlol/ha-tide
           - url: https://github.com/hg1337/homeassistant-dwd
-            description: "integrates weather data (measurements and forecasts)"
+            description: "DWD station measurements and forecasts"
           - url: https://github.com/iatkachenko/ha-yandexweather
+            description: "Yandex weather forecast and sensors"
           - url: https://github.com/jugla/worldtidesinfocustom
           - url: https://github.com/limych/ha-car_wash
             description: "Says if the coming weather suits a car wash"
           - url: https://github.com/limych/ha-gismeteo
+            description: "Gismeteo forecast and sensors"
           - url: https://github.com/limych/ha-narodmon
             description: "Nearest Narodmon sensors of a chosen type"
           - url: https://github.com/limych/ha-snowtire
@@ -2571,67 +2576,71 @@ categories:
           - url: https://github.com/limych/ha-temperature-feels-like
             description: "Feels-like temperature from temp, humidity, and wind"
           - url: https://github.com/mawinkler/astroweather
+            description: "Astronomy conditions from Met.no and Open-Meteo"
           - url: https://github.com/mrk-its/homeassistant-blitzortung
             description: "Nearby lightning strikes from Blitzortung"
           - url: https://github.com/muxa/home-assistant-niwa-tides
           - url: https://github.com/petergridge/openweathermaphistory
-            description: "sensor that uses the OpenWeatherMap API to get"
+            description: "OpenWeatherMap history, forecast, and observations"
           - url: https://github.com/pilotak/homeassistant-clientraw
-            description: "Clientraw weather parser (clientraw.txt)"
+            description: "Reads a weather station clientraw.txt file"
           - url: https://github.com/piotrmachowski/home-assistant-custom-components-antistorm
             description: "Storm alerts on antistorm.eu"
           - url: https://github.com/piotrmachowski/home-assistant-custom-components-burze.dzis.net
-            description: "uses official API to get"
+            description: "Polish weather warnings"
           - url: https://github.com/r-renato/ha-climacell-weather
           - url: https://github.com/safepay/sensor.willyweather
             description: "WillyWeather forecast for Australia"
           - url: https://github.com/t0mer/ims-custom-component
-            description: "Israel Meteorological Service (IMS) integration component"
+            description: "Israel Meteorological Service forecast and alerts"
           - url: https://github.com/tlskinneriv/awnet_local
-            description: "Enables local support for Ambient Weather personal weather"
+            description: "Ambient Weather stations on the local network"
           - url: https://github.com/toringer/home-assistant-met-next-6-hours-forecast
           - url: https://github.com/viktak/ha-cc-openweathermap_all
   - name: Tools
     repos:
       - url: https://github.com/danielperna84/hass-configurator
+        description: "Edits configuration files in the browser"
       - url: https://github.com/dummylabs/thewatchman
-        description: "keep track of missing entities and actions in your config files"
+        description: "Reports missing entities and actions in YAML config"
       - url: https://github.com/esphome/esp-web-tools
-        description: "Flash ESP devices in the browser"
+        description: "Flashes ESP devices from the browser"
       - url: https://github.com/home-assistant/core
-        description: "Open source home automation that puts local control and privacy"
+        description: "Local home automation that keeps control and privacy first"
       - url: https://github.com/homeassistant-ai/ha-mcp
-        description: "Control the system from AI assistants"
+        description: "Configures and automates from Claude, ChatGPT, and others"
       - url: https://github.com/jcwillox/hass-auto-backup
-        description: "Improved Backup Service that can Automatically Remove"
+        description: "Backups that exclude items, expire, and use generations"
       - url: https://github.com/koosoli/esphomedesigner
-        description: "Visual editor for ESPHome displays"
+        description: "Visual editor for ESPHome, e-paper, and HTTP displays"
       - url: https://github.com/philhawthorne/ha-dockermon
-        description: "NodeJS RESTful API which can be used to report the state"
+        description: "Docker container status, start, stop, pause, and restart"
       - url: https://github.com/robmarkcole/hass-data-detective
+        description: "Explores the recorder database from Python notebooks"
       - url: https://github.com/sabeechen/hassio-google-drive-backup
   - name: Voice
     repos:
       - url: https://github.com/blear/hasslife
-        description: "Control devices from Tmall Genie, Xiaoai, and Xiaodu speakers"
+        description: "Controls devices from Tmall Genie, Xiaoai, and Xiaodu speakers"
       - url: https://github.com/cedcox/rhasspy-watch
       - url: https://github.com/daenara/rhasspy_save_wakeword
       - url: https://github.com/daenara/rhasspy_weather
       - url: https://github.com/definitio/ha-rhvoice
-        description: "integration for RHVoice - a local text-to-speech engine."
+        description: "Reads text aloud through a local RHVoice server"
       - url: https://github.com/esphome/home-assistant-voice-pe
+        description: "ESPHome firmware for the Voice Preview Edition"
       - url: https://github.com/fhem/fhem-rhasspy
       - url: https://github.com/gamer92000/echo-dot-assist
-        description: "Local voice satellite on an Echo Dot"
+        description: "Local voice satellite on an old Echo, Alexa removed"
       - url: https://github.com/hasscc/hass-edge-tts
         description: "Speech from Microsoft Edge, no API key"
       - url: https://github.com/huskerminion/techo5
-        description: "Local voice firmware for the Echo Show 5"
+        description: "Linux firmware that replaces Alexa on Echo devices"
       - url: https://github.com/itspecialist111/ai_automation_suggester
         description: "Suggests automations for new devices with AI"
       - url: https://github.com/jarvyj/homeintent
       - url: https://github.com/jekalmin/extended_openai_conversation
-        description: "Conversation agent that controls devices"
+        description: "OpenAI agent that calls services"
       - url: https://github.com/ohf-voice/wyoming-faster-whisper
         description: "Wyoming server for speech to text"
       - url: https://github.com/ohf-voice/wyoming-piper
