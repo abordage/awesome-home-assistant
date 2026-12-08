@@ -772,6 +772,8 @@ categories:
             description: "Star Trek LCARS theme"
           - url: https://github.com/tilmangriesel/graphite
             description: "Dark, light, and e-ink theme"
+          - url: https://github.com/wessamlauf/homeassistant-frosted-glass-themes
+            description: "Frosted glass theme in light or dark"
           - url: https://github.com/williamahartman/noctis-solarized
           - url: https://github.com/wowgamr/animated-weather-card
       - name: Vacuums
@@ -1505,8 +1507,6 @@ categories:
             description: "JellyFish Lighting zones, colors, and patterns"
           - url: https://github.com/claytonjn/hass-circadian_lighting
             description: "Syncs light color temperature with daylight"
-          - url: https://github.com/danobot/entity-controller
-            description: "Timed automations for lights and other entities"
           - url: https://github.com/dave-code-ruiz/elkbledom
             description: "BLE LED strips and bulbs: ELK, MELK, LEDBLE, and Xrocker"
           - url: https://github.com/dougrathbone/cgateweb-homeassistant
@@ -1517,8 +1517,6 @@ categories:
           - url: https://github.com/jaalperin/hass-bardolph
           - url: https://github.com/jomwells/ambilight-yeelight
           - url: https://github.com/jomwells/ambilights
-          - url: https://github.com/krahabb/meross_lan
-            description: "Meross devices over LAN, local MQTT, or the cloud"
           - url: https://github.com/laggat/hacs-govee
             description: "Govee lights and switches, fixes only"
           - url: https://github.com/monty68/uniled
@@ -1534,21 +1532,11 @@ categories:
             description: "Xiaomi Philips bulbs, ceiling lamps, and EyeCare"
           - url: https://github.com/tomasbedrich/home-assistant-skydance
             description: "Skydance lighting Wi-Fi relay"
-          - url: https://github.com/wessamlauf/homeassistant-frosted-glass-themes
-            description: "Frosted glass theme in light or dark"
           - url: https://github.com/wez/govee-lan-hass
-          - url: https://github.com/zacherythomas/homeassistant-smartrent
-            description: "SmartRent locks, thermostats, sensors, switches"
       - name: Logging
         repos:
           - url: https://github.com/legrego/homeassistant-elasticsearch
             description: "Publishes entity state changes to Elasticsearch"
-          - url: https://github.com/ruaan-deysel/ha-unraid
-            description: "Unraid system, VMs, and containers via GraphQL"
-          - url: https://github.com/tomaae/homeassistant-truenas
-            description: "TrueNAS system, disks, pools, and datasets"
-          - url: https://github.com/ualex73/monitor_docker
-            description: "Docker host and container stats, start and stop"
       - name: Mail
         repos:
           - url: https://github.com/bobtheshoplifter/homeassistant-posten
@@ -1783,6 +1771,8 @@ categories:
             description: "Scrape several values from one HTTP response"
           - url: https://github.com/danielhiversen/home_assistant_tractive
           - url: https://github.com/danielsmith-eu/home-assistant-themeparks-integration
+          - url: https://github.com/danobot/entity-controller
+            description: "Timed automations for lights and other entities"
           - url: https://github.com/dave-code-ruiz/uhomeuponor
             description: "connect with Uhome Uponor Smatrix App"
           - url: https://github.com/daxingplay/home-assistant-vaillant-plus
@@ -1958,6 +1948,8 @@ categories:
             description: "Philips AirPurifier. Supports local CoAP protocol."
           - url: https://github.com/koying/jellyfin_ha
           - url: https://github.com/koying/openrgb_ha
+          - url: https://github.com/krahabb/meross_lan
+            description: "Meross devices over LAN, local MQTT, or the cloud"
           - url: https://github.com/kubawolanin/ha-reaper
           - url: https://github.com/kuchel77/diskspace
           - url: https://github.com/lab02-research/hass.agent-notifier
@@ -2122,6 +2114,8 @@ categories:
           - url: https://github.com/rsnodgrass/hass-sensorpush
           - url: https://github.com/rsnodgrass/hass-xantech
           - url: https://github.com/rt400/reversotts-ha
+          - url: https://github.com/ruaan-deysel/ha-unraid
+            description: "Unraid system, VMs, and containers via GraphQL"
           - url: https://github.com/rwoldberg/ldata-ha
           - url: https://github.com/ryanmac8/ha-mint-mobile
           - url: https://github.com/ryanmac8/home-assistant-marta
@@ -2189,6 +2183,8 @@ categories:
           - url: https://github.com/tolwi/hassio-ecoflow-cloud
           - url: https://github.com/tom-winkler/ha-webfleet-integration
           - url: https://github.com/tomaae/homeassistant-openmediavault
+          - url: https://github.com/tomaae/homeassistant-truenas
+            description: "TrueNAS system, disks, pools, and datasets"
           - url: https://github.com/toreamun/victorsmartkill-homeassistant
             description: "integration for Victor Smart-Kill WI-FI"
           - url: https://github.com/toringer/home-assistant-metnowcast
@@ -2206,6 +2202,8 @@ categories:
             description: "Virtual devices, mock hardware, and physics simulation engines"
           - url: https://github.com/tybritten/ical-sensor-homeassistant
           - url: https://github.com/tykeal/homeassistant-rental-control
+          - url: https://github.com/ualex73/monitor_docker
+            description: "Docker host and container stats, start and stop"
           - url: https://github.com/user2684/imou_life
           - url: https://github.com/v1ack/lelight
           - url: https://github.com/vanstinator/hass-raincloud
@@ -2233,6 +2231,8 @@ categories:
           - url: https://github.com/ydogandjiev/hass-sutro
           - url: https://github.com/youdroid/home-assistant-gitea
           - url: https://github.com/youdroid/home-assistant-gogs
+          - url: https://github.com/zacherythomas/homeassistant-smartrent
+            description: "SmartRent locks, thermostats, sensors, switches"
           - url: https://github.com/zigul/homeassistant-cezdistribuce
       - name: Presence
         repos:
