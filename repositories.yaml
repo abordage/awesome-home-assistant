@@ -4,34 +4,57 @@ categories:
   - name: Add-ons
     repos:
       - url: https://github.com/alexbelgium/hassio-addons
+        description: "Repository of extra add-ons from one maintainer"
       - url: https://github.com/crowdsecurity/home-assistant-addons
+        description: "Runs CrowdSec and a firewall bouncer"
       - url: https://github.com/hassio-addons/addon-grafana
+        description: "Queries, charts, and alerts on metrics"
       - url: https://github.com/hassio-addons/addon-influxdb
+        description: "InfluxDB 1.x database with Chronograf and Kapacitor"
       - url: https://github.com/hassio-addons/addon-jupyterlab
+        description: "Notebooks with live code, equations, and charts"
       - url: https://github.com/hassio-addons/addon-motioneye
+        description: "Camera monitor and recorder on top of motion"
       - url: https://github.com/hassio-addons/addon-tasmoadmin
+        description: "Manages Tasmota devices and updates their firmware"
       - url: https://github.com/hassio-addons/addon-tautulli
+        description: "Watches who played what on a Plex server"
       - url: https://github.com/hassio-addons/addon-traccar
+        description: "GPS tracking server with no cloud"
       - url: https://github.com/hassio-addons/app-adguard-home
+        description: "DNS that blocks ads and trackers on the network"
       - url: https://github.com/hassio-addons/app-aircast
+        description: "Sends AirPlay audio to Chromecast speakers"
       - url: https://github.com/hassio-addons/app-airsonos
+        description: "Sends AirPlay audio to Sonos and UPnP players"
       - url: https://github.com/hassio-addons/app-glances
+        description: "System monitor in the browser, with export to InfluxDB"
       - url: https://github.com/hassio-addons/app-grocy
+        description: "Stock, shopping lists, recipes, and chores"
       - url: https://github.com/hassio-addons/app-node-red
+        description: "Wires devices, APIs, and services in a flow editor"
       - url: https://github.com/hassio-addons/app-plex
+        description: "Organizes and streams video, music, and photos"
       - url: https://github.com/hassio-addons/app-spotify-connect
+        description: "Plays Spotify on the host, as a Connect target"
       - url: https://github.com/hassio-addons/app-ssh
+        description: "SSH server and a web terminal in the frontend"
       - url: https://github.com/hassio-addons/app-tailscale
+        description: "VPN that joins devices without opening ports"
       - url: https://github.com/hassio-addons/app-tor
+        description: "Onion address for remote access, plus a SOCKS proxy"
       - url: https://github.com/hassio-addons/app-unifi
+        description: "Manages a UniFi network in the browser"
       - url: https://github.com/hassio-addons/app-vscode
+        description: "Browser VS Code with Home Assistant completion"
       - url: https://github.com/hassio-addons/repository
+        description: "Community app repository, added by default"
       - url: https://github.com/home-assistant/apps
       - url: https://github.com/home-assistant/hassio-addons
       - url: https://github.com/homeassistant-apps/app-cloudflared
-        description: "Remote access without opening ports"
+        description: "Cloudflare tunnel for remote access, no open ports"
       - url: https://github.com/music-assistant/home-assistant-addon
-        description: "Music Assistant add-on"
+        description: "Music library for local and online tracks"
       - url: https://github.com/zigbee2mqtt/hassio-zigbee2mqtt
   - name: AppDaemon
     subcategories:
@@ -47,7 +70,7 @@ categories:
           - url: https://github.com/mohlsson/replaylightshistory
           - url: https://github.com/nickneos/appdaemon-zha-hue-dimmer-switch
           - url: https://github.com/niklasreiche/ad-spotify-mood-lights-sync
-            description: "AppDaemon app that synchronizes rgb lights"
+            description: "Spotify mood lights, closed to new users"
           - url: https://github.com/petro31/ad_sunset_lights
           - url: https://github.com/petro31/ad_toggle_light
       - name: Other
@@ -58,6 +81,7 @@ categories:
           - url: https://github.com/apop880/smartthings-button
           - url: https://github.com/apop880/white-noise
           - url: https://github.com/appdaemon/appdaemon
+            description: "Runs Python automation apps and a wall dashboard"
           - url: https://github.com/badguy99/octoblock
           - url: https://github.com/benleb/ad-ench
           - url: https://github.com/benleb/ad-healthcheck
@@ -101,7 +125,7 @@ categories:
           - url: https://github.com/ubhits/ad-alexadoorwindowannounce
           - url: https://github.com/ubhits/ad-alexasmarttalkingthermostat
           - url: https://github.com/ubhits/ad-alexatalkingclock
-            description: "Alexa (or other Smart Speakers) tell you the time"
+            description: "Speaks the time and reminders on smart speakers"
           - url: https://github.com/ubhits/ad-autofanspeed
           - url: https://github.com/ubhits/ad-autointernetrebooter
           - url: https://github.com/ubhits/ad-calendartvreminders
@@ -109,24 +133,26 @@ categories:
           - url: https://github.com/wernerhp/ha.appdaemon.aqara_motion_sensors
           - url: https://github.com/wernerhp/ha.appdaemon.wasp
           - url: https://github.com/xaf/qolsysgw
+            description: "Gateway from a Qolsys IQ Panel to alarm entities"
           - url: https://github.com/xaviml/controllerx
-            description: "Create controller-based automations with ease to control your home"
+            description: "Maps buttons and remotes to lights and scenes"
   - name: Automations
     subcategories:
       - name: Blueprints
         repos:
           - url: https://github.com/blackymas/nspanel_ha_blueprint
           - url: https://github.com/EPMatt/awesome-ha-blueprints
-            description: "curated collection of automation blueprints."
+            description: "Importable automation blueprints, maintained as a set"
           - url: https://github.com/hvorragend/ha-blueprints
-            description: "Blueprint that automates window covers"
+            description: "Window cover blueprint, with a trace analyzer"
       - name: Runtimes
         repos:
           - url: https://github.com/custom-components/pyscript
+            description: "Python automations, with state bound to variables"
           - url: https://github.com/nielsfaber/scheduler-component
-            description: "HA that enables the creation of scheduler entities"
+            description: "Runs device actions on a schedule"
           - url: https://github.com/zachowj/hass-node-red
-            description: "Companion component for Node-RED"
+            description: "Creates and updates entities from Node-RED"
       - name: Scripts
         repos:
           - url: https://github.com/bieniu/ha-thermostat-update
@@ -139,35 +165,36 @@ categories:
   - name: Clients
     repos:
       - url: https://github.com/cgiesche/streamdeck-homeassistant
-        description: "Control devices from a Stream Deck"
+        description: "Controls entities from a Stream Deck and shows state"
       - url: https://github.com/home-assistant/android
       - url: https://github.com/home-assistant/ios
       - url: https://github.com/jxlarrea/kiosk-satellite
-        description: "Turns an Android device into a kiosk"
+        description: "Android kiosk with voice, music, and a photo screen"
       - url: https://github.com/leukipp/touchkio
         description: "Touch panel kiosk for a Linux device"
       - url: https://github.com/msp1974/viewassist_companion_app
-        description: "Android app and integration to support the View"
+        description: "Turns an Android device into a voice-controlled display"
       - url: https://github.com/piotrmachowski/home-assistant-taskbar-menu
       - url: https://github.com/robertg761/ha-desktop-widget
-        description: "Free, open-source desktop app and widget for Windows"
+        description: "Desktop widget for devices on Windows, macOS, and Linux"
   - name: Dashboards
     subcategories:
       - name: Calendar
         repos:
           - url: https://github.com/alexpfau/calendar-card-pro
-            description: "sleek and highly customizable calendar card"
+            description: "Calendar card with four layouts and a visual editor"
           - url: https://github.com/amitfin/lovelace-daily-schedule-card
           - url: https://github.com/famouswolf/week-planner-card
-            description: "Custom card displaying a responsive overview"
+            description: "Week view of events from one or more calendars"
           - url: https://github.com/gadgetchnnel/lovelace-home-feed-card
           - url: https://github.com/idaho/hassio-trash-card
-            description: "TrashCard - indicates what type of trash will be picked"
+            description: "Shows which trash is collected, from calendar events"
           - url: https://github.com/rdehuyss/homeassistant-lovelace-google-calendar-card
           - url: https://github.com/superdingo101/daylight-calendar-card
+            description: "Calendar card with month, week, and agenda views"
           - url: https://github.com/tholgir/todoist-task-list
           - url: https://github.com/totaldebug/atomic-calendar-revive
-            description: "advanced calendar card."
+            description: "Calendar card with an event list and a month view"
       - name: Cameras
         repos:
           - url: https://github.com/badguy99/plantpicturecard
