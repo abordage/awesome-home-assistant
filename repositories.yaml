@@ -1355,6 +1355,7 @@ categories:
           - url: https://github.com/djansen1987/sajesolar
             description: "SAJ eSolar portal, most accounts moved to Elekeeper"
           - url: https://github.com/drc38/fronius_solarweb
+            description: "Fronius Solar.web for an inverter on another network"
           - url: https://github.com/elden1337/hass-peaqhvac
           - url: https://github.com/epaulsen/energytariff
             description: "Norwegian grid-tariff steps from a whole-home meter"
@@ -1370,7 +1371,7 @@ categories:
           - url: https://github.com/ignaciohr/de-dietrich-c230-ha
           - url: https://github.com/infradom/ecopower_dynamic_grid_prices
           - url: https://github.com/j-lindvig/fuelprices_dk
-            description: "Scraping of 5 types of fuel from 8 different fuelcompanies"
+            description: "Danish fuel prices from eight companies"
           - url: https://github.com/jaccor/hass-entso-e
             description: "Day-ahead prices for European countries from ENTSO-E"
           - url: https://github.com/jmcollin78/solar_optimizer
@@ -1380,7 +1381,7 @@ categories:
           - url: https://github.com/jrfernandes/ontario_energy_board
             description: "Ontario electricity and gas rates from OEB open data"
           - url: https://github.com/jugla/keyatome
-            description: "component to handle key atome (linky) -conso live feature"
+            description: "TotalEnergies Key Atome Linky consumption"
           - url: https://github.com/juicejuice/homeassistant_redback
           - url: https://github.com/klaasnicolaas/home-assistant-glow
             description: "Reads a meter pulse LED with an ESPHome sensor"
@@ -1422,6 +1423,7 @@ categories:
           - url: https://github.com/mletenay/home-assistant-goodwe-inverter
             description: "Experimental GoodWe EMS and Eco charge modes"
           - url: https://github.com/mmillmor/geo_home
+            description: "Geo Together smart meters over Wi-Fi"
           - url: https://github.com/mtrab/energidataservice
           - url: https://github.com/mytselection/carbu_com
             description: "Cheapest fuel stations in Europe and the US"
@@ -1444,7 +1446,7 @@ categories:
           - url: https://github.com/sfstar/hass-victron
             description: "Reads a Victron GX over Modbus TCP"
           - url: https://github.com/slesinger/homeassistant-predistribuce
-            description: "integration to display info about energy plan"
+            description: "PRE Distribuce low-tariff HDO schedule"
           - url: https://github.com/stephanjoubert/home_assistant_solarman
           - url: https://github.com/suaveolent/ha-hoymiles-wifi
             description: "Hoymiles inverters over Wi-Fi"
@@ -1473,12 +1475,13 @@ categories:
       - name: Finance
         repos:
           - url: https://github.com/chouffy/home_assistant_tgtg
+            description: "Too Good To Go stock for saved favorites"
           - url: https://github.com/custom-components/sensor.avanza_stock
-            description: "get stock data from Avanza"
+            description: "Avanza stock quotes, some fields still broken"
           - url: https://github.com/custom-components/sensor.personalcapital
           - url: https://github.com/dreed47/redfin
           - url: https://github.com/iprak/yahoofinance
-            description: "component which allows you to get stock updates from Yahoo finance."
+            description: "Yahoo Finance quotes, mainly for the US"
           - url: https://github.com/pawelhulek/kontomierz-sensor
       - name: Health
         repos:
@@ -1487,70 +1490,82 @@ categories:
             description: "Calculates body composition from weight and impedance"
           - url: https://github.com/guylewin/home-assistant-lifetime-fitness
           - url: https://github.com/iatkachenko/ha-sleepasandroid
+            description: "Sleep as Android events, replaced by core HA"
           - url: https://github.com/jxlarrea/ha-emfitqs
           - url: https://github.com/prestomation/resmed_myair_sensors
             description: "Daily CPAP data from ResMed myAir"
           - url: https://github.com/yo-han/home-assistant-carelink
+            description: "Medtronic Carelink glucose and pump data"
       - name: Lighting
         repos:
           - url: https://github.com/al-one/hass-miio-yeelink
           - url: https://github.com/basnijholt/adaptive-lighting
+            description: "Adjusts light brightness and color from the sun"
           - url: https://github.com/bdunn44/hass-jellyfish-lighting
+            description: "JellyFish Lighting zones, colors, and patterns"
           - url: https://github.com/claytonjn/hass-circadian_lighting
-            description: "Circadian Lighting"
+            description: "Syncs light color temperature with daylight"
           - url: https://github.com/danobot/entity-controller
-            description: "Entity and lighting controller for managing devices"
+            description: "Timed automations for lights and other entities"
           - url: https://github.com/dave-code-ruiz/elkbledom
-            description: "LED STRIP NAMED ELK-, MELK-, LEDBLE or XROCKER"
+            description: "BLE LED strips and bulbs: ELK, MELK, LEDBLE, and Xrocker"
           - url: https://github.com/dougrathbone/cgateweb-homeassistant
             description: "add-on: Bridge Clipsal C-Bus lighting systems"
           - url: https://github.com/fsaris/home-assistant-awox
+            description: "AwoX and Eglo mesh lights, development on hold"
           - url: https://github.com/hellqvio86/home_assistant_casambi
           - url: https://github.com/jaalperin/hass-bardolph
           - url: https://github.com/jomwells/ambilight-yeelight
           - url: https://github.com/jomwells/ambilights
           - url: https://github.com/krahabb/meross_lan
+            description: "Meross devices over LAN, local MQTT, or the cloud"
           - url: https://github.com/laggat/hacs-govee
+            description: "Govee lights and switches, fixes only"
           - url: https://github.com/monty68/uniled
+            description: "BLE LED controllers, including SP107E and BanlanX"
           - url: https://github.com/mr-groch/ambihue
           - url: https://github.com/mr-groch/ha-emulated-color-temp-light
           - url: https://github.com/mrsleeps/juwel-helialux-home-assistant-custom-component
-            description: "control and monitor your Juwel"
+            description: "Juwel aquarium HeliaLux light"
           - url: https://github.com/mvdwetering/huesyncbox
-            description: "control the Philips Hue Play Sync devices"
+            description: "Philips Hue Play HDMI sync boxes"
           - url: https://github.com/roslovets/sp110e-hass
           - url: https://github.com/syssi/philipslight
+            description: "Xiaomi Philips bulbs, ceiling lamps, and EyeCare"
           - url: https://github.com/tomasbedrich/home-assistant-skydance
-            description: "integration for communication with Skydance"
+            description: "Skydance lighting Wi-Fi relay"
           - url: https://github.com/wessamlauf/homeassistant-frosted-glass-themes
-            description: "Beautiful and modern Theme"
+            description: "Frosted glass theme in light or dark"
           - url: https://github.com/wez/govee-lan-hass
           - url: https://github.com/zacherythomas/homeassistant-smartrent
-            description: "SmartRent Locks, Thermostats, Sensors"
+            description: "SmartRent locks, thermostats, sensors, switches"
       - name: Logging
         repos:
           - url: https://github.com/legrego/homeassistant-elasticsearch
+            description: "Publishes entity state changes to Elasticsearch"
           - url: https://github.com/ruaan-deysel/ha-unraid
-            description: "Monitor and control your Unraid server directly"
+            description: "Unraid system, VMs, and containers via GraphQL"
           - url: https://github.com/tomaae/homeassistant-truenas
+            description: "TrueNAS system, disks, pools, and datasets"
           - url: https://github.com/ualex73/monitor_docker
+            description: "Docker host and container stats, start and stop"
       - name: Mail
         repos:
           - url: https://github.com/bobtheshoplifter/homeassistant-posten
-            description: "Posten integrasjon som trigger dagen nar posten"
+            description: "Posten delivery day for a Norwegian address"
           - url: https://github.com/moralmunky/home-assistant-mail-and-packages
-            description: "integration providing day of package"
+            description: "Today's packages and USPS mail images"
           - url: https://github.com/rikman122/homeassistant-correos_spain
       - name: Media
         repos:
           - url: https://github.com/aarondavidschneider/sonosalarm
           - url: https://github.com/aka57/liveboxtvuhd
           - url: https://github.com/alandtse/alexa_media_player
-            description: "allow control of Amazon Alexa devices"
+            description: "Amazon Echo control through the unofficial API"
           - url: https://github.com/alexxit/yandexstation
-            description: "Control Yandex Station and other Alice devices"
+            description: "Yandex speakers, local or cloud by model"
           - url: https://github.com/b0mbays/continuously_casting_dashboards
-            description: "Casts a dashboard to a Chromecast"
+            description: "Keeps a dashboard on a Chromecast display"
           - url: https://github.com/b5r1oj0a9g/teufel_raumfeld
             description: "Integration for Teufel smart speaker"
           - url: https://github.com/bertbert72/homeassistant_virgintivo
@@ -1565,20 +1580,20 @@ categories:
           - url: https://github.com/custom-components/media_player.braviatv_psk
           - url: https://github.com/custom-components/sensor.trakt
           - url: https://github.com/dext0r/yandex_smart_home
-            description: "Control devices through Alice or Marusia"
+            description: "Exposes Home Assistant devices to Alice and Marusia"
           - url: https://github.com/dylandoamaral/trakt-integration
-            description: "Trakt integration compatible with upcoming media card"
+            description: "Trakt calendar for the upcoming media card"
           - url: https://github.com/exkajfash/media_player.elkoep_lara
           - url: https://github.com/fondberg/spotcast
-            description: "start Spotify playback on an idle chromecast device as well"
+            description: "Spotify on Chromecast and Connect devices, abandoned"
           - url: https://github.com/gcorgnet/sensor.emby_upcoming_media
           - url: https://github.com/giachello/beoplay
             description: "component to control BeoPlay including TVs, Speakers and others."
           - url: https://github.com/giachello/mlgw
-            description: "components integrates Bang & Olufsen Master Link Gateway and Beolink"
+            description: "Bang & Olufsen Master Link and BeoLink gateways"
           - url: https://github.com/jaruba/ha-samsungtv-tizen
           - url: https://github.com/jjlawren/sonos_cloud
-            description: "Sonos cloud API integration with improved TTS/alerts handling"
+            description: "Sonos alert clips over the cloud, music keeps playing"
           - url: https://github.com/jtbgroup/kodi-media-sensors
             description: "feed multiple sensors in Home Assistan and so custom cards"
           - url: https://github.com/kodi1/tvh_rec
@@ -1590,15 +1605,15 @@ categories:
           - url: https://github.com/music-assistant/server
             description: "Library manager for music and speakers"
           - url: https://github.com/mvdwetering/yamaha_ynca
-            description: "support Yamaha AV receivers with the YNCA protocol"
+            description: "Yamaha receivers over the YNCA protocol"
           - url: https://github.com/n0ciple/hass-kef-connector
           - url: https://github.com/nagyrobi/home-assistant-custom-components-linkplay
           - url: https://github.com/nemesisre/sensor.plex_recently_added
           - url: https://github.com/nstrelow/ha_philips_android_tv
           - url: https://github.com/ollo69/ha-samsungtv-smart
-            description: "SamsungTV Smart integration with SmartThings API Support."
+            description: "Samsung TVs from 2016, with SmartThings"
           - url: https://github.com/parautenbach/hass-shairport-sync
-            description: "custom media player that allows you to control"
+            description: "Shairport Sync player over MQTT"
           - url: https://github.com/popeen/home-assistant-custom-component-tcl-remote
           - url: https://github.com/postlund/hass-atv-beta
           - url: https://github.com/rccoleman/channels_dvr_recently_recorded
@@ -1606,14 +1621,16 @@ categories:
           - url: https://github.com/roberodin/ha-samsungtv-custom
           - url: https://github.com/robhofmann/homeassistant-philipsandroid2014
           - url: https://github.com/rogerselwyn/home_assistant_skyq_mediaplayer
+            description: "Sky Q boxes in the UK, Germany, and Italy"
           - url: https://github.com/sennevds/media_player.template
+            description: "Media player from on, off, and play actions"
           - url: https://github.com/sermayoral/ha-samsungtv-encrypted
           - url: https://github.com/sprocket-9/hacs-nuvo-serial
             description: "control a Nuvo Grand Concerto/Essentia G multi-zone"
           - url: https://github.com/thomasloven/hass-browser_mod
-            description: "integration to turn your browser into a controllable"
+            description: "Browser as a player, camera, and dashboard"
           - url: https://github.com/wizmo2/zidoo-player
-            description: "Home-assistant and api wrapper for Zidoo Media Players"
+            description: "Zidoo and Eversolo players, with a media browser"
           - url: https://github.com/xilense/aimp_custom_component
           - url: https://github.com/zacs/ha-polycom_speakerphone
             description: "component to monitor Polycom Trio 8800 SIP speakerphones"
