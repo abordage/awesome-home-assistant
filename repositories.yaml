@@ -91,6 +91,8 @@ categories:
           - url: https://github.com/dwardu89/hive-trv-appdaemon
           - url: https://github.com/eifinger/appdaemon-deconz-xiaomi-button
           - url: https://github.com/haberda/tradfri_remotes
+          - url: https://github.com/idodov/redalert
+            description: "AppDaemon monitor of Israeli rocket and hazard alerts"
           - url: https://github.com/jbouwh/ha-entity-cache
           - url: https://github.com/jbouwh/omnikdatalogger
           - url: https://github.com/jmarsik/ad-eurotronic-trv-valvepos
@@ -1203,6 +1205,8 @@ categories:
           - url: https://github.com/a529987659852/openwbmqtt
           - url: https://github.com/alandtse/tesla
             description: "Tesla vehicles via a third-party refresh token"
+          - url: https://github.com/alryaz/hass-pandora-cas
+            description: "Pandora and Benish location, lock, and engine"
           - url: https://github.com/andreadegiovine/homeassistant-stellantis-vehicles
             description: "PSA and Leapmotor vehicle controls"
           - url: https://github.com/audiconnect/audi_connect_ha
@@ -1270,6 +1274,8 @@ categories:
             description: "Controls a Garo wallbox"
           - url: https://github.com/syssi/homeassistant-goecharger-mqtt
             description: "Go-e HOME+, HOMEfix, and Gemini over MQTT"
+          - url: https://github.com/turbulator/pandora-cas
+            description: "Pandora and Pandect cars via the unofficial p-on.ru API"
           - url: https://github.com/widewing/ha-toyota-na
             description: "integration for Toyota Motor (North America) connected services"
       - name: Climate
@@ -1788,6 +1794,8 @@ categories:
           - url: https://github.com/custom-components/sensor.trakt
           - url: https://github.com/dext0r/yandex_smart_home
             description: "Exposes Home Assistant devices to Alice and Marusia"
+          - url: https://github.com/definitio/ha-sox
+            description: "Plays audio on a Xiaomi vacuum with a sound server"
           - url: https://github.com/dylandoamaral/trakt-integration
             description: "Trakt calendar for the upcoming media card"
           - url: https://github.com/exkajfash/media_player.elkoep_lara
@@ -2362,8 +2370,6 @@ categories:
       - name: Security
         repos:
           - url: https://github.com/akasma74/hass-custom-alarm
-          - url: https://github.com/alryaz/hass-pandora-cas
-            description: "Pandora and Benish location, lock, and engine"
           - url: https://github.com/alryaz/hass-pik-intercom
             description: "PIK intercom video and door unlock"
           - url: https://github.com/amitfin/oref_alert
@@ -2386,8 +2392,6 @@ categories:
           - url: https://github.com/guerrerotook/securitas-direct-new-api
             description: "Verisure alarms, locks, and cameras"
           - url: https://github.com/hostcc/hass-gs-alarm
-          - url: https://github.com/idodov/redalert
-            description: "AppDaemon monitor of Israeli rocket and hazard alerts"
           - url: https://github.com/imicknl/ha-nest-protect
             description: "Nest Protect smoke, heat, CO, occupancy, and Yale locks"
           - url: https://github.com/jbouwh/ha-elro-connects
@@ -2404,8 +2408,6 @@ categories:
             description: "Jablotron alarm sections through the cloud"
           - url: https://github.com/pyalarmdotcom/alarmdotcom
             description: "Unofficial Alarm.com alarm, locks, lights, and cameras"
-          - url: https://github.com/turbulator/pandora-cas
-            description: "Pandora and Pandect cars via the unofficial p-on.ru API"
           - url: https://github.com/vlumikero/home-assistant-securitas
       - name: Transport
         repos:
@@ -2439,8 +2441,6 @@ categories:
           - url: https://github.com/albinmedoc/ha-cleanmate
           - url: https://github.com/deblockt/hass-proscenic-790t-vacuum
           - url: https://github.com/deebotuniverse/deebot-4-home-assistant
-          - url: https://github.com/definitio/ha-sox
-            description: "Plays audio on a Xiaomi vacuum with a sound server"
           - url: https://github.com/ericpignet/home-assistant-lg_hombot
           - url: https://github.com/hypfer/valetudo
           - url: https://github.com/jezza34000/homeassistant_weback_component
