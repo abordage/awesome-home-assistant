@@ -521,6 +521,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 **Battery**
 
 - Tracks battery type, last replacement, and low level [andrew-codechimp/HA-Battery-Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) ☆`1,237`
+- Monitors BLE battery management systems [patman15/BMS_BLE-HA](https://github.com/patman15/BMS_BLE-HA) ☆`383`
 - Computes battery charge and discharge from its level [jugla/battery_consumption](https://github.com/jugla/battery_consumption) ☆`18`
 
 <a id="integrations--bluetooth"></a>
@@ -591,6 +592,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Go-e HOME+, HOMEfix, and Gemini over MQTT [syssi/homeassistant-goecharger-mqtt](https://github.com/syssi/homeassistant-goecharger-mqtt) ☆`132`
 - Hypervolt charger, solar and tariff control [gndean/home-assistant-hypervolt-charger](https://github.com/gndean/home-assistant-hypervolt-charger) ☆`103`
 - ChargePoint home charger, account, and public stations [mbillow/ha-chargepoint](https://github.com/mbillow/ha-chargepoint) ☆`89`
+- EV charging below the peak or on cheap hours, no new features [elden1337/hass-peaq](https://github.com/elden1337/hass-peaq) ☆`70`
 - Nissan Leaf data sent by the LeafSpy phone app [jesserockz/ha-leafspy](https://github.com/jesserockz/ha-leafspy) ☆`37`
 - Tracks cars through the Bouncie web service [mandarons/ha-bouncie](https://github.com/mandarons/ha-bouncie) ☆`50`
 - Controls a Garo wallbox [sockless-coding/garo_wallbox](https://github.com/sockless-coding/garo_wallbox) ☆`26`
@@ -644,6 +646,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Heliotherm and Brotje NEO heat pumps [mbuchber/ha_heliotherm](https://github.com/mbuchber/ha_heliotherm) ☆`29`
 - Controls Atrea ventilation units [JurajNyiri/HomeAssistant-Atrea](https://github.com/JurajNyiri/HomeAssistant-Atrea) ☆`28`
 - Controls an IR air conditioner via a Harmony Hub [nickneos/HA_harmony_climate_component](https://github.com/nickneos/HA_harmony_climate_component) ☆`30`
+- Solarfocus heat pumps, boilers, and hot water [LavermanJJ/home-assistant-solarfocus](https://github.com/LavermanJJ/home-assistant-solarfocus) ☆`29`
 - Controls Siku, Duka, Oxxify, and Blauberg fans [hmn/siku-integration](https://github.com/hmn/siku-integration) ☆`26`
 - OJ Microline floor thermostats [robbinjanssen/home-assistant-ojmicroline-thermostat](https://github.com/robbinjanssen/home-assistant-ojmicroline-thermostat) ☆`19`
 - Water heater from a temperature sensor and a switch [dgomes/ha_generic_water_heater](https://github.com/dgomes/ha_generic_water_heater) ☆`16`
@@ -660,58 +663,55 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Huawei solar inverters over Modbus [wlcrs/huawei_solar](https://github.com/wlcrs/huawei_solar) ☆`957`
 - Controls local evcc solar charging for an EV [marq24/ha-evcc](https://github.com/marq24/ha-evcc) ☆`941`
 - Minute-by-minute power from an Emporia Vue [magico13/ha-emporia-vue](https://github.com/magico13/ha-emporia-vue) ☆`769`
-- Solarman Stick Logger integration for Home Assistant [davidrapan/ha-solarman](https://github.com/davidrapan/ha-solarman) ☆`563`
-- Allows you to pull in the energy prices [custom-components/nordpool](https://github.com/custom-components/nordpool) ☆`581`
-- SolaX Power Modbus custom_component [wills106/homeassistant-solax-modbus](https://github.com/wills106/homeassistant-solax-modbus) ☆`538`
-- Solcast Integration for Home Assistant [BJReplay/ha-solcast-solar](https://github.com/BJReplay/ha-solcast-solar) ☆`485`
-- Unofficial EcoFlow BLE Home Assistant integration [rabits/ha-ef-ble](https://github.com/rabits/ha-ef-ble) ☆`452`
-- Component for reading data locally [binsentsu/home-assistant-solaredge-modbus](https://github.com/binsentsu/home-assistant-solaredge-modbus) ☆`422`
-- Allows to monitor Bluetooth Low Energy (BLE) battery management [patman15/BMS_BLE-HA](https://github.com/patman15/BMS_BLE-HA) ☆`383`
-- FoxESS inverter integration [nathanmarlor/foxess_modbus](https://github.com/nathanmarlor/foxess_modbus) ☆`355`
+- Solarman stick loggers over Modbus TCP [davidrapan/ha-solarman](https://github.com/davidrapan/ha-solarman) ☆`563`
+- Nordic, Baltic, and part of Western Europe spot prices [custom-components/nordpool](https://github.com/custom-components/nordpool) ☆`581`
+- Local Modbus for SolaX, Solis, Growatt, and Sofar [wills106/homeassistant-solax-modbus](https://github.com/wills106/homeassistant-solax-modbus) ☆`538`
+- Solcast PV forecast, with shading dampening [BJReplay/ha-solcast-solar](https://github.com/BJReplay/ha-solcast-solar) ☆`485`
+- Local EcoFlow stations and chargers over Bluetooth [rabits/ha-ef-ble](https://github.com/rabits/ha-ef-ble) ☆`452`
+- Reads one SolarEdge inverter over Modbus [binsentsu/home-assistant-solaredge-modbus](https://github.com/binsentsu/home-assistant-solaredge-modbus) ☆`422`
+- Local FoxESS H-series inverters and derivatives, no cloud [nathanmarlor/foxess_modbus](https://github.com/nathanmarlor/foxess_modbus) ☆`355`
 - Hoymiles inverters over Wi-Fi [suaveolent/ha-hoymiles-wifi](https://github.com/suaveolent/ha-hoymiles-wifi) ☆`364`
-- Integration for spanish energy data providers [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) ☆`342`
-- Complete SolarEdge Integration (Modbus/TCP) [WillCodeForCats/solaredge-modbus-multi](https://github.com/WillCodeForCats/solaredge-modbus-multi) ☆`344`
-- Integration for the SolisCloud PV Monitoring portal [hultenvp/solis-sensor](https://github.com/hultenvp/solis-sensor) ☆`335`
-- Integration to fetch data from the victron gx device via modbusTCP [sfstar/hass-victron](https://github.com/sfstar/hass-victron) ☆`323`
-- Adds EPEX Spot data to Home Assistant. [mampfes/ha_epex_spot](https://github.com/mampfes/ha_epex_spot) ☆`326`
+- Spanish Datadis use, generation, and peak power [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) ☆`342`
+- SolarEdge inverters, meters, and batteries [WillCodeForCats/solaredge-modbus-multi](https://github.com/WillCodeForCats/solaredge-modbus-multi) ☆`344`
+- Solis inverters via the unstable SolisCloud API [hultenvp/solis-sensor](https://github.com/hultenvp/solis-sensor) ☆`335`
+- Reads a Victron GX over Modbus TCP [sfstar/hass-victron](https://github.com/sfstar/hass-victron) ☆`323`
+- Electricity prices from the EPEX Spot exchange [mampfes/ha_epex_spot](https://github.com/mampfes/ha_epex_spot) ☆`326`
 - Fetches spot prices from Energi Data Service [MTrab/energidataservice](https://github.com/MTrab/energidataservice) ☆`287`
-- Integration to fetch day ahead energy prices from European [JaccoR/hass-entso-e](https://github.com/JaccoR/hass-entso-e) ☆`281`
-- Solar Optimizer integration starts and stops [jmcollin78/solar_optimizer](https://github.com/jmcollin78/solar_optimizer) ☆`250`
-- Integrate FusionSolar into your Home Assistant. [tijsverkoyen/HomeAssistant-FusionSolar](https://github.com/tijsverkoyen/HomeAssistant-FusionSolar) ☆`244`
-- Experimental version of integration for Goodwe [mletenay/home-assistant-goodwe-inverter](https://github.com/mletenay/home-assistant-goodwe-inverter) ☆`247`
-- & FoxESS integration. Monitor you photovoltaic installation directly [macxq/foxess-ha](https://github.com/macxq/foxess-ha) ☆`228`
+- Day-ahead prices for European countries from ENTSO-E [JaccoR/hass-entso-e](https://github.com/JaccoR/hass-entso-e) ☆`281`
+- Switches loads when solar production has spare power [jmcollin78/solar_optimizer](https://github.com/jmcollin78/solar_optimizer) ☆`250`
+- Huawei FusionSolar plants via kiosk or OpenAPI [tijsverkoyen/HomeAssistant-FusionSolar](https://github.com/tijsverkoyen/HomeAssistant-FusionSolar) ☆`244`
+- Experimental GoodWe EMS and Eco charge modes [mletenay/home-assistant-goodwe-inverter](https://github.com/mletenay/home-assistant-goodwe-inverter) ☆`247`
+- FoxESS inverters through the FoxESS cloud API [macxq/foxess-ha](https://github.com/macxq/foxess-ha) ☆`228`
 - WienerNetze smart meter sensors [DarwinsBuddy/WienerNetzeSmartmeter](https://github.com/DarwinsBuddy/WienerNetzeSmartmeter) ☆`230`
-- Home battery simulator - allows you to model how much energy you [hif2k1/battery_sim](https://github.com/hif2k1/battery_sim) ☆`231`
-- Uses unofficial API [PiotrMachowski/Home-Assistant-custom-components-Tauron-AMIplus](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Tauron-AMIplus) ☆`233`
-- Integration to provide real-time and cumulative energy [martinarva/dynamic_energy_cost](https://github.com/martinarva/dynamic_energy_cost) ☆`209`
+- Simulates home-battery savings from import and export [hif2k1/battery_sim](https://github.com/hif2k1/battery_sim) ☆`231`
+- Tauron use, generation [PiotrMachowski/Home-Assistant-custom-components-Tauron-AMIplus](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Tauron-AMIplus) ☆`233`
+- Cost sensors from a price and a power sensor [martinarva/dynamic_energy_cost](https://github.com/martinarva/dynamic_energy_cost) ☆`209`
 - Power meter integration for AMS, HAN, and P1 [toreamun/amshan-homeassistant](https://github.com/toreamun/amshan-homeassistant) ☆`179`
-- A custom_component to get Enedis data consumption [saniho/apiEnedis](https://github.com/saniho/apiEnedis) ☆`175`
-- Integration for monitoring GoodWe SEMS+ solar [TimSoethout/goodwe-sems-home-assistant](https://github.com/TimSoethout/goodwe-sems-home-assistant) ☆`147`
-- Integrate with RCT Power inverters. [weltenwort/home-assistant-rct-power-integration](https://github.com/weltenwort/home-assistant-rct-power-integration) ☆`112`
-- Home Assistant customcomponent for SunSpec modbus devices [CJNE/ha-sunspec](https://github.com/CJNE/ha-sunspec) ☆`89`
-- OMIE Home Assistant Integration [luuuis/hass_omie](https://github.com/luuuis/hass_omie) ☆`82`
-- Calculate Taipower [cnstudio/Taipower-Bimonthly-Energy-Cost-homeassistant](https://github.com/cnstudio/Taipower-Bimonthly-Energy-Cost-homeassistant) ☆`81`
-- Read the current, daily and total Wh [robbinjanssen/home-assistant-omnik-inverter](https://github.com/robbinjanssen/home-assistant-omnik-inverter) ☆`70`
+- French Enedis electricity consumption [saniho/apiEnedis](https://github.com/saniho/apiEnedis) ☆`175`
+- GoodWe SEMS+ cloud data and inverter controls [TimSoethout/goodwe-sems-home-assistant](https://github.com/TimSoethout/goodwe-sems-home-assistant) ☆`147`
+- Reads RCT Power inverters [weltenwort/home-assistant-rct-power-integration](https://github.com/weltenwort/home-assistant-rct-power-integration) ☆`112`
+- SunSpec inverters and meters over Modbus [CJNE/ha-sunspec](https://github.com/CJNE/ha-sunspec) ☆`89`
+- Spain and Portugal day-ahead prices from OMIE [luuuis/hass_omie](https://github.com/luuuis/hass_omie) ☆`82`
+- Taipower 60-day bill from kWh [cnstudio/Taipower-Bimonthly-Energy-Cost-homeassistant](https://github.com/cnstudio/Taipower-Bimonthly-Energy-Cost-homeassistant) ☆`81`
+- Reads an Omnik inverter on the LAN [robbinjanssen/home-assistant-omnik-inverter](https://github.com/robbinjanssen/home-assistant-omnik-inverter) ☆`70`
 - Fuel prices at stations in France [Aohzan/hass-prixcarburant](https://github.com/Aohzan/hass-prixcarburant) ☆`57`
-- Component that installs a sensor with the current [jrfernandes/ontario_energy_board](https://github.com/jrfernandes/ontario_energy_board) ☆`78`
-- Home Assistant Component for Gas Stations of Spain [miguelangellv/ha-gas-station-spain](https://github.com/miguelangellv/ha-gas-station-spain) ☆`62`
-- Componente para que obtiene la ultima factura y la Solar [miguelangellv/ha-octopus-spain](https://github.com/miguelangellv/ha-octopus-spain) ☆`59`
-- This sensor is gathering gas usage data from PGNIG ebok page. [pawelhulek/pgnig-sensor](https://github.com/pawelhulek/pgnig-sensor) ☆`58`
+- Ontario electricity and gas rates from OEB open data [jrfernandes/ontario_energy_board](https://github.com/jrfernandes/ontario_energy_board) ☆`78`
+- Fuel prices at gas stations in Spain [miguelangellv/ha-gas-station-spain](https://github.com/miguelangellv/ha-gas-station-spain) ☆`62`
+- Spanish Octopus bills and the Solar Wallet [miguelangellv/ha-octopus-spain](https://github.com/miguelangellv/ha-octopus-spain) ☆`59`
+- PGNiG gas use through the Orlen eBOK API [pawelhulek/pgnig-sensor](https://github.com/pawelhulek/pgnig-sensor) ☆`58`
 - Get usage data and prices from Greenely [linsvensson/sensor.greenely](https://github.com/linsvensson/sensor.greenely) ☆`56`
-- Component for reading data locally from SAJ R5 [wimb0/home-assistant-saj-r5-modbus](https://github.com/wimb0/home-assistant-saj-r5-modbus) ☆`57`
-- Aids in both peak-level energy charge avoidance and spotprice-aware [elden1337/hass-peaq](https://github.com/elden1337/hass-peaq) ☆`70`
+- Local SAJ R5, Sununo, Suntrio, and Zonneplan [wimb0/home-assistant-saj-r5-modbus](https://github.com/wimb0/home-assistant-saj-r5-modbus) ☆`57`
 - District-heating use from eforsyning.dk [kpoppel/homeassistant-eforsyning](https://github.com/kpoppel/homeassistant-eforsyning) ☆`50`
 - Ferroamp MQTT sensors for EnergyHub, SSO, ESM and ESO [henricm/ha-ferroamp](https://github.com/henricm/ha-ferroamp) ☆`41`
 - Gas, power, and solar from a rooted Toon [cyberjunky/home-assistant-toon_smartmeter](https://github.com/cyberjunky/home-assistant-toon_smartmeter) ☆`39`
 - Score how energy is utilized based on price point [knudsvik/EnergyScore](https://github.com/knudsvik/EnergyScore) ☆`40`
-- Spain electricity hourly pricing (PVPC) [azogue/ha-pvpc-custom](https://github.com/azogue/ha-pvpc-custom) ☆`36`
-- HACS Integration for monitoring Norwegian grid tariff level [epaulsen/energytariff](https://github.com/epaulsen/energytariff) ☆`36`
-- Home Assistant: Wibeee energy monitor custom component [luuuis/hass_wibeee](https://github.com/luuuis/hass_wibeee) ☆`32`
-- Integration for EcoStruxure gateways; SmartLink, PowerTag Link [Breina/PowerTagGateway](https://github.com/Breina/PowerTagGateway) ☆`29`
-- Solarfocus eco manager touch integration [LavermanJJ/home-assistant-solarfocus](https://github.com/LavermanJJ/home-assistant-solarfocus) ☆`29`
-- ABB, Power-One, and FIMER SunSpec inverters [alexdelprete/ha-abb-powerone-pvi-sunspec](https://github.com/alexdelprete/ha-abb-powerone-pvi-sunspec) ☆`28`
-- Actual fuel prices (super, diesel, lpg) per gasstation supported [myTselection/Carbu_com](https://github.com/myTselection/Carbu_com) ☆`40`
-- SAJ eSolar Portal Sensors [djansen1987/SAJeSolar](https://github.com/djansen1987/SAJeSolar) ☆`42`
+- Spain hourly PVPC prices, ahead of core HA [azogue/ha-pvpc-custom](https://github.com/azogue/ha-pvpc-custom) ☆`36`
+- Norwegian grid-tariff steps from a whole-home meter [epaulsen/energytariff](https://github.com/epaulsen/energytariff) ☆`36`
+- Wibeee and Mirubee circuit power monitors [luuuis/hass_wibeee](https://github.com/luuuis/hass_wibeee) ☆`32`
+- Schneider PowerTag circuit current, voltage, and power [Breina/PowerTagGateway](https://github.com/Breina/PowerTagGateway) ☆`29`
+- Legacy ABB, Power-One, and FIMER inverters [alexdelprete/ha-abb-powerone-pvi-sunspec](https://github.com/alexdelprete/ha-abb-powerone-pvi-sunspec) ☆`28`
+- Cheapest fuel stations in Europe and the US [myTselection/Carbu_com](https://github.com/myTselection/Carbu_com) ☆`40`
+- SAJ eSolar portal, most accounts moved to Elekeeper [djansen1987/SAJeSolar](https://github.com/djansen1987/SAJeSolar) ☆`42`
 - Home Assistant integration for cloud-based Fronius Solar.web api [drc38/Fronius_solarweb](https://github.com/drc38/Fronius_solarweb) ☆`17`
 - Geo Home smart meter integration for Home Assistant [mmillmor/geo_home](https://github.com/mmillmor/geo_home) ☆`34`
 - Component to handle key atome (linky) -conso live feature [jugla/keyatome](https://github.com/jugla/keyatome) ☆`32`
@@ -1277,7 +1277,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Home Assistant Presence Simulation [slashback100/presence_simulation](https://github.com/slashback100/presence_simulation) ☆`1,105`
 1. Beautiful and modern Theme [wessamlauf/homeassistant-frosted-glass-themes](https://github.com/wessamlauf/homeassistant-frosted-glass-themes) ☆`1,086`
 1. Shows production, storage, and use in 2.5D [ReikanYsora/Helios](https://github.com/ReikanYsora/Helios) ☆`1,083`
-1. Controls entities from a Stream Deck and shows state [cgiesche/streamdeck-homeassistant](https://github.com/cgiesche/streamdeck-homeassistant) ☆`1,066`
+1. ESPHome component to monitor and control a Jikong Battery [syssi/esphome-jk-bms](https://github.com/syssi/esphome-jk-bms) ☆`1,066`
 
 
 ---
