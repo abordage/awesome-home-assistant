@@ -200,10 +200,11 @@ categories:
           - url: https://github.com/badguy99/plantpicturecard
           - url: https://github.com/custom-cards/surveillance-card
           - url: https://github.com/dermotduffy/advanced-camera-card
+            description: "Live camera view, with clips and snapshots"
           - url: https://github.com/dermotduffy/frigate-hass-card
           - url: https://github.com/pfunkmallone/hacs-camect-custom_card
           - url: https://github.com/twrecked/lovelace-hass-aarlo
-            description: "Advanced camera glance card for the AArlo integration."
+            description: "Camera glance card for the AArlo integration"
       - name: Cards
         repos:
           - url: https://github.com/a-p-z/datetime-card
@@ -211,21 +212,24 @@ categories:
           - url: https://github.com/abmantis/ozw-network-visualization-card
           - url: https://github.com/alexarch21/history-explorer-card
           - url: https://github.com/amaximus/bkk-stop-card
-            description: "Custom card for Budapest Public Transportation"
+            description: "Upcoming departures from a Budapest stop"
           - url: https://github.com/amaximus/fkf-garbage-collection-card
           - url: https://github.com/amaximus/garbage-collection-card
           - url: https://github.com/amaximus/pollen-hu-card
           - url: https://github.com/amaximus/transmission-card
+            description: "Shows torrents and can start or stop them"
           - url: https://github.com/amoebelabs/swiss-army-knife-card
           - url: https://github.com/anonym-tsk/lovelace-starline-card
+            description: "Controls a StarLine car alarm"
           - url: https://github.com/bbbenji/synthwave-hass-extras
           - url: https://github.com/ben8p/lovelace-auto-reload-card
           - url: https://github.com/bernikr/lovelace-notify-card
+            description: "Sends a notification from the dashboard"
           - url: https://github.com/bernikr/lovelace-webos-keyboard-card
           - url: https://github.com/bramkragten/custom-ui
           - url: https://github.com/bramkragten/swipe-card
           - url: https://github.com/brunosabot/streamline-card
-            description: "Streamline your configuration with with a card template"
+            description: "Reuses one card template across the dashboard"
           - url: https://github.com/ceerbeerus/beerbolaget-card
           - url: https://github.com/custom-cards/beer-card
           - url: https://github.com/custom-cards/bignumber-card
@@ -235,7 +239,7 @@ categories:
             description: "Table card with flexible columns and rows"
           - url: https://github.com/custom-cards/group-card
           - url: https://github.com/custom-cards/group-element
-            description: "group element for picture-elements with dynamic toggle"
+            description: "Groups picture elements and toggles them"
           - url: https://github.com/custom-cards/nintendo-wishlist-card
           - url: https://github.com/custom-cards/pc-card
           - url: https://github.com/custom-cards/plan-coordinates
@@ -245,21 +249,24 @@ categories:
           - url: https://github.com/cyrisxd/love-lock-card
           - url: https://github.com/daredoes/default-dashboard
           - url: https://github.com/daredoes/linked-lovelace-ui
-            description: "Create cards that can be re-used, updated, and handle"
+            description: "Reusable card templates, synced across dashboards"
           - url: https://github.com/darkfox/rejseplanen-card
           - url: https://github.com/darkfox/rejseplanen-stog-card
           - url: https://github.com/dcramer/lovelace-nextbus-card
           - url: https://github.com/deblockt/aria2-card
           - url: https://github.com/dimagoltsman/refreshable-picture-card
+            description: "Picture that reloads from a URL or an entity"
           - url: https://github.com/dmulcahey/zha-network-card
           - url: https://github.com/dnguyen800/air-visual-card
-            description: "card showing air quality data from airvisual.com"
+            description: "Shows the air quality index and the weather"
           - url: https://github.com/dylandoamaral/uptime-card
+            description: "Uptime strip for binary sensors"
           - url: https://github.com/ezand/lovelace-posten-card
           - url: https://github.com/faeibson/lovelace-multiline-text-input-card
           - url: https://github.com/fineemb/lovelace-car-card
           - url: https://github.com/fineemb/lovelace-dc1-card
           - url: https://github.com/fineemb/lovelace-fan-xiaomi
+            description: "Controls a Xiaomi pedestal fan"
           - url: https://github.com/fratsloos/fr24_card
           - url: https://github.com/gabe565/popup-backdrop-filter
           - url: https://github.com/gadgetchnnel/lovelace-card-preloader
@@ -267,13 +274,21 @@ categories:
           - url: https://github.com/gadgetchnnel/lovelace-text-input-row
           - url: https://github.com/grinstantin/todoist-card
           - url: https://github.com/hasl-sensor/lovelace-hasl-departure-card
+            description: "Shows departures and delays from HASL sensors"
           - url: https://github.com/htmltiger/config-editor-card
+            description: "Edits configuration YAML from the dashboard"
           - url: https://github.com/htmltiger/numberbox-card
+            description: "Plus and minus buttons for number entities"
           - url: https://github.com/iantrich/config-template-card
+            description: "Card config that can run JavaScript"
           - url: https://github.com/iantrich/list-card
+            description: "Table built from a list inside an entity"
           - url: https://github.com/iantrich/radial-menu
+            description: "Round menu of commands on a picture element"
           - url: https://github.com/iantrich/restriction-card
+            description: "Restricts actions on the cards placed inside"
           - url: https://github.com/iantrich/text-divider-row
+            description: "Text divider as a row or a card"
           - url: https://github.com/ihorsyerkov/linak-desk-card
           - url: https://github.com/ikaruswill/lovelace-fan-xiaomi
           - url: https://github.com/isabellaalstrom/krisinfo-card
@@ -281,10 +296,10 @@ categories:
           - url: https://github.com/itobey/update-time-card
           - url: https://github.com/jampez77/multiline-entity-card
           - url: https://github.com/jcwillox/lovelace-canary
-            description: "Adds many useful extensions to, such as templating secondary"
+            description: "Adds style and theme options to existing cards"
           - url: https://github.com/jonkristian/entur-card
           - url: https://github.com/junalmeida/homeassistant-minimalistic-area-card
-            description: "minimalistic area card with sensors"
+            description: "Sensors, lights, and switches in a room"
           - url: https://github.com/kaptensanders/skolmat-card
           - url: https://github.com/kibibit/kb-frosted-cards
           - url: https://github.com/kibibit/kb-steam-card
@@ -294,23 +309,28 @@ categories:
           - url: https://github.com/ljmerza/github-card
           - url: https://github.com/ljmerza/our-groceries-card
           - url: https://github.com/ljmerza/tracking-number-card
-            description: "Show Tracking Numbers from the Email Sensor"
+            description: "Lists package tracking numbers, as links"
           - url: https://github.com/ljmerza/travel-time-card
           - url: https://github.com/madmicio/ph-meter-temperature
           - url: https://github.com/marcokreeft87/formulaone-card
+            description: "Shows Formula One data"
           - url: https://github.com/mariusthvdb/custom-ui
+            description: "Adds templates and icon colors; core discourages it"
           - url: https://github.com/mathisalepis/lovelace-tam-card
           - url: https://github.com/mathoudebine/homeassistant-browser-control-card
-            description: "Control your browser from a card: full"
+            description: "Fullscreen, zoom, and screen lock"
           - url: https://github.com/mattieha/select-list-card
           - url: https://github.com/messerschmittx/lovelace-nicehash-excavator-monitor-card
           - url: https://github.com/mofeywalker/openmensa-lovelace-card
           - url: https://github.com/nervetattoo/banner-card
           - url: https://github.com/nielsfaber/alarmo-card
+            description: "Controls an Alarmo panel, with the exit countdown"
           - url: https://github.com/nielsfaber/scheduler-card
+            description: "Edits device schedules for the scheduler component"
           - url: https://github.com/nyaran/myjdownloader-card
             description: "displays downloads information provided by the MyJDownloader"
           - url: https://github.com/olen/lovelace-flower-card
+            description: "Plant cards for readings and care tasks"
           - url: https://github.com/peetereczek/ztm-stop-card
           - url: https://github.com/petergridge/irrigation-card
           - url: https://github.com/piotrmachowski/home-assistant-lovelace-html-jinja2-template-card
@@ -320,28 +340,32 @@ categories:
           - url: https://github.com/piotrmachowski/lovelace-html-card
           - url: https://github.com/pmongloid/flipdown-timer-card
           - url: https://github.com/postlund/search-card
+            description: "Searches entities and runs a matched action"
           - url: https://github.com/queimadus/last-changed-element
           - url: https://github.com/r-renato/ha-card-waze-travel-time
           - url: https://github.com/rccoleman/lovelace-lamarzocco-config-card
           - url: https://github.com/reikanysora/helios
-            description: "Energy card drawn in 2.5D"
+            description: "Shows production, storage, and use in 2.5D"
           - url: https://github.com/rejuvenate/lovelace-horizon-card
-            description: "Sun Card successor: Visualize the position of the Sun"
+            description: "Sun position card, continued from the Sun Card"
           - url: https://github.com/rgc99/irrigation-unlimited-card
             description: "companion card for the Irrigation Unlimited integration"
           - url: https://github.com/rodbr/miflora-card
           - url: https://github.com/rossmcmillan92/lovelace-collapsable-cards
           - url: https://github.com/royto/logbook-card
+            description: "Shows the history of one or more entities"
           - url: https://github.com/sian-lee-sa/honeycomb-menu
-            description: "Honeycomb menu is a module (not a card) that can be applied"
+            description: "Hex menu of buttons that opens on a card"
           - url: https://github.com/swiergot/ha-catt-fix
           - url: https://github.com/swingerman/lovelace-fluid-level-background-card
-            description: "wraps any other cards and renders"
+            description: "Fills a card background to a sensor level"
           - url: https://github.com/tarheelgrad1998/gallery-card
           - url: https://github.com/tech7fox/sip-hass-card
+            description: "Makes and receives SIP calls from the dashboard"
           - url: https://github.com/thomasloven/hass-lovelace_gen
+            description: "Extends the Lovelace YAML parser"
           - url: https://github.com/thomasloven/lovelace-auto-entities
-            description: "Automatically populate the entities-list of cards"
+            description: "Fills cards with entities that match a filter"
           - url: https://github.com/thomasloven/lovelace-card-modder
           - url: https://github.com/thomasloven/lovelace-card-tools
           - url: https://github.com/thomasloven/lovelace-hui-element
@@ -350,7 +374,7 @@ categories:
             description: "Dynamically replace cards depending on occasion"
           - url: https://github.com/tmjo/charger-card
           - url: https://github.com/tomvanswam/compass-card
-            description: "card that shows a directional indicator on a compass"
+            description: "Shows a direction on a compass dial"
           - url: https://github.com/turbulator/pandora-cas-card
           - url: https://github.com/vasqued2/ha-teamtracker-card
             description: "Live scores for tracked teams"
@@ -358,6 +382,7 @@ categories:
           - url: https://github.com/voxxie/lovelace-jumbo-card
           - url: https://github.com/wassy92x/lovelace-ha-dashboard
           - url: https://github.com/zanna-37/hass-swipe-navigation
+            description: "Swipes between dashboard views"
           - url: https://github.com/zsarnett/slideshow-card
       - name: Charts
         repos:
@@ -373,16 +398,17 @@ categories:
           - url: https://github.com/custom-cards/gauge-card
           - url: https://github.com/dba2016/power-usage-card-regex
           - url: https://github.com/dbuezas/lovelace-plotly-graph-card
-            description: "Highly customisable card to plot interactive graphs"
+            description: "Plots interactive graphs"
           - url: https://github.com/gluwc/bar-card
           - url: https://github.com/johnrbell/gauge_css
           - url: https://github.com/kalkih/mini-graph-card
+            description: "Line graph and the current value of a sensor"
           - url: https://github.com/kibibit/kb-better-graph-colors
           - url: https://github.com/lukevink/lovelace-buien-rain-card
           - url: https://github.com/makin-things/bom-radar-card
             description: "rain radar card using the new tiled images"
           - url: https://github.com/mindfreeze/ha-sankey-chart
-            description: "card to display a sankey chart. For example for power"
+            description: "Sankey chart of flows between numeric entities"
           - url: https://github.com/mlamberts78/weather-chart-card
           - url: https://github.com/rianadon/timer-bar-card
           - url: https://github.com/romrider/apexcharts-card
