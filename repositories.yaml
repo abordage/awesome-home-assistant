@@ -923,7 +923,7 @@ categories:
         repos:
           - url: https://github.com/bazuchan/esphome-ttlock
           - url: https://github.com/dilbert66/esphome-components
-            description: "Various esphome external components for auto loading"
+            description: "Vista and DSC alarm panels, a web keypad, and Telegram"
           - url: https://github.com/konnected-io/konnected-esphome
             description: "ESPHome firmware for Konnected alarm hardware"
           - url: https://github.com/ratgdo/esphome-ratgdo
@@ -940,24 +940,28 @@ categories:
             description: "Wi-Fi motion sensing for ESP32"
           - url: https://github.com/krbaker/esphome-radsens
           - url: https://github.com/syssi/esphome-jbd-bms
-            description: "Monitor a JBD battery system over UART or BLE"
+            description: "Monitors and controls a JBD BMS over UART or BLE"
   - name: Example configurations
     repos:
       - url: https://github.com/arsaboo/homeassistant-config
-        description: "Personal configuration"
+        description: "Personal config built around presence detection"
       - url: https://github.com/basnijholt/home-assistant-config
         description: "Personal config with documented automations"
       - url: https://github.com/ccostan/home-assistantconfig
-        description: "Working configuration from Carlo Costanzo and the Bear"
+        description: "Live Bear Stone Smart Home configuration to browse"
       - url: https://github.com/daniele-athome/hass-config
       - url: https://github.com/dubhad/home-assistantconfig
+        description: "Live config with a floor plan of the house"
       - url: https://github.com/frenck/home-assistant-config
-        description: "My configuration, a bit different that others:)"
+        description: "Modular config tested nightly on stable, beta, and dev"
       - url: https://github.com/geekofweek/homeassistant
+        description: "Personal config with 500+ automations"
       - url: https://github.com/journaldethomas/home-assistant-config
+        description: "Phone-first dashboard, edited in the UI"
       - url: https://github.com/kaorukanon/homeassistant-config
+        description: "Kaoru Home dashboard in Lit, for a wall tablet"
       - url: https://github.com/klaasnicolaas/student-homeassistant-config
-        description: "Student Home configuration."
+        description: "Setup for a 25 m2 student room"
       - url: https://github.com/oncleben31/home-assistant-config
       - url: https://github.com/rwarner/home-assistant-config
         description: "My configuration for my Smart Home's setup"
@@ -969,12 +973,15 @@ categories:
       - name: Air Quality
         repos:
           - url: https://github.com/amaximus/pollen_hu
+            description: "Reports the dominant pollen level in Hungary"
           - url: https://github.com/custom-components/sensor.airthings_wave
           - url: https://github.com/lichtteil/local_luftdaten
-            description: "integrates your (own) local Luftdaten sensor"
+            description: "Reads a local Luftdaten air sensor, no cloud"
           - url: https://github.com/limych/ha-iaquk
+            description: "Calculates an IAQ UK air-quality index from room sensors"
           - url: https://github.com/limych/ha-jq300
           - url: https://github.com/mampfes/hacs_dwd_pollenflug
+            description: "Adds German DWD pollen forecasts for today and tomorrow"
           - url: https://github.com/mr-groch/ha-esa-nask-air-quality
             description: "component for scrapping data from ESA NASK stations"
           - url: https://github.com/pawkakol1/worlds-air-quality-index
@@ -982,37 +989,43 @@ categories:
       - name: Appliances
         repos:
           - url: https://github.com/3dg1luk43/ha_washdata
-            description: "Detects appliance cycles from a smart plug"
+            description: "Detects cycles, names the program, and estimates time left"
           - url: https://github.com/adamoutler/anycubic-homeassistant
+            description: "Controls Anycubic Mono X and Mono SE printers"
           - url: https://github.com/andre0512/hon
           - url: https://github.com/astrandb/miele
+            description: "Unmaintained Miele integration, replaced by core"
           - url: https://github.com/banto6/haier
-            description: "Haier smart home appliances"
+            description: "Connects Haier smart-home devices"
           - url: https://github.com/ekutner/home-connect-hass
-            description: "Alternative (and improved) Home Connect integration"
+            description: "Controls Bosch, Siemens, Neff, and Constructa programs"
           - url: https://github.com/elahd/ha-cyclepay
           - url: https://github.com/fineemb/xiaomi-smart-multipurpose-kettle
           - url: https://github.com/godely/ha-dremel-3d-printer
           - url: https://github.com/homeassistant-mods/home-assistant-miele
+            description: "Miele cloud status via the gateway or Wi-Fi"
           - url: https://github.com/johnan/homeassistant-wellbeing
-            description: "Get the status from your Electrolux devices connected"
+            description: "Reads and controls Electrolux and AEG Wellbeing devices"
           - url: https://github.com/mauro-midolo/homeassistant_electrolux_status
           - url: https://github.com/mbillow/localthings
-            description: "Control Samsung appliances on the local network"
+            description: "Controls Samsung appliances over the LAN, with no cloud"
           - url: https://github.com/modrzew/hass-flashforge-adventurer-3
           - url: https://github.com/rccoleman/lamarzocco
           - url: https://github.com/syssi/xiaomi_cooker
+            description: "Controls a Xiaomi rice cooker and pressure cooker"
           - url: https://github.com/tikismoke/home-assistant-nespressoble
       - name: Battery
         repos:
           - url: https://github.com/andrew-codechimp/ha-battery-notes
-            description: "integration to provide battery details of devices"
+            description: "Tracks battery type, last replacement, and low level"
           - url: https://github.com/archef2000/homeassistant-upsplus
           - url: https://github.com/custom-components/ups
           - url: https://github.com/drakhart/ha-super-soco-custom
-            description: "integrating your Super Soco or Vmoto Soco motorcycle"
+            description: "Reads Vmoto and Super Soco power, battery, and location"
           - url: https://github.com/jjjonesjr33/petlibro
+            description: "Pet feeders, fountains, and a smart litter box"
           - url: https://github.com/jugla/battery_consumption
+            description: "Computes battery charge and discharge from its level"
           - url: https://github.com/racailloux/home-assistant-pijuice
       - name: Bluetooth
         repos:
@@ -1024,43 +1037,47 @@ categories:
             description: "Local control for Xiaomi and Aqara gateways"
           - url: https://github.com/bkbilly/oralb_ble
           - url: https://github.com/bkbilly/tpms_ble
+            description: "Reads tire pressure, temperature, and battery over BLE"
           - url: https://github.com/custom-components/ble_monitor
           - url: https://github.com/dckiller51/bodymiscale
-            description: "integration that calculates body composition"
+            description: "Calculates body composition from weight and impedance"
           - url: https://github.com/gbroeckling/padspanha
-            description: "Control panel for lights, locks, and alarms"
+            description: "Floor plan panel for lights, locks, and room presence"
           - url: https://github.com/hcoohb/hass-yeelightbt
+            description: "Controls a Yeelight bedside lamp over Bluetooth"
           - url: https://github.com/home-is-where-you-hang-your-hack/sensor.goveetemp_bt_hci
           - url: https://github.com/ruuvi-friends/ruuvi-hass.io
+            description: "Reads RuuviTag temperature, humidity, pressure, and motion"
       - name: Bridges
         repos:
           - url: https://github.com/arendst/tasmota
-            description: "Alternative firmware for ESP8266 and ESP32 based devices with easy"
+            description: "Local firmware for ESP8266 and ESP32 devices"
           - url: https://github.com/bieniu/ha-shellies-discovery
-            description: "Script that adds MQTT discovery support for Shellies"
+            description: "Adds MQTT discovery for Shelly devices, not Plus or Pro"
           - url: https://github.com/bieniu/ha-shellies-discovery-gen2
-            description: "Script that adds MQTT discovery support for Shellies"
+            description: "Adds MQTT discovery for Shelly Gen2, Gen3, and Gen4"
           - url: https://github.com/koenkk/zigbee2mqtt
-            description: "Zigbee to MQTT bridge, get rid of your proprietary Zigbee"
+            description: "Bridges Zigbee devices to MQTT, with no vendor hub"
           - url: https://github.com/koying/mqtt_discoverystream_ha
-            description: "Extension of HA mqtt_statestream integration"
+            description: "Publishes MQTT discovery along with the state stream"
           - url: https://github.com/sidoh/esp8266_milight_hub
-            description: "Replacement for a Milight/LimitlessLED hub hosted"
+            description: "Milight gateway replacement for an ESP8266 or ESP32"
           - url: https://github.com/smarthomehub/smartir
-            description: "integration to manage climate systems, TVs, fans and lights"
+            description: "Controls climate, media players, fans, and lights over infrared"
       - name: Calendar
         repos:
           - url: https://github.com/anrolosia/shopping-list-with-grocy
-            description: "Shopping list integration with Grocy"
+            description: "Syncs a Grocy shopping list with to-do lists"
           - url: https://github.com/bruxy70/holidays
           - url: https://github.com/chaimchaikin/molad-ha
           - url: https://github.com/danielrosehill/zmanim-shabbat-ha-integration
             description: "Zmanim and Shabbat times"
           - url: https://github.com/franc6/ics_calendar
-            description: "Provides an ICS (icalendar) platform for the calendar"
+            description: "Calendar events from an ICS feed, not CalDAV"
           - url: https://github.com/gadgetchnnel/entities_calendar
           - url: https://github.com/pinkywafer/calendarific
           - url: https://github.com/rt400/jewish-sabbaths-holidays
+            description: "Shabbat and holiday times, plus the Hebrew date"
           - url: https://github.com/rt400/school-vacation
       - name: Cameras
         repos:
