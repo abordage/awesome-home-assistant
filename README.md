@@ -4,7 +4,7 @@
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-home-assistant?label=last%20update)](README.md)
 ![Repositories](https://img.shields.io/badge/repositories-835-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-home-assistant?color=blue)](https://github.com/abordage/awesome-home-assistant/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-611,155-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-611,394-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-home-assistant)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -110,7 +110,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Music Assistant add-on [music-assistant/home-assistant-addon](https://github.com/music-assistant/home-assistant-addon) ☆`222`
 - InfluxDB - Home Assistant Community Apps [hassio-addons/app-influxdb](https://github.com/hassio-addons/app-influxdb) ☆`205`
 - Plex Media Server - Home Assistant Community Apps [hassio-addons/app-plex](https://github.com/hassio-addons/app-plex) ☆`195`
-- Glances - Home Assistant Community Apps [hassio-addons/app-glances](https://github.com/hassio-addons/app-glances) ☆`194`
+- Glances - Home Assistant Community Apps [hassio-addons/app-glances](https://github.com/hassio-addons/app-glances) ☆`193`
 - Traccar - Home Assistant Community Apps [hassio-addons/app-traccar](https://github.com/hassio-addons/app-traccar) ☆`160`
 - AirSonos - Home Assistant Community Apps [hassio-addons/app-airsonos](https://github.com/hassio-addons/app-airsonos) ☆`123`
 - Home Assistant Crowdsec Addons [crowdsecurity/home-assistant-addons](https://github.com/crowdsecurity/home-assistant-addons) ☆`100`
@@ -129,9 +129,9 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 **Other**
 
 - Python Apps for Home Automation [AppDaemon/appdaemon](https://github.com/AppDaemon/appdaemon) ☆`970`
-- NSPanel firmware styled like a dashboard [joBr99/nspanel-lovelace-ui](https://github.com/joBr99/nspanel-lovelace-ui) ☆`997`
+- NSPanel firmware styled like a dashboard [joBr99/nspanel-lovelace-ui](https://github.com/joBr99/nspanel-lovelace-ui) ☆`998`
 - Create controller-based automations with ease to control your home [xaviml/controllerx](https://github.com/xaviml/controllerx) ☆`372`
-- Qolsys IQ Panel 2+ gateway to an Home Assistant Alarm Control Panel [xaf/qolsysgw](https://github.com/xaf/qolsysgw) ☆`222`
+- Qolsys IQ Panel 2+ gateway to an Home Assistant Alarm Control Panel [xaf/qolsysgw](https://github.com/xaf/qolsysgw) ☆`223`
 - Alexa (or other Smart Speakers) tell you the time [UbhiTS/ad-alexatalkingclock](https://github.com/UbhiTS/ad-alexatalkingclock) ☆`41`
 ## Automations
 
@@ -139,13 +139,13 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="automations--blueprints"></a>
 **Blueprints**
 
-- Curated collection of automation blueprints. [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,484`
+- Curated collection of automation blueprints. [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,485`
 - Blueprint that automates window covers [hvorragend/ha-blueprints](https://github.com/hvorragend/ha-blueprints) ☆`179`
 
 <a id="automations--runtimes"></a>
 **Runtimes**
 
-- Pyscript adds rich Python scripting to HASS [custom-components/pyscript](https://github.com/custom-components/pyscript) ☆`1,201`
+- Pyscript adds rich Python scripting to HASS [custom-components/pyscript](https://github.com/custom-components/pyscript) ☆`1,202`
 - HA that enables the creation of scheduler entities [nielsfaber/scheduler-component](https://github.com/nielsfaber/scheduler-component) ☆`936`
 - Companion component for Node-RED [zachowj/hass-node-red](https://github.com/zachowj/hass-node-red) ☆`591`
 ## Clients
@@ -164,7 +164,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 **Calendar**
 
 - Sleek and highly customizable calendar card [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) ☆`1,353`
-- Advanced calendar card. [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive) ☆`691`
+- Advanced calendar card. [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive) ☆`692`
 - Custom card displaying a responsive overview [FamousWolf/week-planner-card](https://github.com/FamousWolf/week-planner-card) ☆`529`
 - TrashCard - indicates what type of trash will be picked [idaho/hassio-trash-card](https://github.com/idaho/hassio-trash-card) ☆`391`
 - A beautiful, custom Home Assistant calendar card [superdingo101/daylight-calendar-card](https://github.com/superdingo101/daylight-calendar-card) ☆`310`
@@ -172,7 +172,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="dashboards--cameras"></a>
 **Cameras**
 
-- A comprehensive camera card for Home Assistant [dermotduffy/advanced-camera-card](https://github.com/dermotduffy/advanced-camera-card) ☆`1,238`
+- A comprehensive camera card for Home Assistant [dermotduffy/advanced-camera-card](https://github.com/dermotduffy/advanced-camera-card) ☆`1,239`
 - Advanced camera glance card for the AArlo integration. [twrecked/lovelace-hass-aarlo](https://github.com/twrecked/lovelace-hass-aarlo) ☆`76`
 
 <a id="dashboards--cards"></a>
@@ -228,7 +228,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 **Charts**
 
 - Minimalistic graph card for Home Assistant Lovelace UI [kalkih/mini-graph-card](https://github.com/kalkih/mini-graph-card) ☆`3,929`
-- Highly customisable card to plot interactive graphs [dbuezas/lovelace-plotly-graph-card](https://github.com/dbuezas/lovelace-plotly-graph-card) ☆`717`
+- Highly customisable card to plot interactive graphs [dbuezas/lovelace-plotly-graph-card](https://github.com/dbuezas/lovelace-plotly-graph-card) ☆`720`
 - Card to display a sankey chart. For example for power [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) ☆`687`
 - A progress bar display for Home Assistant timers [rianadon/timer-bar-card](https://github.com/rianadon/timer-bar-card) ☆`614`
 - Custom weather card with charts. [mlamberts78/weather-chart-card](https://github.com/mlamberts78/weather-chart-card) ☆`461`
@@ -268,14 +268,14 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 **Frameworks**
 
 - Build a beautiful Home Assistant dashboard easily [piitaya/lovelace-mushroom](https://github.com/piitaya/lovelace-mushroom) ☆`5,315`
-- Bubble Card is a minimalist and customizable card collection [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) ☆`4,779`
+- Bubble Card is a minimalist and customizable card collection [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) ☆`4,786`
 - Modern, fast custom dashboard [matt8707/ha-fusion](https://github.com/matt8707/ha-fusion) ☆`3,022`
 - Lovelace button-card for home assistant [custom-cards/button-card](https://github.com/custom-cards/button-card) ☆`2,544`
-- UI-Lovelace-Minimalist is a "theme" for HomeAssistant [UI-Lovelace-Minimalist/UI](https://github.com/UI-Lovelace-Minimalist/UI) ☆`2,100`
-- Fully auto generating UI dashboard [dwainscheeren/dwains-lovelace-dashboard](https://github.com/dwainscheeren/dwains-lovelace-dashboard) ☆`2,091`
-- Control devices by mapping them onto an SVG [ExperienceLovelace/ha-floorplan](https://github.com/ExperienceLovelace/ha-floorplan) ☆`1,667`
+- UI-Lovelace-Minimalist is a "theme" for HomeAssistant [UI-Lovelace-Minimalist/UI](https://github.com/UI-Lovelace-Minimalist/UI) ☆`2,099`
+- Fully auto generating UI dashboard [dwainscheeren/dwains-lovelace-dashboard](https://github.com/dwainscheeren/dwains-lovelace-dashboard) ☆`2,090`
+- Control devices by mapping them onto an SVG [ExperienceLovelace/ha-floorplan](https://github.com/ExperienceLovelace/ha-floorplan) ☆`1,668`
 - Minimal mobile-first dashboard [Clooos/Home-Assistant-Mobile-First](https://github.com/Clooos/Home-Assistant-Mobile-First) ☆`1,395`
-- Strategy to automatically generate a dashboard [DigiLive/mushroom-strategy](https://github.com/DigiLive/mushroom-strategy) ☆`673`
+- Strategy to automatically generate a dashboard [DigiLive/mushroom-strategy](https://github.com/DigiLive/mushroom-strategy) ☆`674`
 - Builds dashboards from your areas [TheRealSimon42/simon42-dashboard-strategy](https://github.com/TheRealSimon42/simon42-dashboard-strategy) ☆`306`
 - Dashboard edited in a graphical UI [willsanderson/Hemma](https://github.com/willsanderson/Hemma) ☆`297`
 
@@ -284,7 +284,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 
 - Custom brand icons for Home Assistant [elax46/custom-brand-icons](https://github.com/elax46/custom-brand-icons) ☆`1,134`
 - Show multiple entity states, attributes and icons in a single [marcokreeft87/room-card](https://github.com/marcokreeft87/room-card) ☆`321`
-- Entity progress card [francois-le-ko4la/lovelace-entity-progress-card](https://github.com/francois-le-ko4la/lovelace-entity-progress-card) ☆`293`
+- Entity progress card [francois-le-ko4la/lovelace-entity-progress-card](https://github.com/francois-le-ko4la/lovelace-entity-progress-card) ☆`294`
 - Apple SF Symbols icons ! (6000+ icons) [menahishayan/HomeAssistant-Cupertino-Icons](https://github.com/menahishayan/HomeAssistant-Cupertino-Icons) ☆`230`
 - Additional icons to accompany the MDI icons [hulkhaugen/hass-bha-icons](https://github.com/hulkhaugen/hass-bha-icons) ☆`181`
 - Icons for Yandex devices [iswitch/ha-yandex-icons](https://github.com/iswitch/ha-yandex-icons) ☆`80`
@@ -300,7 +300,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 **Layout**
 
 - Add CSS styles to (almost) any lovelace card [thomasloven/lovelace-card-mod](https://github.com/thomasloven/lovelace-card-mod) ☆`1,871`
-- Get more control over the placement of cards. [thomasloven/lovelace-layout-card](https://github.com/thomasloven/lovelace-layout-card) ☆`1,267`
+- Get more control over the placement of cards. [thomasloven/lovelace-layout-card](https://github.com/thomasloven/lovelace-layout-card) ☆`1,266`
 - Card: Group multiple cards into a single sleek card. [ofekashery/vertical-stack-in-card](https://github.com/ofekashery/vertical-stack-in-card) ☆`993`
 - IOS-inspired clock and weather card, with animated icons [pkissling/clock-weather-card](https://github.com/pkissling/clock-weather-card) ☆`933`
 - Bottom nav on phones, side nav on desktop [joseluis9595/lovelace-navbar-card](https://github.com/joseluis9595/lovelace-navbar-card) ☆`898`
@@ -344,7 +344,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="dashboards--remotes"></a>
 **Remotes**
 
-- Apple TV, Amazon Fire TV, Chromecast, Homatics, NVIDIA Shield [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,121`
+- Apple TV, Amazon Fire TV, Chromecast, Homatics, NVIDIA Shield [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,122`
 - Remote Control for LG TV WebOS [madmicio/LG-WebOS-Remote-Control](https://github.com/madmicio/LG-WebOS-Remote-Control) ☆`602`
 - Generic Remote control card for HACS [dimagoltsman/generic-remote-control-card](https://github.com/dimagoltsman/generic-remote-control-card) ☆`104`
 
@@ -352,9 +352,9 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 **Status**
 
 - Battery state card for Home Assistant [maxwroc/battery-state-card](https://github.com/maxwroc/battery-state-card) ☆`1,299`
-- Show multiple entity states and attributes [benct/lovelace-multiple-entity-row](https://github.com/benct/lovelace-multiple-entity-row) ☆`959`
+- Show multiple entity states and attributes [benct/lovelace-multiple-entity-row](https://github.com/benct/lovelace-multiple-entity-row) ☆`960`
 - Add sliders to entity cards [thomasloven/lovelace-slider-entity-row](https://github.com/thomasloven/lovelace-slider-entity-row) ☆`930`
-- Custom features for tile cards and more [Nerwyn/custom-card-features](https://github.com/Nerwyn/custom-card-features) ☆`457`
+- Custom features for tile cards and more [Nerwyn/custom-card-features](https://github.com/Nerwyn/custom-card-features) ☆`456`
 - Adds highly configurable buttons that use actions [jcwillox/lovelace-paper-buttons-row](https://github.com/jcwillox/lovelace-paper-buttons-row) ☆`370`
 - Lovelace custom card for tracking Vehicle status [ngocjohn/vehicle-status-card](https://github.com/ngocjohn/vehicle-status-card) ☆`314`
 - Slider and button cards [AnthonMS/my-cards](https://github.com/AnthonMS/my-cards) ☆`174`
@@ -370,18 +370,18 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 
 - Themes inspired by iOS Dark and Light Mode [basnijholt/lovelace-ios-themes](https://github.com/basnijholt/lovelace-ios-themes) ☆`892`
 - Neumorphic theme for Home Assistant Lovelace [qiz-li/lovelace-soft-ui](https://github.com/qiz-li/lovelace-soft-ui) ☆`892`
-- LCARS theme for Home Assistant [th3jesta/ha-lcars](https://github.com/th3jesta/ha-lcars) ☆`617`
+- LCARS theme for Home Assistant [th3jesta/ha-lcars](https://github.com/th3jesta/ha-lcars) ☆`618`
 - Theme and cards in light and dark palettes [acosta290/fluvy](https://github.com/acosta290/fluvy) ☆`534`
-- Soothing pastel theme for Home Assistant [catppuccin/home-assistant](https://github.com/catppuccin/home-assistant) ☆`522`
-- Material Design 3 Theme for Home Assistant [Nerwyn/material-you-theme](https://github.com/Nerwyn/material-you-theme) ☆`490`
+- Soothing pastel theme for Home Assistant [catppuccin/home-assistant](https://github.com/catppuccin/home-assistant) ☆`523`
+- Material Design 3 Theme for Home Assistant [Nerwyn/material-you-theme](https://github.com/Nerwyn/material-you-theme) ☆`491`
 - A Calm and Clean Theme for Home Assistant [TilmanGriesel/graphite](https://github.com/TilmanGriesel/graphite) ☆`483`
-- Theme inspired by visionOS for Home Assistant [Nezz/homeassistant-visionos-theme](https://github.com/Nezz/homeassistant-visionos-theme) ☆`453`
+- Theme inspired by visionOS for Home Assistant [Nezz/homeassistant-visionos-theme](https://github.com/Nezz/homeassistant-visionos-theme) ☆`454`
 - Dark Blue Theme for Home Assistant [aFFekopp/noctis](https://github.com/aFFekopp/noctis) ☆`314`
-- Additional themes for Lovelace Mushroom Cards [piitaya/lovelace-mushroom-themes](https://github.com/piitaya/lovelace-mushroom-themes) ☆`313`
+- Additional themes for Lovelace Mushroom Cards [piitaya/lovelace-mushroom-themes](https://github.com/piitaya/lovelace-mushroom-themes) ☆`314`
 - Synthwave inspired theme for Home Assistant [bbbenji/synthwave-hass](https://github.com/bbbenji/synthwave-hass) ☆`208`
 - A Dark Theme for Home Assistant [seangreen2/slate_theme](https://github.com/seangreen2/slate_theme) ☆`142`
 - Theme - A dark, electric blue theme that reminds the movie Your Name. [Nihvel/your_name](https://github.com/Nihvel/your_name) ☆`61`
-- Cyberpunk 2077 GUI inspied Home Assistant theme [flejz/hass-cyberpunk-2077-theme](https://github.com/flejz/hass-cyberpunk-2077-theme) ☆`74`
+- Cyberpunk 2077 GUI inspied Home Assistant theme [flejz/hass-cyberpunk-2077-theme](https://github.com/flejz/hass-cyberpunk-2077-theme) ☆`73`
 - Midnight theme for Home Assistant [home-assistant-community-themes/midnight](https://github.com/home-assistant-community-themes/midnight) ☆`55`
 - Nordic-inspired light and dark themes with blue variants. [coltondick/nordic-theme-main](https://github.com/coltondick/nordic-theme-main) ☆`45`
 - Animated icons for default Home Assistant weather card [wowgamr/animated-weather-card](https://github.com/wowgamr/animated-weather-card) ☆`30`
@@ -397,7 +397,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 **Weather**
 
 - Animated weather radar: RainViewer, NOAA and DWD radar [jpettitt/weather-radar-card](https://github.com/jpettitt/weather-radar-card) ☆`480`
-- Weather condition card. [r-renato/ha-card-weather-conditions](https://github.com/r-renato/ha-card-weather-conditions) ☆`299`
+- Weather condition card. [r-renato/ha-card-weather-conditions](https://github.com/r-renato/ha-card-weather-conditions) ☆`300`
 - Meteoalarm, Meteo-France and DWD severe weather warnings [MrBartusek/MeteoalarmCard](https://github.com/MrBartusek/MeteoalarmCard) ☆`169`
 - Card for the ColorfulClouds weather [fineemb/lovelace-colorfulclouds-weather-card](https://github.com/fineemb/lovelace-colorfulclouds-weather-card) ☆`123`
 - Carte dediee a l'integration Meteo-France [hacf-fr/lovelace-meteofrance-weather-card](https://github.com/hacf-fr/lovelace-meteofrance-weather-card) ☆`92`
@@ -423,13 +423,13 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="esphome--components"></a>
 **Components**
 
-- ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 [esphome/esphome](https://github.com/esphome/esphome) ☆`12,247`
+- ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 [esphome/esphome](https://github.com/esphome/esphome) ☆`12,251`
 - Drivers / components for ESPHome [slimcdk/esphome-custom-components](https://github.com/slimcdk/esphome-custom-components) ☆`76`
 
 <a id="esphome--energy"></a>
 **Energy**
 
-- ESPHome component to monitor and control a Jikong Battery [syssi/esphome-jk-bms](https://github.com/syssi/esphome-jk-bms) ☆`1,065`
+- ESPHome component to monitor and control a Jikong Battery [syssi/esphome-jk-bms](https://github.com/syssi/esphome-jk-bms) ☆`1,066`
 - ESPHome to add support for the Emporia Vue 2 energy monitor [emporia-vue-local/esphome](https://github.com/emporia-vue-local/esphome) ☆`824`
 - Victron Mppt charger ve.direct to esphome node [KinDR007/VictronMPPT-ESPHOME](https://github.com/KinDR007/VictronMPPT-ESPHOME) ☆`419`
 - Read Victron devices over Bluetooth [Fabian-Schmidt/esphome-victron_ble](https://github.com/Fabian-Schmidt/esphome-victron_ble) ☆`419`
@@ -441,11 +441,11 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="esphome--environment"></a>
 **Environment**
 
-- Local control for Panasonic air conditioners [DomiStyle/esphome-panasonic-ac](https://github.com/DomiStyle/esphome-panasonic-ac) ☆`418`
-- Esphome-econet is a package for controlling a Rheem [esphome-econet/esphome-econet](https://github.com/esphome-econet/esphome-econet) ☆`383`
+- Local control for Panasonic air conditioners [DomiStyle/esphome-panasonic-ac](https://github.com/DomiStyle/esphome-panasonic-ac) ☆`419`
+- Esphome-econet is a package for controlling a Rheem [esphome-econet/esphome-econet](https://github.com/esphome-econet/esphome-econet) ☆`384`
 - ESPHome component for AUX based air conditioners. [GrKoR/esphome_aux_ac_component](https://github.com/GrKoR/esphome_aux_ac_component) ☆`383`
 - Controls Samsung HVAC units over the bus [omerfaruk-aran/esphome_samsung_hvac_bus](https://github.com/omerfaruk-aran/esphome_samsung_hvac_bus) ☆`330`
-- VoIP Stack and ESPHome: SIP audio/video calls, dashboard [n-IA-hane/esphome-intercom](https://github.com/n-IA-hane/esphome-intercom) ☆`311`
+- VoIP Stack and ESPHome: SIP audio/video calls, dashboard [n-IA-hane/esphome-intercom](https://github.com/n-IA-hane/esphome-intercom) ☆`312`
 - Wired controller for LG HVAC units using ESPHome [JanM321/esphome-lg-controller](https://github.com/JanM321/esphome-lg-controller) ☆`303`
 - ESPHome Ecodan heatpump [gekkekoe/esphome-ecodan-hp](https://github.com/gekkekoe/esphome-ecodan-hp) ☆`238`
 - ESPHome components for MIoT devices [dhewg/esphome-miot](https://github.com/dhewg/esphome-miot) ☆`244`
@@ -457,7 +457,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 
 - ESPHome integration for the Xiaomi Mijia Bedside Lamp [mmakaay/esphome-xiaomi_bslamp2](https://github.com/mmakaay/esphome-xiaomi_bslamp2) ☆`314`
 - My collection of components for esphome [ssieb/esphome_components](https://github.com/ssieb/esphome_components) ☆`253`
-- ESPHome custom firmware for ESP32 based Yeelight [syssi/esphome-yeelight-ceiling-light](https://github.com/syssi/esphome-yeelight-ceiling-light) ☆`240`
+- ESPHome custom firmware for ESP32 based Yeelight [syssi/esphome-yeelight-ceiling-light](https://github.com/syssi/esphome-yeelight-ceiling-light) ☆`243`
 - ESPHOME to control DMX-512 devices via UART + RS485 module [andyboeh/esphome-dmx512](https://github.com/andyboeh/esphome-dmx512) ☆`76`
 
 <a id="esphome--network"></a>
@@ -471,7 +471,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="esphome--security"></a>
 **Security**
 
-- Ratgdo for ESPHome [ratgdo/esphome-ratgdo](https://github.com/ratgdo/esphome-ratgdo) ☆`568`
+- Ratgdo for ESPHome [ratgdo/esphome-ratgdo](https://github.com/ratgdo/esphome-ratgdo) ☆`569`
 - ESPHome firmware configuration and recipes [konnected-io/konnected-esphome](https://github.com/konnected-io/konnected-esphome) ☆`146`
 - ESPHome lock platform for Nuki Smartlock [uriyacovy/ESPHome_nuki_lock](https://github.com/uriyacovy/ESPHome_nuki_lock) ☆`132`
 - Various esphome external components for auto loading [Dilbert66/esphome-components](https://github.com/Dilbert66/esphome-components) ☆`26`
@@ -483,11 +483,11 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Monitor a JBD battery system over UART or BLE [syssi/esphome-jbd-bms](https://github.com/syssi/esphome-jbd-bms) ☆`270`
 ## Example configurations
 
-- Working configuration from Carlo Costanzo and the Bear [CCOSTAN/Home-AssistantConfig](https://github.com/CCOSTAN/Home-AssistantConfig) ☆`5,340`
+- Working configuration from Carlo Costanzo and the Bear [CCOSTAN/Home-AssistantConfig](https://github.com/CCOSTAN/Home-AssistantConfig) ☆`5,341`
 - My configuration, a bit different that others:) [frenck/home-assistant-config](https://github.com/frenck/home-assistant-config) ☆`2,045`
 - Personal configuration [arsaboo/homeassistant-config](https://github.com/arsaboo/homeassistant-config) ☆`1,965`
 - Personal config with documented automations [basnijholt/home-assistant-config](https://github.com/basnijholt/home-assistant-config) ☆`1,980`
-- Example Home Assistant Configs [geekofweek/homeassistant](https://github.com/geekofweek/homeassistant) ☆`1,493`
+- Example Home Assistant Configs [geekofweek/homeassistant](https://github.com/geekofweek/homeassistant) ☆`1,492`
 - My Home Assistant configuration files [DubhAd/Home-AssistantConfig](https://github.com/DubhAd/Home-AssistantConfig) ☆`691`
 - Student Home configuration. [klaasnicolaas/Student-homeassistant-config](https://github.com/klaasnicolaas/Student-homeassistant-config) ☆`222`
 - Ma configuration Home Assistant & documentation. [journaldethomas/home-assistant-config](https://github.com/journaldethomas/home-assistant-config) ☆`91`
@@ -501,7 +501,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Adds pollen forecasts from DWD to Home Assistant. [mampfes/hacs_dwd_pollenflug](https://github.com/mampfes/hacs_dwd_pollenflug) ☆`150`
 - Indoor Air Quality Sensor Component for Home Assistant [Limych/ha-iaquk](https://github.com/Limych/ha-iaquk) ☆`129`
 - Integrates your (own) local Luftdaten sensor [lichtteil/local_luftdaten](https://github.com/lichtteil/local_luftdaten) ☆`56`
-- Home Assistant custom component for Pollen Information in Hungary [amaximus/pollen_hu](https://github.com/amaximus/pollen_hu) ☆`17`
+- Home Assistant custom component for Pollen Information in Hungary [amaximus/pollen_hu](https://github.com/amaximus/pollen_hu) ☆`18`
 
 <a id="integrations--appliances"></a>
 **Appliances**
@@ -509,7 +509,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Control Samsung appliances on the local network [mbillow/localthings](https://github.com/mbillow/localthings) ☆`1,527`
 - Detects appliance cycles from a smart plug [3dg1luk43/ha_washdata](https://github.com/3dg1luk43/ha_washdata) ☆`1,535`
 - Haier smart home appliances [banto6/haier](https://github.com/banto6/haier) ☆`1,268`
-- Alternative (and improved) Home Connect integration [ekutner/home-connect-hass](https://github.com/ekutner/home-connect-hass) ☆`1,043`
+- Alternative (and improved) Home Connect integration [ekutner/home-connect-hass](https://github.com/ekutner/home-connect-hass) ☆`1,044`
 - A modern integration for Miele devices in Home Assistant [astrandb/miele](https://github.com/astrandb/miele) ☆`260`
 - Xiaomi Mi Electric Rice Cooker integration for Home Assistant [syssi/xiaomi_cooker](https://github.com/syssi/xiaomi_cooker) ☆`158`
 - Miele integration for Home assistant [HomeAssistant-Mods/home-assistant-miele](https://github.com/HomeAssistant-Mods/home-assistant-miele) ☆`168`
@@ -519,7 +519,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="integrations--battery"></a>
 **Battery**
 
-- Integration to provide battery details of devices [andrew-codechimp/HA-Battery-Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) ☆`1,236`
+- Integration to provide battery details of devices [andrew-codechimp/HA-Battery-Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) ☆`1,237`
 - Petlibro | Home Assistant integration [jjjonesjr33/petlibro](https://github.com/jjjonesjr33/petlibro) ☆`400`
 - Integrating your Super Soco or Vmoto Soco motorcycle [drakhart/ha-vmoto-super-soco](https://github.com/drakhart/ha-vmoto-super-soco) ☆`18`
 - Home Assistant Component to compute battery consumption [jugla/battery_consumption](https://github.com/jugla/battery_consumption) ☆`18`
@@ -527,8 +527,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="integrations--bluetooth"></a>
 **Bluetooth**
 
-- Xiaomi devices over Wi-Fi, BLE, and Zigbee [al-one/hass-xiaomi-miot](https://github.com/al-one/hass-xiaomi-miot) ☆`6,292`
-- MQTT gateway for 433MHz, IR, and BLE [1technophile/OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) ☆`4,136`
+- Xiaomi devices over Wi-Fi, BLE, and Zigbee [al-one/hass-xiaomi-miot](https://github.com/al-one/hass-xiaomi-miot) ☆`6,295`
+- MQTT gateway for 433MHz, IR, and BLE [1technophile/OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) ☆`4,137`
 - Local control for Xiaomi and Aqara gateways [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) ☆`2,817`
 - BLE monitor for passive BLE sensors [custom-components/ble_monitor](https://github.com/custom-components/ble_monitor) ☆`2,257`
 - Integration that calculates body composition [dckiller51/bodymiscale](https://github.com/dckiller51/bodymiscale) ☆`354`
@@ -540,12 +540,12 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="integrations--bridges"></a>
 **Bridges**
 
-- Alternative firmware for ESP8266 and ESP32 based devices with easy [arendst/Tasmota](https://github.com/arendst/Tasmota) ☆`25,062`
-- Zigbee to MQTT bridge, get rid of your proprietary Zigbee [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,895`
+- Alternative firmware for ESP8266 and ESP32 based devices with easy [arendst/Tasmota](https://github.com/arendst/Tasmota) ☆`25,066`
+- Zigbee to MQTT bridge, get rid of your proprietary Zigbee [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,901`
 - Integration to manage climate systems, TVs, fans and lights [smartHomeHub/SmartIR](https://github.com/smartHomeHub/SmartIR) ☆`2,878`
 - Replacement for a Milight/LimitlessLED hub hosted [sidoh/esp8266_milight_hub](https://github.com/sidoh/esp8266_milight_hub) ☆`1,051`
 - Script that adds MQTT discovery support for Shellies [bieniu/ha-shellies-discovery](https://github.com/bieniu/ha-shellies-discovery) ☆`331`
-- Script that adds MQTT discovery support for Shellies [bieniu/ha-shellies-discovery-gen2](https://github.com/bieniu/ha-shellies-discovery-gen2) ☆`189`
+- Script that adds MQTT discovery support for Shellies [bieniu/ha-shellies-discovery-gen2](https://github.com/bieniu/ha-shellies-discovery-gen2) ☆`188`
 - Extension of HA mqtt_statestream integration [koying/mqtt_discoverystream_ha](https://github.com/koying/mqtt_discoverystream_ha) ☆`19`
 
 <a id="integrations--calendar"></a>
@@ -558,16 +558,16 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="integrations--cameras"></a>
 **Cameras**
 
-- NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,259`
-- Low-latency camera streaming gateway [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`14,817`
+- NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,312`
+- Low-latency camera streaming gateway [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`14,845`
 - Video integration and automation platform [koush/scrypted](https://github.com/koush/scrypted) ☆`6,078`
-- Real-time camera streams over WebRTC [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) ☆`2,220`
-- Control for Tapo cameras as a component [JurajNyiri/HomeAssistant-Tapo-Control](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control) ☆`2,090`
+- Real-time camera streams over WebRTC [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) ☆`2,221`
+- Control for Tapo cameras as a component [JurajNyiri/HomeAssistant-Tapo-Control](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control) ☆`2,091`
 - Visual intelligence for your home. [valentinfrlch/ha-llmvision](https://github.com/valentinfrlch/ha-llmvision) ☆`1,543`
 - UI for facial recognition training [jakowenko/double-take](https://github.com/jakowenko/double-take) ☆`1,448`
 - Integration to manage Eufy Security devices as cameras, home [fuatakgun/eufy_security](https://github.com/fuatakgun/eufy_security) ☆`1,415`
-- Frigate integration for Home Assistant [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) ☆`1,323`
-- Dahua Camera and Doorbell Home Assistant Integration [rroller/dahua](https://github.com/rroller/dahua) ☆`583`
+- Frigate integration for Home Assistant [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) ☆`1,325`
+- Dahua Camera and Doorbell Home Assistant Integration [rroller/dahua](https://github.com/rroller/dahua) ☆`582`
 - Unofficial Arlo integration. Connect cameras, doorbells, lights [twrecked/hass-aarlo](https://github.com/twrecked/hass-aarlo) ☆`488`
 - Yi camera custom firmware integration [roleoroleo/yi-hack_ha_integration](https://github.com/roleoroleo/yi-hack_ha_integration) ☆`284`
 - Home Assistant integration for Hikvision NVRs and IP cameras [maciej-or/hikvision_next](https://github.com/maciej-or/hikvision_next) ☆`229`
@@ -582,8 +582,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="integrations--cars--ev"></a>
 **Cars & EV**
 
-- HACS integration that supports Kia Connect(Uvo) [Hyundai-Kia-Connect/kia_uvo](https://github.com/Hyundai-Kia-Connect/kia_uvo) ☆`1,006`
-- Tesla. This requires a refresh token be generated by third-party apps [alandtse/tesla](https://github.com/alandtse/tesla) ☆`793`
+- HACS integration that supports Kia Connect(Uvo) [Hyundai-Kia-Connect/kia_uvo](https://github.com/Hyundai-Kia-Connect/kia_uvo) ☆`1,007`
+- Tesla. This requires a refresh token be generated by third-party apps [alandtse/tesla](https://github.com/alandtse/tesla) ☆`794`
 - Volkswagen Carnet Component [robinostlund/homeassistant-volkswagencarnet](https://github.com/robinostlund/homeassistant-volkswagencarnet) ☆`721`
 - Ford and Lincoln vehicles, including EVs [marq24/ha-fordpass](https://github.com/marq24/ha-fordpass) ☆`701`
 - Integration for electric vehicle chargers that support the Open Charge [lbbrhzn/ocpp](https://github.com/lbbrhzn/ocpp) ☆`417`
@@ -601,17 +601,17 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 **Climate**
 
 - Local handling for Tuya devices [rospogrigio/localtuya](https://github.com/rospogrigio/localtuya) ☆`4,044`
-- Auto-configure and then control your Midea M-Smart devices [wuwentao/midea_ac_lan](https://github.com/wuwentao/midea_ac_lan) ☆`1,968`
+- Auto-configure and then control your Midea M-Smart devices [wuwentao/midea_ac_lan](https://github.com/wuwentao/midea_ac_lan) ☆`1,969`
 - Extra features for thermostatic radiator valves [KartoffelToby/better_thermostat](https://github.com/KartoffelToby/better_thermostat) ☆`1,609`
-- Full featured Thermostat: presets, window, motion [jmcollin78/versatile_thermostat](https://github.com/jmcollin78/versatile_thermostat) ☆`1,321`
+- Full featured Thermostat: presets, window, motion [jmcollin78/versatile_thermostat](https://github.com/jmcollin78/versatile_thermostat) ☆`1,323`
 - Room climate control that learns the room [snazzybean/roommind](https://github.com/snazzybean/roommind) ☆`668`
-- Custom Gree climate component written in Python3 [hass-gree/gree-climate](https://github.com/hass-gree/gree-climate) ☆`540`
+- Custom Gree climate component written in Python3 [hass-gree/gree-climate](https://github.com/hass-gree/gree-climate) ☆`542`
 - Smart Thermostat with PID controller for HomeAssistant [ScratMan/HASmartThermostat](https://github.com/ScratMan/HASmartThermostat) ☆`550`
 - Smart areas with batteries included for Home Assistant [jseidl/magic-areas](https://github.com/jseidl/magic-areas) ☆`534`
 - Xiaomi Mi Smart Fan integration for Home Assistant [syssi/xiaomi_fan](https://github.com/syssi/xiaomi_fan) ☆`510`
 - Xiaomi Mi Air Purifier and Xiaomi Mi Air Humidifier [syssi/xiaomi_airpurifier](https://github.com/syssi/xiaomi_airpurifier) ☆`502`
 - Adding support for controlling Midea [nbogojevic/homeassistant-midea-air-appliances-lan](https://github.com/nbogojevic/homeassistant-midea-air-appliances-lan) ☆`493`
-- Wi-Fi connected Dyson devices [libdyson-wg/ha-dyson](https://github.com/libdyson-wg/ha-dyson) ☆`452`
+- Wi-Fi connected Dyson devices [libdyson-wg/ha-dyson](https://github.com/libdyson-wg/ha-dyson) ☆`453`
 - Xiaomi Mi and Aqara Air Conditioning Companion [syssi/xiaomi_airconditioningcompanion](https://github.com/syssi/xiaomi_airconditioningcompanion) ☆`410`
 - Adds an audi connect integration to home assistant [audiconnect/audi_connect_ha](https://github.com/audiconnect/audi_connect_ha) ☆`387`
 - Component for the myVAILLANT API, controls Vaillant [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ☆`358`
@@ -654,7 +654,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Home Assistant Custom Component for Heliotherm Heatpumps [mbuchber/ha_heliotherm](https://github.com/mbuchber/ha_heliotherm) ☆`29`
 - Allowing control of Atrea ventilation units [JurajNyiri/HomeAssistant-Atrea](https://github.com/JurajNyiri/HomeAssistant-Atrea) ☆`28`
 - Use a Harmony Hub to control an IR controlled [nickneos/HA_harmony_climate_component](https://github.com/nickneos/HA_harmony_climate_component) ☆`30`
-- Siku Fan Integration (Siku / Duka / Oxxify / Blauberg) [hmn/siku-integration](https://github.com/hmn/siku-integration) ☆`25`
+- Siku Fan Integration (Siku / Duka / Oxxify / Blauberg) [hmn/siku-integration](https://github.com/hmn/siku-integration) ☆`26`
 - OJ Microline Wi-Fi thermostat [robbinjanssen/home-assistant-ojmicroline-thermostat](https://github.com/robbinjanssen/home-assistant-ojmicroline-thermostat) ☆`19`
 - Home Assistant Custom Component - Generic Water Heater [dgomes/ha_generic_water_heater](https://github.com/dgomes/ha_generic_water_heater) ☆`16`
 - LUNOS HRV Ventilation Fan Control for Home Assistant [rsnodgrass/hass-lunos](https://github.com/rsnodgrass/hass-lunos) ☆`31`
@@ -783,7 +783,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="integrations--media"></a>
 **Media**
 
-- Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,429`
+- Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,437`
 - Allow control of Amazon Alexa devices [alandtse/alexa_media_player](https://github.com/alandtse/alexa_media_player) ☆`2,018`
 - Control Yandex Station and other Alice devices [AlexxIT/YandexStation](https://github.com/AlexxIT/YandexStation) ☆`2,037`
 - Integration to turn your browser into a controllable [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) ☆`1,863`
@@ -828,11 +828,11 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 **Other**
 
 - Xiaomi Home Integration for Home Assistant [XiaoMi/ha_xiaomi_home](https://github.com/XiaoMi/ha_xiaomi_home) ☆`22,408`
-- HACS gives you a powerful UI to handle downloads of all your custom [hacs/integration](https://github.com/hacs/integration) ☆`7,901`
+- HACS gives you a powerful UI to handle downloads of all your custom [hacs/integration](https://github.com/hacs/integration) ☆`7,905`
 - Local support for Tuya devices in Home Assistant [make-all/tuya-local](https://github.com/make-all/tuya-local) ☆`3,827`
 - Control Sonoff Devices with eWeLink (original) firmware over LAN [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) ☆`3,366`
 - A Home Assistant Integration for Bambu Lab Printers [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) ☆`2,505`
-- A scary powerful toolbox for Home Assistant [frenck/spook](https://github.com/frenck/spook) ☆`2,019`
+- A scary powerful toolbox for Home Assistant [frenck/spook](https://github.com/frenck/spook) ☆`2,021`
 - SmartThinQ LG devices [ollo69/ha-smartthinq-sensors](https://github.com/ollo69/ha-smartthinq-sensors) ☆`1,335`
 - Home Assistant Integration for Wyze devices. [SecKatie/ha-wyzeapi](https://github.com/SecKatie/ha-wyzeapi) ☆`1,019`
 - Proxmox VE Custom Integration Home Assistant [dougiteixeira/proxmoxve](https://github.com/dougiteixeira/proxmoxve) ☆`1,004`
@@ -842,17 +842,17 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Aqara Gateway/Hub integration for Home Assistant [niceboygithub/AqaraGateway](https://github.com/niceboygithub/AqaraGateway) ☆`651`
 - Shelly smart home platform for Home Assistant [StyraHem/ShellyForHASS](https://github.com/StyraHem/ShellyForHASS) ☆`633`
 - Custom component for HomeMatic(IP) that connects to OpenCCU [SukramJ/homematicip_local](https://github.com/SukramJ/homematicip_local) ☆`617`
-- Garmin Connect integration allows you [cyberjunky/home-assistant-garmin_connect](https://github.com/cyberjunky/home-assistant-garmin_connect) ☆`596`
-- Handles wireless switch button presses [Sian-Lee-SA/Home-Assistant-Switch-Manager](https://github.com/Sian-Lee-SA/Home-Assistant-Switch-Manager) ☆`588`
+- Garmin Connect integration allows you [cyberjunky/home-assistant-garmin_connect](https://github.com/cyberjunky/home-assistant-garmin_connect) ☆`597`
+- Handles wireless switch button presses [Sian-Lee-SA/Home-Assistant-Switch-Manager](https://github.com/Sian-Lee-SA/Home-Assistant-Switch-Manager) ☆`587`
+- Home Connect integration using direct communication [chris-mc1/homeconnect_local_hass](https://github.com/chris-mc1/homeconnect_local_hass) ☆`553`
 - Integration to search and fetch data [Olen/home-assistant-openplantbook](https://github.com/Olen/home-assistant-openplantbook) ☆`580`
-- Home Connect integration using direct communication [chris-mc1/homeconnect_local_hass](https://github.com/chris-mc1/homeconnect_local_hass) ☆`551`
 - Integration for Moonraker, Klipper [marcolivierarsenault/moonraker-home-assistant](https://github.com/marcolivierarsenault/moonraker-home-assistant) ☆`516`
 - Microsoft Edge TTS for Home Assistant, no need for app_key [hasscc/hass-edge-tts](https://github.com/hasscc/hass-edge-tts) ☆`491`
 - Scrape several values from one HTTP response [danieldotnl/ha-multiscrape](https://github.com/danieldotnl/ha-multiscrape) ☆`458`
 - YouTube music player for homeassistant [KoljaWindeler/ytube_music_player](https://github.com/KoljaWindeler/ytube_music_player) ☆`402`
 - Integration that provides real-time scores [vasqued2/ha-teamtracker](https://github.com/vasqued2/ha-teamtracker) ☆`397`
+- Philips AirPurifier. Supports local CoAP protocol. [kongo09/philips-airpurifier-coap](https://github.com/kongo09/philips-airpurifier-coap) ☆`395`
 - Average Sensor for Home Assistant [Limych/ha-average](https://github.com/Limych/ha-average) ☆`414`
-- Philips AirPurifier. Supports local CoAP protocol. [kongo09/philips-airpurifier-coap](https://github.com/kongo09/philips-airpurifier-coap) ☆`394`
 - Fordpass integration for Home Assistant [itchannel/fordpass-ha](https://github.com/itchannel/fordpass-ha) ☆`390`
 - Integrate Mercedes-Benz cars into Home-Assistant [ReneNulschDE/mbapi2020](https://github.com/ReneNulschDE/mbapi2020) ☆`366`
 - Fetching lightning data from blitzortung.org [mrk-its/homeassistant-blitzortung](https://github.com/mrk-its/homeassistant-blitzortung) ☆`362`
@@ -861,7 +861,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Orbit BHyve custom component for Home Assistant [sebr/bhyve-home-assistant](https://github.com/sebr/bhyve-home-assistant) ☆`338`
 - Integration for Gardena Smart System [py-smart-gardena/hass-gardena-smart-system](https://github.com/py-smart-gardena/hass-gardena-smart-system) ☆`322`
 - Home Assistant TP-Link Deco Custom Component [amosyuen/ha-tplink-deco](https://github.com/amosyuen/ha-tplink-deco) ☆`311`
-- Zigbee Toolkit - service for "rare" Zigbee operations using ZHA [mdeweerd/zha-toolkit](https://github.com/mdeweerd/zha-toolkit) ☆`314`
+- Zigbee Toolkit - service for "rare" Zigbee operations using ZHA [mdeweerd/zha-toolkit](https://github.com/mdeweerd/zha-toolkit) ☆`315`
 - Haier, Candy, and Hoover appliances [gvigroux/hon](https://github.com/gvigroux/hon) ☆`300`
 - Custom component for declaring and setting [snarky-snark/home-assistant-variables](https://github.com/snarky-snark/home-assistant-variables) ☆`317`
 - Home Assistant Raspberry Pi GPIO Integration [thecode/ha-rpi_gpio](https://github.com/thecode/ha-rpi_gpio) ☆`278`
@@ -885,17 +885,17 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Home Assistant Integration with Retry Service [amitfin/retry](https://github.com/amitfin/retry) ☆`177`
 - Devices that can connect to HomeWhiz [home-assistant-HomeWhiz/home-assistant-HomeWhiz](https://github.com/home-assistant-HomeWhiz/home-assistant-HomeWhiz) ☆`166`
 - Integration for Toyota Motor (North America) connected services [widewing/ha-toyota-na](https://github.com/widewing/ha-toyota-na) ☆`176`
-- Access data from Web Untis [JonasJoKuJonas/homeassistant-WebUntis](https://github.com/JonasJoKuJonas/homeassistant-WebUntis) ☆`157`
+- Access data from Web Untis [JonasJoKuJonas/homeassistant-WebUntis](https://github.com/JonasJoKuJonas/homeassistant-WebUntis) ☆`159`
 - Home Automation system build in CoDeSys 3 [MichielVanwelsenaere/HomeAutomation.CoDeSys3](https://github.com/MichielVanwelsenaere/HomeAutomation.CoDeSys3) ☆`150`
 - Unofficial Candy/Haier appliance integration [ofalvai/home-assistant-candy](https://github.com/ofalvai/home-assistant-candy) ☆`171`
 - Toyota Connected Services integration for Home Assistant. [DurgNomis-drol/ha_toyota](https://github.com/DurgNomis-drol/ha_toyota) ☆`171`
 - Home Assistant module interfacing with Mitsubishi mini-split units [dlarrick/hass-kumo](https://github.com/dlarrick/hass-kumo) ☆`144`
 - Home Assistant custom component for controlling Imou devices [user2684/imou_life](https://github.com/user2684/imou_life) ☆`165`
+- Zaptec charger custom component for home assistant [custom-components/zaptec](https://github.com/custom-components/zaptec) ☆`139`
 - Core for Flair pucks, vents, rooms, structures [RobertD502/home-assistant-flair](https://github.com/RobertD502/home-assistant-flair) ☆`141`
-- Zaptec charger custom component for home assistant [custom-components/zaptec](https://github.com/custom-components/zaptec) ☆`138`
 - Integration for devices equipped with Gecko Alliance [gazoodle/gecko-home-assistant](https://github.com/gazoodle/gecko-home-assistant) ☆`137`
 - Neviweb130 manage devices connected via a GT130 and wifi devices [claudegel/sinope-130](https://github.com/claudegel/sinope-130) ☆`134`
-- Home Assistant Integration for Blueair [dahlb/ha_blueair](https://github.com/dahlb/ha_blueair) ☆`133`
+- Home Assistant Integration for Blueair [dahlb/ha_blueair](https://github.com/dahlb/ha_blueair) ☆`134`
 - Fetches information from Aula about your children [scaarup/aula](https://github.com/scaarup/aula) ☆`127`
 - Integration to track your load schedding [wernerhp/ha.integration.load_shedding](https://github.com/wernerhp/ha.integration.load_shedding) ☆`130`
 - Redmond SkyKettle integration for Home Assistant [ClusterM/skykettle-ha](https://github.com/ClusterM/skykettle-ha) ☆`135`
@@ -908,7 +908,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Asterisk integration for Home Assistant [TECH7Fox/asterisk-hass-integration](https://github.com/TECH7Fox/asterisk-hass-integration) ☆`103`
 - Integration for Peloton: live workout sensors [edwork/homeassistant-peloton-sensor](https://github.com/edwork/homeassistant-peloton-sensor) ☆`103`
 - Remeha Home integration for Home Assistant [msvisser/remeha_home](https://github.com/msvisser/remeha_home) ☆`119`
-- Ideenergy integration for home-assistant [ldotlopez/ha-ideenergy](https://github.com/ldotlopez/ha-ideenergy) ☆`101`
+- Ideenergy integration for home-assistant [ldotlopez/ha-ideenergy](https://github.com/ldotlopez/ha-ideenergy) ☆`102`
 - Daikin Altherma custom component for home assistant [tadasdanielius/daikin_altherma](https://github.com/tadasdanielius/daikin_altherma) ☆`101`
 - HP Printer Integration [elad-bar/ha-hpprinter](https://github.com/elad-bar/ha-hpprinter) ☆`115`
 - An iCal Sensor for Home Assistant [tybritten/ical-sensor-homeassistant](https://github.com/tybritten/ical-sensor-homeassistant) ☆`114`
@@ -957,9 +957,9 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Upcoming satellite passes from the N2YO API [djtimca/hasatellitetracker](https://github.com/djtimca/hasatellitetracker) ☆`45`
 - Retrieving sensor information from Resol KM1/KM2 [dm82m/hass-Deltasol-KM2](https://github.com/dm82m/hass-Deltasol-KM2) ☆`43`
 - Home Assistant Configuration Editor Helper [junkfix/config-editor](https://github.com/junkfix/config-editor) ☆`56`
-- Pod Point charger status and schedule [mattrayner/pod-point-home-assistant-component](https://github.com/mattrayner/pod-point-home-assistant-component) ☆`41`
 - HomeAssistant Sensor for Oilfox [chises/ha-oilfox](https://github.com/chises/ha-oilfox) ☆`44`
 - Xiaomi cloud service integration [fineemb/xiaomi-cloud](https://github.com/fineemb/xiaomi-cloud) ☆`56`
+- Pod Point charger status and schedule [mattrayner/pod-point-home-assistant-component](https://github.com/mattrayner/pod-point-home-assistant-component) ☆`41`
 - Myjdownloader integration for home assistant [doudz/homeassistant-myjdownloader](https://github.com/doudz/homeassistant-myjdownloader) ☆`43`
 - Home Assistant integration for Intex Spa [mathieu-mp/homeassistant-intex-spa](https://github.com/mathieu-mp/homeassistant-intex-spa) ☆`62`
 - Ecotrend-ista Home Assistant Integration [Ludy87/ecotrend-ista](https://github.com/Ludy87/ecotrend-ista) ☆`39`
@@ -972,8 +972,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Precos dos Combustiveis Online [netsoft-ruidias/ha-custom-component-precoscombustiveis](https://github.com/netsoft-ruidias/ha-custom-component-precoscombustiveis) ☆`34`
 - A custom component for Home Assistant which automates your areas. [c-st/auto_areas](https://github.com/c-st/auto_areas) ☆`33`
 - (HA) sensor that returns a string based on a defined schedule [aneeshd/schedule_state](https://github.com/aneeshd/schedule_state) ☆`52`
-- VIMAR by-me integration into home-assistant.io [h4de5/home-assistant-vimar](https://github.com/h4de5/home-assistant-vimar) ☆`51`
 - Integration that displays the next event of an ics link [KoljaWindeler/ics](https://github.com/KoljaWindeler/ics) ☆`55`
+- VIMAR by-me integration into home-assistant.io [h4de5/home-assistant-vimar](https://github.com/h4de5/home-assistant-vimar) ☆`51`
 - Home Assistant Daily Schedule Custom Component [amitfin/daily_schedule](https://github.com/amitfin/daily_schedule) ☆`32`
 - Home Assistant 1-Wire via sysbus [thecode/ha-onewire-sysbus](https://github.com/thecode/ha-onewire-sysbus) ☆`30`
 - Control your Chroma-enabled devices from Home Assistant [Vaskivskyi/ha-chroma](https://github.com/Vaskivskyi/ha-chroma) ☆`31`
@@ -981,9 +981,9 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - HACS custom component for jablotron cloud integration [Pigotka/ha-cc-jablotron-cloud](https://github.com/Pigotka/ha-cc-jablotron-cloud) ☆`29`
 - Homeassistant integration for weenect [eifinger/hass-weenect](https://github.com/eifinger/hass-weenect) ☆`29`
 - Mjpeg Timelapse integration for Home Assistant [evilmarty/mjpeg-timelapse](https://github.com/evilmarty/mjpeg-timelapse) ☆`29`
+- Home Assistant Component for Qubino Wire Pilot [piitaya/home-assistant-qubino-wire-pilot](https://github.com/piitaya/home-assistant-qubino-wire-pilot) ☆`28`
 - IPX800 V4 integration for Home-Assistant [Aohzan/ipx800](https://github.com/Aohzan/ipx800) ☆`27`
 - UPnP Availability sensor for Home Assistant [rytilahti/homeassistant-upnp-availability](https://github.com/rytilahti/homeassistant-upnp-availability) ☆`28`
-- Home Assistant Component for Qubino Wire Pilot [piitaya/home-assistant-qubino-wire-pilot](https://github.com/piitaya/home-assistant-qubino-wire-pilot) ☆`27`
 - Home Assistant Integration for Silence Scooter [lorenzo-deluca/homeassistant-silence](https://github.com/lorenzo-deluca/homeassistant-silence) ☆`28`
 - Home Assistant Component for Chargeamps [hass-chargeamps/hass-chargeamps](https://github.com/hass-chargeamps/hass-chargeamps) ☆`41`
 - CEZ Distribuce - Home Assistant Sensor [zigul/HomeAssistant-CEZdistribuce](https://github.com/zigul/HomeAssistant-CEZdistribuce) ☆`45`
@@ -1153,8 +1153,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Uses official API to get [PiotrMachowski/Home-Assistant-custom-components-Burze.dzis.net](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Burze.dzis.net) ☆`42`
 ## Tools
 
-- Open source home automation that puts local control and privacy [home-assistant/core](https://github.com/home-assistant/core) ☆`92,761`
-- Control the system from AI assistants [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,294`
+- Open source home automation that puts local control and privacy [home-assistant/core](https://github.com/home-assistant/core) ☆`92,781`
+- Control the system from AI assistants [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,347`
 - Visual editor for ESPHome displays [koosoli/ESPHomeDesigner](https://github.com/koosoli/ESPHomeDesigner) ☆`1,171`
 - Flash ESP devices in the browser [esphome/esp-web-tools](https://github.com/esphome/esp-web-tools) ☆`709`
 - Keep track of missing entities and actions in your config files [dummylabs/thewatchman](https://github.com/dummylabs/thewatchman) ☆`707`
@@ -1183,29 +1183,29 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. Open source home automation that puts local control and privacy [home-assistant/core](https://github.com/home-assistant/core) ☆`92,761`
-1. NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,259`
-1. Alternative firmware for ESP8266 and ESP32 based devices with easy [arendst/Tasmota](https://github.com/arendst/Tasmota) ☆`25,062`
+1. Open source home automation that puts local control and privacy [home-assistant/core](https://github.com/home-assistant/core) ☆`92,781`
+1. NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,312`
+1. Alternative firmware for ESP8266 and ESP32 based devices with easy [arendst/Tasmota](https://github.com/arendst/Tasmota) ☆`25,066`
 1. Xiaomi Home Integration for Home Assistant [XiaoMi/ha_xiaomi_home](https://github.com/XiaoMi/ha_xiaomi_home) ☆`22,408`
-1. Zigbee to MQTT bridge, get rid of your proprietary Zigbee [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,895`
-1. Low-latency camera streaming gateway [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`14,817`
-1. ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 [esphome/esphome](https://github.com/esphome/esphome) ☆`12,247`
+1. Zigbee to MQTT bridge, get rid of your proprietary Zigbee [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,901`
+1. Low-latency camera streaming gateway [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`14,845`
+1. ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 [esphome/esphome](https://github.com/esphome/esphome) ☆`12,251`
 1. Cloud replacement for vacuum robots enabling local-only operation [Hypfer/Valetudo](https://github.com/Hypfer/Valetudo) ☆`10,113`
 1. Wi-Fi motion sensing for ESP32 [francescopace/espectre](https://github.com/francescopace/espectre) ☆`9,942`
-1. Control the system from AI assistants [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,294`
-1. HACS gives you a powerful UI to handle downloads of all your custom [hacs/integration](https://github.com/hacs/integration) ☆`7,901`
-1. Xiaomi devices over Wi-Fi, BLE, and Zigbee [al-one/hass-xiaomi-miot](https://github.com/al-one/hass-xiaomi-miot) ☆`6,292`
+1. Control the system from AI assistants [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,347`
+1. HACS gives you a powerful UI to handle downloads of all your custom [hacs/integration](https://github.com/hacs/integration) ☆`7,905`
+1. Xiaomi devices over Wi-Fi, BLE, and Zigbee [al-one/hass-xiaomi-miot](https://github.com/al-one/hass-xiaomi-miot) ☆`6,295`
 1. Video integration and automation platform [koush/scrypted](https://github.com/koush/scrypted) ☆`6,078`
-1. Working configuration from Carlo Costanzo and the Bear [CCOSTAN/Home-AssistantConfig](https://github.com/CCOSTAN/Home-AssistantConfig) ☆`5,340`
+1. Working configuration from Carlo Costanzo and the Bear [CCOSTAN/Home-AssistantConfig](https://github.com/CCOSTAN/Home-AssistantConfig) ☆`5,341`
 1. Build a beautiful Home Assistant dashboard easily [piitaya/lovelace-mushroom](https://github.com/piitaya/lovelace-mushroom) ☆`5,315`
-1. Bubble Card is a minimalist and customizable card collection [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) ☆`4,779`
-1. MQTT gateway for 433MHz, IR, and BLE [1technophile/OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) ☆`4,136`
+1. Bubble Card is a minimalist and customizable card collection [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) ☆`4,786`
+1. MQTT gateway for 433MHz, IR, and BLE [1technophile/OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) ☆`4,137`
 1. Home Assistant Companion for Android [home-assistant/android](https://github.com/home-assistant/android) ☆`4,112`
 1. Local handling for Tuya devices [rospogrigio/localtuya](https://github.com/rospogrigio/localtuya) ☆`4,044`
 1. Minimalistic graph card for Home Assistant Lovelace UI [kalkih/mini-graph-card](https://github.com/kalkih/mini-graph-card) ☆`3,929`
 1. Local support for Tuya devices in Home Assistant [make-all/tuya-local](https://github.com/make-all/tuya-local) ☆`3,827`
 1. Adaptive Lighting custom component for Home Assistant [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting) ☆`3,615`
-1. Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,429`
+1. Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,437`
 1. Control Sonoff Devices with eWeLink (original) firmware over LAN [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) ☆`3,366`
 1. Turns an Android device into a kiosk [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite) ☆`3,226`
 1. Modern, fast custom dashboard [matt8707/ha-fusion](https://github.com/matt8707/ha-fusion) ☆`3,022`
@@ -1220,18 +1220,18 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Integration for Dreame robot vacuums with map support [Tasshack/dreame-vacuum](https://github.com/Tasshack/dreame-vacuum) ☆`2,343`
 1. The official Apps repository for Home Assistant [home-assistant/apps](https://github.com/home-assistant/apps) ☆`2,286`
 1. BLE monitor for passive BLE sensors [custom-components/ble_monitor](https://github.com/custom-components/ble_monitor) ☆`2,257`
-1. Real-time camera streams over WebRTC [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) ☆`2,220`
+1. Real-time camera streams over WebRTC [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) ☆`2,221`
 1. Bermuda Bluetooth/BLE Triangulation / Trilateration [agittins/bermuda](https://github.com/agittins/bermuda) ☆`2,195`
-1. UI-Lovelace-Minimalist is a "theme" for HomeAssistant [UI-Lovelace-Minimalist/UI](https://github.com/UI-Lovelace-Minimalist/UI) ☆`2,100`
-1. Fully auto generating UI dashboard [dwainscheeren/dwains-lovelace-dashboard](https://github.com/dwainscheeren/dwains-lovelace-dashboard) ☆`2,091`
-1. Control for Tapo cameras as a component [JurajNyiri/HomeAssistant-Tapo-Control](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control) ☆`2,090`
+1. UI-Lovelace-Minimalist is a "theme" for HomeAssistant [UI-Lovelace-Minimalist/UI](https://github.com/UI-Lovelace-Minimalist/UI) ☆`2,099`
+1. Control for Tapo cameras as a component [JurajNyiri/HomeAssistant-Tapo-Control](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control) ☆`2,091`
+1. Fully auto generating UI dashboard [dwainscheeren/dwains-lovelace-dashboard](https://github.com/dwainscheeren/dwains-lovelace-dashboard) ☆`2,090`
 1. Official Zigbee2MQTT Home Assistant add-on [zigbee2mqtt/hassio-zigbee2mqtt](https://github.com/zigbee2mqtt/hassio-zigbee2mqtt) ☆`2,046`
 1. My configuration, a bit different that others:) [frenck/home-assistant-config](https://github.com/frenck/home-assistant-config) ☆`2,045`
 1. Control Yandex Station and other Alice devices [AlexxIT/YandexStation](https://github.com/AlexxIT/YandexStation) ☆`2,037`
-1. A scary powerful toolbox for Home Assistant [frenck/spook](https://github.com/frenck/spook) ☆`2,019`
+1. A scary powerful toolbox for Home Assistant [frenck/spook](https://github.com/frenck/spook) ☆`2,021`
 1. Allow control of Amazon Alexa devices [alandtse/alexa_media_player](https://github.com/alandtse/alexa_media_player) ☆`2,018`
 1. Personal config with documented automations [basnijholt/home-assistant-config](https://github.com/basnijholt/home-assistant-config) ☆`1,980`
-1. Auto-configure and then control your Midea M-Smart devices [wuwentao/midea_ac_lan](https://github.com/wuwentao/midea_ac_lan) ☆`1,968`
+1. Auto-configure and then control your Midea M-Smart devices [wuwentao/midea_ac_lan](https://github.com/wuwentao/midea_ac_lan) ☆`1,969`
 1. Controls map-based robot vacuums [PiotrMachowski/lovelace-xiaomi-vacuum-map-card](https://github.com/PiotrMachowski/lovelace-xiaomi-vacuum-map-card) ☆`1,965`
 1. Personal configuration [arsaboo/homeassistant-config](https://github.com/arsaboo/homeassistant-config) ☆`1,965`
 1. Add CSS styles to (almost) any lovelace card [thomasloven/lovelace-card-mod](https://github.com/thomasloven/lovelace-card-mod) ☆`1,871`
@@ -1242,7 +1242,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Home Assistant Community Apps [hassio-addons/repository](https://github.com/hassio-addons/repository) ☆`1,720`
 1. Touch panel kiosk for a Linux device [leukipp/touchkio](https://github.com/leukipp/touchkio) ☆`1,720`
 1. Calculate estimated power consumption of lights [bramstroker/homeassistant-powercalc](https://github.com/bramstroker/homeassistant-powercalc) ☆`1,671`
-1. Control devices by mapping them onto an SVG [ExperienceLovelace/ha-floorplan](https://github.com/ExperienceLovelace/ha-floorplan) ☆`1,667`
+1. Control devices by mapping them onto an SVG [ExperienceLovelace/ha-floorplan](https://github.com/ExperienceLovelace/ha-floorplan) ☆`1,668`
 1. Local voice assistant for old Echo devices [wilbowes/EchoMuse](https://github.com/wilbowes/EchoMuse) ☆`1,648`
 1. Extra features for thermostatic radiator valves [KartoffelToby/better_thermostat](https://github.com/KartoffelToby/better_thermostat) ☆`1,609`
 1. Remote access without opening ports [homeassistant-apps/app-cloudflared](https://github.com/homeassistant-apps/app-cloudflared) ☆`1,600`
@@ -1250,8 +1250,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Visual intelligence for your home. [valentinfrlch/ha-llmvision](https://github.com/valentinfrlch/ha-llmvision) ☆`1,543`
 1. Detects appliance cycles from a smart plug [3dg1luk43/ha_washdata](https://github.com/3dg1luk43/ha_washdata) ☆`1,535`
 1. Control Samsung appliances on the local network [mbillow/localthings](https://github.com/mbillow/localthings) ☆`1,527`
-1. Example Home Assistant Configs [geekofweek/homeassistant](https://github.com/geekofweek/homeassistant) ☆`1,493`
-1. Curated collection of automation blueprints. [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,484`
+1. Example Home Assistant Configs [geekofweek/homeassistant](https://github.com/geekofweek/homeassistant) ☆`1,492`
+1. Curated collection of automation blueprints. [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,485`
 1. Conversation agent that controls devices [jekalmin/extended_openai_conversation](https://github.com/jekalmin/extended_openai_conversation) ☆`1,465`
 1. UI for facial recognition training [jakowenko/double-take](https://github.com/jakowenko/double-take) ☆`1,448`
 1. Cloud map [PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) ☆`1,439`
@@ -1260,29 +1260,29 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. 3D floor plan you draw and control [Mastershort/neonplan3d](https://github.com/Mastershort/neonplan3d) ☆`1,372`
 1. Sleek and highly customizable calendar card [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) ☆`1,353`
 1. SmartThinQ LG devices [ollo69/ha-smartthinq-sensors](https://github.com/ollo69/ha-smartthinq-sensors) ☆`1,335`
-1. Frigate integration for Home Assistant [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) ☆`1,323`
-1. Full featured Thermostat: presets, window, motion [jmcollin78/versatile_thermostat](https://github.com/jmcollin78/versatile_thermostat) ☆`1,321`
+1. Frigate integration for Home Assistant [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) ☆`1,325`
+1. Full featured Thermostat: presets, window, motion [jmcollin78/versatile_thermostat](https://github.com/jmcollin78/versatile_thermostat) ☆`1,323`
 1. Battery state card for Home Assistant [maxwroc/battery-state-card](https://github.com/maxwroc/battery-state-card) ☆`1,299`
 1. Links multiple home-assistant instances [custom-components/remote_homeassistant](https://github.com/custom-components/remote_homeassistant) ☆`1,297`
 1. HA Lovelace card for control of scheduler entities [nielsfaber/scheduler-card](https://github.com/nielsfaber/scheduler-card) ☆`1,294`
 1. The power of energy measurements in your house [klaasnicolaas/home-assistant-glow](https://github.com/klaasnicolaas/home-assistant-glow) ☆`1,284`
 1. Vacuum cleaner card for Home Assistant Lovelace UI [denysdovhan/vacuum-card](https://github.com/denysdovhan/vacuum-card) ☆`1,275`
 1. Haier smart home appliances [banto6/haier](https://github.com/banto6/haier) ☆`1,268`
-1. Get more control over the placement of cards. [thomasloven/lovelace-layout-card](https://github.com/thomasloven/lovelace-layout-card) ☆`1,267`
-1. A comprehensive camera card for Home Assistant [dermotduffy/advanced-camera-card](https://github.com/dermotduffy/advanced-camera-card) ☆`1,238`
-1. Integration to provide battery details of devices [andrew-codechimp/HA-Battery-Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) ☆`1,236`
+1. Get more control over the placement of cards. [thomasloven/lovelace-layout-card](https://github.com/thomasloven/lovelace-layout-card) ☆`1,266`
+1. A comprehensive camera card for Home Assistant [dermotduffy/advanced-camera-card](https://github.com/dermotduffy/advanced-camera-card) ☆`1,239`
+1. Integration to provide battery details of devices [andrew-codechimp/HA-Battery-Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) ☆`1,237`
 1. Power distribution card inspired by the official Energy [flixlix/power-flow-card-plus](https://github.com/flixlix/power-flow-card-plus) ☆`1,227`
-1. Pyscript adds rich Python scripting to HASS [custom-components/pyscript](https://github.com/custom-components/pyscript) ☆`1,201`
+1. Pyscript adds rich Python scripting to HASS [custom-components/pyscript](https://github.com/custom-components/pyscript) ☆`1,202`
 1. OpenID Connect authentication provider [christiaangoossens/hass-oidc-auth](https://github.com/christiaangoossens/hass-oidc-auth) ☆`1,199`
 1. Visual editor for ESPHome displays [koosoli/ESPHomeDesigner](https://github.com/koosoli/ESPHomeDesigner) ☆`1,171`
 1. Home Assistant integration for Anker Solix Power devices [thomluther/ha-anker-solix](https://github.com/thomluther/ha-anker-solix) ☆`1,146`
 1. Custom brand icons for Home Assistant [elax46/custom-brand-icons](https://github.com/elax46/custom-brand-icons) ☆`1,134`
-1. Apple TV, Amazon Fire TV, Chromecast, Homatics, NVIDIA Shield [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,121`
+1. Apple TV, Amazon Fire TV, Chromecast, Homatics, NVIDIA Shield [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,122`
 1. Control devices through Alice or Marusia [dext0r/yandex_smart_home](https://github.com/dext0r/yandex_smart_home) ☆`1,106`
 1. Home Assistant Presence Simulation [slashback100/presence_simulation](https://github.com/slashback100/presence_simulation) ☆`1,105`
 1. Beautiful and modern Theme [wessamlauf/homeassistant-frosted-glass-themes](https://github.com/wessamlauf/homeassistant-frosted-glass-themes) ☆`1,086`
 1. Energy card drawn in 2.5D [ReikanYsora/Helios](https://github.com/ReikanYsora/Helios) ☆`1,083`
-1. Control devices from a Stream Deck [cgiesche/streamdeck-homeassistant](https://github.com/cgiesche/streamdeck-homeassistant) ☆`1,066`
+1. ESPHome component to monitor and control a Jikong Battery [syssi/esphome-jk-bms](https://github.com/syssi/esphome-jk-bms) ☆`1,066`
 
 
 ---
@@ -1291,27 +1291,29 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
+1. (HACS) integration for Hella's ONYX.CENTER [muhlba91/onyx-homeassistant-integration](https://github.com/muhlba91/onyx-homeassistant-integration) ☆`13`
+1. Displays downloads information provided by the MyJDownloader [Nyaran/myjdownloader-card](https://github.com/Nyaran/myjdownloader-card) ☆`14`
+1. SIP phone component for ESPHome and ESP32: SIP/SDP/RTP [n-IA-hane/esphome-voip-stack](https://github.com/n-IA-hane/esphome-voip-stack) ☆`14`
+1. HIQ-Home Integration for Home Assistant HACS Store [killer0071234/ha-hiq](https://github.com/killer0071234/ha-hiq) ☆`6`
 1. ESPHome component MQ sensor [ananyevgv/esphome-components](https://github.com/ananyevgv/esphome-components) ☆`6`
+1. Som Energia for Home Assistant [hectorespert/som-energia-hass](https://github.com/hectorespert/som-energia-hass) ☆`10`
+1. QuestDB State Storage (QSS) store entity states inside a QuestDB. [CM000n/qss](https://github.com/CM000n/qss) ☆`12`
+1. Home Assistant custom component for GCE Ecodevices RT2 [pcourbin/ecodevices_rt2](https://github.com/pcourbin/ecodevices_rt2) ☆`11`
+1. Components reads statistics from a The Things [cyberjunky/home-assistant-ttn_gateway](https://github.com/cyberjunky/home-assistant-ttn_gateway) ☆`2`
 1. Reads and displays the boiler status values [cyberjunky/home-assistant-toon_boilerstatus](https://github.com/cyberjunky/home-assistant-toon_boilerstatus) ☆`14`
 1. ESPHome: Dynamic 'on-time' component [hostcc/esphome-component-dynamic-on-time](https://github.com/hostcc/esphome-component-dynamic-on-time) ☆`9`
-1. Displays downloads information provided by the MyJDownloader [Nyaran/myjdownloader-card](https://github.com/Nyaran/myjdownloader-card) ☆`14`
-1. QuestDB State Storage (QSS) store entity states inside a QuestDB. [CM000n/qss](https://github.com/CM000n/qss) ☆`12`
-1. SIP phone component for ESPHome and ESP32: SIP/SDP/RTP [n-IA-hane/esphome-voip-stack](https://github.com/n-IA-hane/esphome-voip-stack) ☆`14`
 1. ESPHome component for Omron Bluetooth blood pressure monitors [dzikus/esphome-omron](https://github.com/dzikus/esphome-omron) ☆`4`
 1. Integration for XY Screens, See Max (and others?) [rrooggiieerr/homeassistant-xyscreens](https://github.com/rrooggiieerr/homeassistant-xyscreens) ☆`6`
 1. Provides realtime catalan beach & bathing data from gencat [tamaygz/ha-catalunya-beaches](https://github.com/tamaygz/ha-catalunya-beaches) ☆`1`
 1. ESPHome external components: Itho ventilation, MiLight/MiBoxer [hencou/esphome_components](https://github.com/hencou/esphome_components) ☆`1`
 1. Integration for Senertec energy units. [Kleinrotti/hass-senertec](https://github.com/Kleinrotti/hass-senertec) ☆`3`
-1. HIQ-Home Integration for Home Assistant HACS Store [killer0071234/ha-hiq](https://github.com/killer0071234/ha-hiq) ☆`6`
 1. Add-on: Bridge Clipsal C-Bus lighting systems [dougrathbone/cgateweb-homeassistant](https://github.com/dougrathbone/cgateweb-homeassistant) ☆`6`
 1. Custom entity rows that prevent users from unlocking a lock [frozenwizard/onlylocklock](https://github.com/frozenwizard/onlylocklock) ☆`4`
 1. Simple clock widget using Japanese Kanji for date [sopelj/lovelace-kanji-clock-card](https://github.com/sopelj/lovelace-kanji-clock-card) ☆`4`
 1. ESPHome component for Oclean toothbrushes: battery, dock state [dzikus/esphome-oclean](https://github.com/dzikus/esphome-oclean) ☆`2`
 1. Provides sensors for multiple wind turbines [jobvk/Home-Assistant-Windcentrale](https://github.com/jobvk/Home-Assistant-Windcentrale) ☆`14`
-1. (HACS) integration for Hella's ONYX.CENTER [muhlba91/onyx-homeassistant-integration](https://github.com/muhlba91/onyx-homeassistant-integration) ☆`13`
 1. Feed recently added tv shows and movies to the "Upcoming [boralyl/kodi-recently-added](https://github.com/boralyl/kodi-recently-added) ☆`13`
 1. Component for fuel prices from United Consumers [metbril/home-assistant-brandstofprijzen](https://github.com/metbril/home-assistant-brandstofprijzen) ☆`10`
-1. Components reads statistics from a The Things [cyberjunky/home-assistant-ttn_gateway](https://github.com/cyberjunky/home-assistant-ttn_gateway) ☆`2`
 1. Custom component for Sentiotec sauna controller [astrandb/sentio](https://github.com/astrandb/sentio) ☆`4`
 1. EDIN+ Home Assistant Integration [sftgunner/edinplus-integration](https://github.com/sftgunner/edinplus-integration) ☆`7`
 1. Custom Home Assistant integration for G90 security systems [hostcc/hass-gs-alarm](https://github.com/hostcc/hass-gs-alarm) ☆`7`
@@ -1326,13 +1328,11 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Mastertherm Component, to communicate and control heat [sHedC/homeassistant-mastertherm](https://github.com/sHedC/homeassistant-mastertherm) ☆`7`
 1. A simple lovelace multiline text input card [faeibson/lovelace-multiline-text-input-card](https://github.com/faeibson/lovelace-multiline-text-input-card) ☆`15`
 1. WillyWeather forecast for Australia [safepay/willyweather-forecast-home-assistant](https://github.com/safepay/willyweather-forecast-home-assistant) ☆`5`
-1. Home Assistant custom component for GCE Ecodevices RT2 [pcourbin/ecodevices_rt2](https://github.com/pcourbin/ecodevices_rt2) ☆`11`
 1. Integration that provides tides info [Danieldiazi/homeassistant-meteogalicia_tides](https://github.com/Danieldiazi/homeassistant-meteogalicia_tides) ☆`4`
 1. Telnet server implementation for ESPHome that implements [RoboMagus/esphome-telnet-server](https://github.com/RoboMagus/esphome-telnet-server) ☆`3`
 1. HACS component to control a Paul Novus 300 ventilation system [BenPru/novus300_Rs485](https://github.com/BenPru/novus300_Rs485) ☆`8`
 1. ESPHome external component: AirPlay 1 (RAOP) receiver as a media [gheine/esphome-airplay](https://github.com/gheine/esphome-airplay) ☆`1`
 1. Component to monitor Polycom Trio 8800 SIP speakerphones [zacs/ha-polycom_speakerphone](https://github.com/zacs/ha-polycom_speakerphone) ☆`0`
-1. Som Energia for Home Assistant [hectorespert/som-energia-hass](https://github.com/hectorespert/som-energia-hass) ☆`10`
 1. Home Assistant integration for Scinan Thermostats [Skarbo/hass-scinan-thermostat](https://github.com/Skarbo/hass-scinan-thermostat) ☆`9`
 1. Modern integration for ViVa weather service from Swedish Sjofartsverket [astrandb/viva](https://github.com/astrandb/viva) ☆`8`
 1. Component to switch WiFi on/off for Compal CH7465LG modem. [frimtec/hass-compal-wifi](https://github.com/frimtec/hass-compal-wifi) ☆`5`
