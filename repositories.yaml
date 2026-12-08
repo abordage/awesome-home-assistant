@@ -589,6 +589,8 @@ categories:
             description: "Draws the Zigbee2MQTT network map"
           - url: https://github.com/fineemb/lovelace-cn-map-card
             description: "Amap map card, a remake of the official map card"
+          - url: https://github.com/gbroeckling/padspanha
+            description: "Floor plan panel for lights, locks, and room presence"
           - url: https://github.com/hypfer/lovelace-valetudo-map-card
           - url: https://github.com/mastershort/neonplan3d
             description: "3D floor plan you draw and control"
@@ -861,6 +863,8 @@ categories:
             description: "Reads Swedish electricity meters over the P1 port"
           - url: https://github.com/samoswall/esphome-apc-ups
           - url: https://github.com/shammysha/esphome-mercury-200-2
+          - url: https://github.com/syssi/esphome-jbd-bms
+            description: "Monitors and controls a JBD BMS over UART or BLE"
           - url: https://github.com/syssi/esphome-jk-bms
             description: "ESPHome component to monitor and control a Jikong Battery"
           - url: https://github.com/syssi/esphome-pipsolar
@@ -939,8 +943,6 @@ categories:
           - url: https://github.com/francescopace/espectre
             description: "Wi-Fi motion sensing for ESP32"
           - url: https://github.com/krbaker/esphome-radsens
-          - url: https://github.com/syssi/esphome-jbd-bms
-            description: "Monitors and controls a JBD BMS over UART or BLE"
   - name: Example configurations
     repos:
       - url: https://github.com/arsaboo/homeassistant-config
@@ -1004,6 +1006,8 @@ categories:
           - url: https://github.com/godely/ha-dremel-3d-printer
           - url: https://github.com/homeassistant-mods/home-assistant-miele
             description: "Miele cloud status via the gateway or Wi-Fi"
+          - url: https://github.com/jjjonesjr33/petlibro
+            description: "Pet feeders, fountains, and a smart litter box"
           - url: https://github.com/johnan/homeassistant-wellbeing
             description: "Reads and controls Electrolux and AEG Wellbeing devices"
           - url: https://github.com/mauro-midolo/homeassistant_electrolux_status
@@ -1020,17 +1024,11 @@ categories:
             description: "Tracks battery type, last replacement, and low level"
           - url: https://github.com/archef2000/homeassistant-upsplus
           - url: https://github.com/custom-components/ups
-          - url: https://github.com/drakhart/ha-super-soco-custom
-            description: "Reads Vmoto and Super Soco power, battery, and location"
-          - url: https://github.com/jjjonesjr33/petlibro
-            description: "Pet feeders, fountains, and a smart litter box"
           - url: https://github.com/jugla/battery_consumption
             description: "Computes battery charge and discharge from its level"
           - url: https://github.com/racailloux/home-assistant-pijuice
       - name: Bluetooth
         repos:
-          - url: https://github.com/1technophile/openmqttgateway
-            description: "MQTT gateway for 433MHz, IR, and BLE"
           - url: https://github.com/al-one/hass-xiaomi-miot
             description: "Xiaomi devices over Wi-Fi, BLE, and Zigbee"
           - url: https://github.com/alexxit/xiaomigateway3
@@ -1039,10 +1037,6 @@ categories:
           - url: https://github.com/bkbilly/tpms_ble
             description: "Reads tire pressure, temperature, and battery over BLE"
           - url: https://github.com/custom-components/ble_monitor
-          - url: https://github.com/dckiller51/bodymiscale
-            description: "Calculates body composition from weight and impedance"
-          - url: https://github.com/gbroeckling/padspanha
-            description: "Floor plan panel for lights, locks, and room presence"
           - url: https://github.com/hcoohb/hass-yeelightbt
             description: "Controls a Yeelight bedside lamp over Bluetooth"
           - url: https://github.com/home-is-where-you-hang-your-hack/sensor.goveetemp_bt_hci
@@ -1050,6 +1044,8 @@ categories:
             description: "Reads RuuviTag temperature, humidity, pressure, and motion"
       - name: Bridges
         repos:
+          - url: https://github.com/1technophile/openmqttgateway
+            description: "MQTT gateway for 433MHz, IR, and BLE"
           - url: https://github.com/arendst/tasmota
             description: "Local firmware for ESP8266 and ESP32 devices"
           - url: https://github.com/bieniu/ha-shellies-discovery
@@ -1066,8 +1062,6 @@ categories:
             description: "Controls climate, media players, fans, and lights over infrared"
       - name: Calendar
         repos:
-          - url: https://github.com/anrolosia/shopping-list-with-grocy
-            description: "Syncs a Grocy shopping list with to-do lists"
           - url: https://github.com/bruxy70/holidays
           - url: https://github.com/chaimchaikin/molad-ha
           - url: https://github.com/danielrosehill/zmanim-shabbat-ha-integration
@@ -1126,6 +1120,8 @@ categories:
             description: "Tesla. This requires a refresh token be generated by third-party apps"
           - url: https://github.com/arjenvrh/audi_connect_ha
           - url: https://github.com/dahlb/ha_kia_hyundai
+          - url: https://github.com/drakhart/ha-super-soco-custom
+            description: "Reads Vmoto and Super Soco power, battery, and location"
           - url: https://github.com/epenet/hassrenaultze
           - url: https://github.com/fondberg/easee_hass
             description: "Easee EV charger integration"
@@ -1455,6 +1451,8 @@ categories:
       - name: Health
         repos:
           - url: https://github.com/burnnat/ha-fitness-push
+          - url: https://github.com/dckiller51/bodymiscale
+            description: "Calculates body composition from weight and impedance"
           - url: https://github.com/guylewin/home-assistant-lifetime-fitness
           - url: https://github.com/iatkachenko/ha-sleepasandroid
           - url: https://github.com/jxlarrea/ha-emfitqs
@@ -1645,6 +1643,8 @@ categories:
           - url: https://github.com/andvikt/mega_hacs
           - url: https://github.com/aneeshd/schedule_state
             description: "(HA) sensor that returns a string based on a defined schedule"
+          - url: https://github.com/anrolosia/shopping-list-with-grocy
+            description: "Syncs a Grocy shopping list with to-do lists"
           - url: https://github.com/antoni-czaplicki/vulcan-for-hassio
           - url: https://github.com/aohzan/ecodevices
           - url: https://github.com/aohzan/hass-polar
