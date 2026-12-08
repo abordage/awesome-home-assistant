@@ -385,11 +385,11 @@ categories:
       - name: Charts
         repos:
           - url: https://github.com/aex351/home-assistant-neerslag-card
-            description: "Display Buienalarm and/or Buienradar data"
+            description: "Dutch rain forecast; the app replaces this card"
           - url: https://github.com/amoebelabs/flex-horseshoe-card
-            description: "Flexible Horseshoe card. A card with a user definable"
+            description: "Gauge you lay out with text, icons, and history"
           - url: https://github.com/cdelaet/sensor-bar-card-plus
-            description: "Customizable sensor bars and gauges dashboards and Tile"
+            description: "Sensor bars and gauges, also inside a tile"
           - url: https://github.com/custom-cards/bar-card
           - url: https://github.com/custom-cards/canvas-gauge-card
           - url: https://github.com/custom-cards/dual-gauge-card
@@ -404,14 +404,17 @@ categories:
           - url: https://github.com/kibibit/kb-better-graph-colors
           - url: https://github.com/lukevink/lovelace-buien-rain-card
           - url: https://github.com/makin-things/bom-radar-card
-            description: "rain radar card using the new tiled images"
+            description: "Australian rain radar that pans and zooms"
           - url: https://github.com/mindfreeze/ha-sankey-chart
             description: "Sankey chart of flows between numeric entities"
           - url: https://github.com/mlamberts78/weather-chart-card
+            description: "Weather chart, no longer maintained"
           - url: https://github.com/rianadon/timer-bar-card
+            description: "Progress bar for timers and timed devices"
           - url: https://github.com/romrider/apexcharts-card
           - url: https://github.com/sdelliot/pie-chart-card
           - url: https://github.com/selvalt7/modern-circular-gauge
+            description: "Gauge card with a needle, half circle, or pie"
           - url: https://github.com/vpdchart/vpdchart-card
       - name: Climate
         repos:
@@ -421,13 +424,15 @@ categories:
           - url: https://github.com/artem-sedykh/mini-humidifier
             description: "Minimalistic humidifier card"
           - url: https://github.com/ciotlosm/lovelace-thermostat-dark-card
-            description: "Thermostat card with a round and black feel"
+            description: "Round thermostat dial that follows your theme"
           - url: https://github.com/dbuit/thermostat-popup-card
           - url: https://github.com/denysdovhan/purifier-card
+            description: "Controls an air purifier; new features have stopped"
           - url: https://github.com/fineemb/lovelace-air-filter-card
           - url: https://github.com/fineemb/lovelace-thermostat-card
+            description: "Thermostat dial with the room temperature"
           - url: https://github.com/kartoffeltoby/better-thermostat-ui-card
-            description: "better thermostat based on better_thermostat"
+            description: "Climate card made for better_thermostat"
           - url: https://github.com/nervetattoo/simple-thermostat
           - url: https://github.com/piitaya/lovelace-climate-mode-entity-row
           - url: https://github.com/rsnodgrass/water-heater-card
@@ -438,80 +443,86 @@ categories:
           - url: https://github.com/deejayfool/hass-shutter-card
           - url: https://github.com/finity69x2/cover-control-button-row
           - url: https://github.com/finity69x2/cover-position-preset-row
-            description: "Plug-in that provides an easy means to set 3 fixed"
+            description: "Three preset positions for a cover"
           - url: https://github.com/frozenwizard/onlylocklock
             description: "Custom entity rows that prevent users from unlocking a lock"
           - url: https://github.com/georgezhao2010/lovelace-curtain-card
           - url: https://github.com/konnectedvn/lovelace-vertical-slider-cover-card
-            description: "Cover card with homekit style vertical"
+            description: "Vertical slider for a cover position"
           - url: https://github.com/tungmeister/hass-blind-card
       - name: Energy
         repos:
           - url: https://github.com/danimart1991/pvpc-hourly-pricing-card
-            description: "use with Spain electricity hourly pricing (PVPC)"
+            description: "Spain hourly electricity prices"
           - url: https://github.com/flixlix/power-flow-card-plus
-            description: "power distribution card inspired by the official Energy"
+            description: "Power flow card, extended from the official one"
           - url: https://github.com/gurbyz/custom-cards-lovelace
           - url: https://github.com/gurbyz/power-wheel-card
           - url: https://github.com/jonahkr/power-distribution-card
+            description: "Shows how power is distributed"
           - url: https://github.com/lozzd/octopus-energy-rates-card
-            description: "card displays the Octopus Energy rate prices"
+            description: "Octopus Energy prices for each half hour"
           - url: https://github.com/reptilex/tesla-style-solar-power-card
           - url: https://github.com/saniho/content-card-linky
+            description: "Linky card, replaced by MyElectricalData"
           - url: https://github.com/sese-schneider/ha-energy-overview-card
-            description: "simple card which displays energy usage details"
+            description: "Voltage, current, power, and frequency"
           - url: https://github.com/ulic75/power-flow-card
       - name: Frameworks
         repos:
           - url: https://github.com/aaliankhan/mushroom-strategy
             description: "strategy to automatically generate a dashboard"
           - url: https://github.com/clooos/bubble-card
-            description: "Bubble Card is a minimalist and customizable card collection"
+            description: "Cards with pop-ups and a module store"
           - url: https://github.com/clooos/home-assistant-mobile-first
-            description: "Minimal mobile-first dashboard"
+            description: "Personal mobile-first dashboard, shared as-is"
           - url: https://github.com/custom-cards/button-card
+            description: "Button for any entity, with its own actions"
           - url: https://github.com/custom-cards/check-button-card
           - url: https://github.com/digilive/mushroom-strategy
-            description: "strategy to automatically generate a dashboard"
+            description: "Generates a Mushroom dashboard for your areas"
           - url: https://github.com/dwainscheeren/dwains-lovelace-dashboard
-            description: "fully auto generating UI dashboard"
+            description: "Auto-built dashboard; new work is elsewhere"
           - url: https://github.com/experiencelovelace/ha-floorplan
             description: "Control devices by mapping them onto an SVG"
           - url: https://github.com/gerardag/person-entity-card
           - url: https://github.com/matt8707/ha-fusion
-            description: "Modern, fast custom dashboard"
+            description: "Custom dashboard, now continued in a fork"
           - url: https://github.com/phischdev/lovelace-mushroom-better-sliders
           - url: https://github.com/piitaya/lovelace-mushroom
+            description: "Card collection you edit without writing YAML"
           - url: https://github.com/therealsimon42/simon42-dashboard-strategy
-            description: "Builds dashboards from your areas"
+            description: "Builds views from areas, entities, and states"
           - url: https://github.com/ui-lovelace-minimalist/ui
+            description: "Theme of cards and chips; maintainers wanted"
           - url: https://github.com/willsanderson/hemma
-            description: "Dashboard edited in a graphical UI"
+            description: "Builds a dashboard from your rooms and devices"
       - name: Icons
         repos:
           - url: https://github.com/benct/lovelace-battery-entity-row
           - url: https://github.com/elax46/custom-brand-icons
+            description: "Brand icons you call with the phu: prefix"
           - url: https://github.com/francois-le-ko4la/lovelace-entity-progress-card
-            description: "Entity progress card"
+            description: "Bar for a battery, a cycle, or a level"
           - url: https://github.com/hulkhaugen/hass-bha-icons
             description: "Additional icons to accompany the MDI icons"
           - url: https://github.com/iswitch/ha-yandex-icons
             description: "Icons for Yandex devices"
           - url: https://github.com/mampfes/ha-knx-uf-iconset
           - url: https://github.com/marcokreeft87/room-card
-            description: "Show multiple entity states, attributes and icons in a single"
+            description: "States, attributes, and icons for several entities"
           - url: https://github.com/mariusthvdb/custom-icons
           - url: https://github.com/menahishayan/homeassistant-cupertino-icons
-            description: "Apple SF Symbols icons ! (6000+ icons)"
+            description: "SF Symbols icons, more than 3000 of them"
           - url: https://github.com/queimadus/cover-icon-element
           - url: https://github.com/rautesamtr/thermal_comfort_icons
           - url: https://github.com/thomasloven/hass-fontawesome
       - name: Kiosk
         repos:
           - url: https://github.com/j-a-n/lovelace-wallpanel
-            description: "Wall panel mode and photo screensaver for your Dashboards"
+            description: "Wall panel mode with a photo and video screensaver"
           - url: https://github.com/knoop7/ava-pro
-            description: "Voice-first kiosk for Android"
+            description: "Android app: voice, Bluetooth proxy, and intercom"
           - url: https://github.com/nemesisre/kiosk-mode
           - url: https://github.com/shreyas-r/lovelace-wallpanel-screensaver
       - name: Layout
@@ -524,30 +535,31 @@ categories:
           - url: https://github.com/dbuit/sidebar-card
             description: "Adds a configurable sidebar to every dashboard page"
           - url: https://github.com/decompil3d/lovelace-hourly-weather
-            description: "Hourly weather card"
+            description: "Upcoming weather as a colored hourly bar"
           - url: https://github.com/elchininet/custom-sidebar
             description: "Per-user sidebar for dashboards"
           - url: https://github.com/gadgetchnnel/lovelace-header-cards
           - url: https://github.com/javawizard/ha-navbar-position
           - url: https://github.com/joseluis9595/lovelace-navbar-card
-            description: "Bottom nav on phones, side nav on desktop"
+            description: "Bottom bar on a phone, side bar on a desktop"
           - url: https://github.com/kinghat/tabbed-card
             description: "utilizes tabs to segregate individual cards."
           - url: https://github.com/maykar/compact-custom-header
           - url: https://github.com/nervetattoo/themable-grid
           - url: https://github.com/ofekashery/vertical-stack-in-card
-            description: "Card: Group multiple cards into a single sleek card."
+            description: "Groups several cards into one card"
           - url: https://github.com/ownbee/bootstrap-grid-card
           - url: https://github.com/pkissling/clock-weather-card
-            description: "iOS-inspired clock and weather card, with animated icons"
+            description: "Clock and weather in an iOS style, with animation"
           - url: https://github.com/slipx06/sunsynk-power-flow-card
-            description: "Sunsynk inverter power-flow card"
+            description: "Animated power flow, styled like the inverter screen"
           - url: https://github.com/thomasloven/lovelace-badge-card
           - url: https://github.com/thomasloven/lovelace-card-mod
+            description: "Applies CSS to cards and other frontend parts"
           - url: https://github.com/thomasloven/lovelace-fold-entity-row
-            description: "foldable row for entities card, containing other"
+            description: "Hides extra rows inside an entities card"
           - url: https://github.com/thomasloven/lovelace-layout-card
-            description: "Get more control over the placement of cards."
+            description: "Controls how cards are placed on a view"
           - url: https://github.com/villhellm/custom-sidebar
       - name: Lighting
         repos:
