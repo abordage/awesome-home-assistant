@@ -327,6 +327,8 @@ categories:
           - url: https://github.com/messerschmittx/lovelace-nicehash-excavator-monitor-card
           - url: https://github.com/mofeywalker/openmensa-lovelace-card
           - url: https://github.com/nervetattoo/banner-card
+          - url: https://github.com/nicufarmache/lovelace-big-slider-card
+            description: "Slider for lights, covers, fans, and climate"
           - url: https://github.com/nielsfaber/alarmo-card
             description: "Controls an Alarmo panel, with the exit countdown"
           - url: https://github.com/nielsfaber/scheduler-card
@@ -507,6 +509,8 @@ categories:
             description: "Builds a dashboard from your rooms and devices"
       - name: Icons
         repos:
+          - url: https://github.com/arallsopp/hass-hue-icons
+            description: "Additional vector icons to model Philips Hue bulbs"
           - url: https://github.com/benct/lovelace-battery-entity-row
           - url: https://github.com/elax46/custom-brand-icons
             description: "Brand icons you call with the phu: prefix"
@@ -562,8 +566,6 @@ categories:
           - url: https://github.com/villhellm/custom-sidebar
       - name: Lighting
         repos:
-          - url: https://github.com/arallsopp/hass-hue-icons
-            description: "Additional vector icons to model Philips Hue bulbs"
           - url: https://github.com/bokub/rgb-light-card
             description: "Controls an RGB light"
           - url: https://github.com/chaptergy/lightalarm-card
@@ -577,8 +579,6 @@ categories:
           - url: https://github.com/ljmerza/light-entity-card
             description: "Controls a light or switch, with a color wheel"
           - url: https://github.com/ljmerza/mqtt-led-strip-card
-          - url: https://github.com/nicufarmache/lovelace-big-slider-card
-            description: "Slider for lights, covers, fans, and climate"
           - url: https://github.com/tcarlsen/lovelace-light-with-profiles
       - name: Maps
         repos:
@@ -610,8 +610,6 @@ categories:
             description: "Launches a Plex movie or show on the TV"
           - url: https://github.com/kalkih/mini-media-player
           - url: https://github.com/nemesisre/upcoming-media-card
-          - url: https://github.com/nerwyn/universal-remote-card
-            description: "Universal remote for TVs and media players"
           - url: https://github.com/thelastproject/lovelace-media-art-background
       - name: Remotes
         repos:
@@ -627,6 +625,8 @@ categories:
           - url: https://github.com/madmicio/lg-webos-remote-control
           - url: https://github.com/marrobhd/rotel-card
           - url: https://github.com/marrobhd/tv-card
+          - url: https://github.com/nerwyn/universal-remote-card
+            description: "Universal remote for TVs and media players"
           - url: https://github.com/prprod/ha-firemote
             description: "Remotes drawn to look like the physical ones"
           - url: https://github.com/sbryfcz/harmony-card
