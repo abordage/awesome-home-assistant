@@ -530,6 +530,7 @@ categories:
       - name: Layout
         repos:
           - url: https://github.com/alia5/lovelace-expander-card
+            description: "Hides other cards until you expand it"
           - url: https://github.com/ben8p/lovelace-tab-redirect-card
             description: "Redirects a dashboard view based on entity state"
           - url: https://github.com/custom-cards/decluttering-card
@@ -543,7 +544,7 @@ categories:
           - url: https://github.com/joseluis9595/lovelace-navbar-card
             description: "Bottom bar on a phone, side bar on a desktop"
           - url: https://github.com/kinghat/tabbed-card
-            description: "utilizes tabs to segregate individual cards."
+            description: "Puts groups of cards on separate tabs"
           - url: https://github.com/maykar/compact-custom-header
           - url: https://github.com/nervetattoo/themable-grid
           - url: https://github.com/ofekashery/vertical-stack-in-card
@@ -564,29 +565,33 @@ categories:
           - url: https://github.com/arallsopp/hass-hue-icons
             description: "Additional vector icons to model Philips Hue bulbs"
           - url: https://github.com/bokub/rgb-light-card
+            description: "Controls an RGB light"
           - url: https://github.com/chaptergy/lightalarm-card
           - url: https://github.com/custom-cards/light-entity-row
           - url: https://github.com/dbuit/light-popup-card
           - url: https://github.com/finity69x2/light-brightness-preset-row
             description: "Three brightness presets for dimmable lights"
           - url: https://github.com/gh61/lovelace-hue-like-light-card
-            description: "provides a Hue-like way to control your lights."
+            description: "Light controls laid out like the Hue app"
           - url: https://github.com/kizza/magic-home-party-card
           - url: https://github.com/ljmerza/light-entity-card
+            description: "Controls a light or switch, with a color wheel"
           - url: https://github.com/ljmerza/mqtt-led-strip-card
           - url: https://github.com/nicufarmache/lovelace-big-slider-card
+            description: "Slider for lights, covers, fans, and climate"
           - url: https://github.com/tcarlsen/lovelace-light-with-profiles
       - name: Maps
         repos:
           - url: https://github.com/adizanni/floor3d-card
           - url: https://github.com/azuwis/zigbee2mqtt-networkmap
-            description: "show Zigbee2mqtt network map"
+            description: "Draws the Zigbee2MQTT network map"
           - url: https://github.com/fineemb/lovelace-cn-map-card
             description: "Amap map card, a remake of the official map card"
           - url: https://github.com/hypfer/lovelace-valetudo-map-card
           - url: https://github.com/mastershort/neonplan3d
             description: "3D floor plan you draw and control"
           - url: https://github.com/nathan-gs/ha-map-card
+            description: "Map of entities, with history and extra layers"
           - url: https://github.com/nicosandller/easy-floorplan
             description: "Floorplan card with a drag-and-drop editor"
           - url: https://github.com/piotrmachowski/lovelace-xiaomi-vacuum-map-card
@@ -597,15 +602,16 @@ categories:
           - url: https://github.com/custom-cards/spotify-card
           - url: https://github.com/iantrich/podcast-card
           - url: https://github.com/johanfrick/custom-sonos-card
+            description: "Controls Sonos players, the queue, and a sleep timer"
           - url: https://github.com/jtbgroup/kodi-playlist-card
           - url: https://github.com/jtbgroup/kodi-search-card
             description: "allowing to search in the libraries of kodi"
           - url: https://github.com/jurajnyiri/plexmeetshomeassistant
-            description: "integrates plex and makes it possible to launch"
+            description: "Launches a Plex movie or show on the TV"
           - url: https://github.com/kalkih/mini-media-player
           - url: https://github.com/nemesisre/upcoming-media-card
           - url: https://github.com/nerwyn/universal-remote-card
-            description: "completely customizable universal remote card"
+            description: "Universal remote for TVs and media players"
           - url: https://github.com/thelastproject/lovelace-media-art-background
       - name: Remotes
         repos:
@@ -613,6 +619,7 @@ categories:
           - url: https://github.com/czz/timbox-remote-control-card
           - url: https://github.com/dimagoltsman/content-card-remote-control
           - url: https://github.com/dimagoltsman/generic-remote-control-card
+            description: "Sends IR commands from an on-screen remote"
           - url: https://github.com/iablon/homeassistant-touchpad-card
           - url: https://github.com/iantrich/roku-card
           - url: https://github.com/ljmerza/harmony-remote-card
@@ -621,7 +628,7 @@ categories:
           - url: https://github.com/marrobhd/rotel-card
           - url: https://github.com/marrobhd/tv-card
           - url: https://github.com/prprod/ha-firemote
-            description: "Apple TV, Amazon Fire TV, Chromecast, Homatics, NVIDIA Shield"
+            description: "Remotes drawn to look like the physical ones"
           - url: https://github.com/sbryfcz/harmony-card
           - url: https://github.com/silentbil/silent-remotes-card
           - url: https://github.com/usernein/tv-card
@@ -631,33 +638,39 @@ categories:
             description: "Slider and button cards"
           - url: https://github.com/benct/lovelace-github-entity-row
           - url: https://github.com/benct/lovelace-multiple-entity-row
-            description: "Show multiple entity states and attributes"
+            description: "States, attributes, and icons on one entity row"
           - url: https://github.com/ciotlosm/custom-lovelace
             description: "Thermostat card with a round and black feel"
           - url: https://github.com/custom-cards/secondaryinfo-entity-row
           - url: https://github.com/custom-cards/slider-button-card
           - url: https://github.com/dooz127/swipe-glance-card
           - url: https://github.com/finity69x2/binary-control-button-row
-            description: "Provides a customizable button row"
+            description: "On and off buttons for any binary entity"
           - url: https://github.com/finity69x2/fan-control-entity-row
           - url: https://github.com/finity69x2/fan-mode-button-row
-            description: "Frontend plugin to control fans using preset modes"
+            description: "Two or three preset modes for a fan"
           - url: https://github.com/finity69x2/fan-percent-button-row
-            description: "Frontend plugin to control fans using percent values"
+            description: "Two or three preset speeds for a fan"
           - url: https://github.com/finity69x2/toggle-control-button-row
           - url: https://github.com/hasl-sensor/lovelace-hasl-traffic-status-card
           - url: https://github.com/ironsheep/lovelace-rpi-monitor-card
           - url: https://github.com/jcwillox/lovelace-paper-buttons-row
-            description: "Adds highly configurable buttons that use actions"
+            description: "Buttons with tap, double-tap, and hold actions"
           - url: https://github.com/kuuji/button-card
           - url: https://github.com/maxwroc/battery-state-card
+            description: "Shows the battery level of devices"
           - url: https://github.com/maxwroc/github-flexi-card
+            description: "Shows the GitHub stats you choose"
           - url: https://github.com/nerwyn/custom-card-features
-            description: "custom features for tile cards and more"
+            description: "Buttons, sliders, and inputs that run actions"
           - url: https://github.com/ngocjohn/vehicle-status-card
+            description: "Vehicle range, status, and a small map"
           - url: https://github.com/rianadon/opensprinkler-card
+            description: "Collects OpenSprinkler status on one card"
           - url: https://github.com/savjee/button-text-card
+            description: "Neumorphic card with templated text"
           - url: https://github.com/thomasloven/lovelace-slider-entity-row
+            description: "Slider on a row of an entities card"
           - url: https://github.com/thomasloven/lovelace-template-entity-row
           - url: https://github.com/wassy92x/lovelace-entities-btn-group
       - name: Themes
@@ -680,6 +693,7 @@ categories:
           - url: https://github.com/basnijholt/lovelace-ios-themes
             description: "Themes inspired by iOS Dark and Light Mode"
           - url: https://github.com/bbbenji/synthwave-hass
+            description: "Synthwave theme, no longer maintained"
           - url: https://github.com/catppuccin/home-assistant
           - url: https://github.com/chaptergy/noctis-grey
           - url: https://github.com/coltondick/nordic-theme-main
@@ -691,6 +705,7 @@ categories:
           - url: https://github.com/estiens/sweet_pink_hass_theme
           - url: https://github.com/fi-sch/ux_goodie_theme
           - url: https://github.com/flejz/hass-cyberpunk-2077-theme
+            description: "Cyberpunk 2077 interface theme"
           - url: https://github.com/hekm77/reeder_dark_theme
           - url: https://github.com/home-assistant-community-themes/amoled
           - url: https://github.com/home-assistant-community-themes/aqua-fiesta
@@ -733,20 +748,25 @@ categories:
           - url: https://github.com/neekster/midnightteal
           - url: https://github.com/nerwyn/material-you-theme
           - url: https://github.com/nezz/homeassistant-visionos-theme
+            description: "Liquid Glass theme for iOS and visionOS"
           - url: https://github.com/nihvel/your_name
-            description: "theme - A dark, electric blue theme that reminds the movie Your Name."
+            description: "Dark theme inspired by the film Your Name"
           - url: https://github.com/orickcorreia/caule-themes-pack-1
           - url: https://github.com/pacjo/google_dark_animated
           - url: https://github.com/pbeckcom/green_slate_theme
           - url: https://github.com/piitaya/lovelace-mushroom-themes
+            description: "Only the square and shadow Mushroom themes"
           - url: https://github.com/poeschl/slate_red
           - url: https://github.com/qiz-li/lovelace-soft-ui
+            description: "Neumorphic theme, no longer maintained"
           - url: https://github.com/robinwittebol/whatsapp-theme
           - url: https://github.com/seangreen2/slate_theme
           - url: https://github.com/snakefist007/ha_vastayan_bond
           - url: https://github.com/tgcowell/waves
           - url: https://github.com/th3jesta/ha-lcars
+            description: "Star Trek LCARS theme"
           - url: https://github.com/tilmangriesel/graphite
+            description: "Dark, light, and e-ink theme"
           - url: https://github.com/williamahartman/noctis-solarized
           - url: https://github.com/wowgamr/animated-weather-card
       - name: Vacuums
