@@ -7,6 +7,8 @@ categories:
         description: "Repository of extra add-ons from one maintainer"
       - url: https://github.com/crowdsecurity/home-assistant-addons
         description: "Runs CrowdSec and a firewall bouncer"
+      - url: https://github.com/dougrathbone/cgateweb-homeassistant
+        description: "Add-on that bridges Clipsal C-Bus to MQTT"
       - url: https://github.com/hassio-addons/addon-grafana
         description: "Queries, charts, and alerts on metrics"
       - url: https://github.com/hassio-addons/addon-influxdb
@@ -364,6 +366,8 @@ categories:
             description: "Shows the history of one or more entities"
           - url: https://github.com/sian-lee-sa/honeycomb-menu
             description: "Hex menu of buttons that opens on a card"
+          - url: https://github.com/sopelj/lovelace-kanji-clock-card
+            description: "Clock card with the date and time in kanji"
           - url: https://github.com/swiergot/ha-catt-fix
           - url: https://github.com/swingerman/lovelace-fluid-level-background-card
             description: "Fills a card background to a sensor level"
@@ -456,8 +460,6 @@ categories:
           - url: https://github.com/finity69x2/cover-control-button-row
           - url: https://github.com/finity69x2/cover-position-preset-row
             description: "Three preset positions for a cover"
-          - url: https://github.com/frozenwizard/onlylocklock
-            description: "Rows that allow lock, close, or arm, not the reverse"
           - url: https://github.com/georgezhao2010/lovelace-curtain-card
           - url: https://github.com/konnectedvn/lovelace-vertical-slider-cover-card
             description: "Vertical slider for a cover position"
@@ -658,6 +660,8 @@ categories:
           - url: https://github.com/finity69x2/fan-percent-button-row
             description: "Two or three preset speeds for a fan"
           - url: https://github.com/finity69x2/toggle-control-button-row
+          - url: https://github.com/frozenwizard/onlylocklock
+            description: "Rows that allow lock, close, or arm, not the reverse"
           - url: https://github.com/hasl-sensor/lovelace-hasl-traffic-status-card
           - url: https://github.com/ironsheep/lovelace-rpi-monitor-card
           - url: https://github.com/jcwillox/lovelace-paper-buttons-row
@@ -809,8 +813,6 @@ categories:
           - url: https://github.com/pkscout/simple-weather-clock
           - url: https://github.com/r-renato/ha-card-weather-conditions
             description: "Weather, forecast, marine data, and alerts"
-          - url: https://github.com/sopelj/lovelace-kanji-clock-card
-            description: "Clock card with the date and time in kanji"
           - url: https://github.com/villhellm/lovelace-clock-card
           - url: https://github.com/wassy92x/lovelace-digital-clock
   - name: ESPHome
@@ -847,6 +849,8 @@ categories:
             description: "ESPHome external component for electric scooters built around"
           - url: https://github.com/esphome/esphome
             description: "Controls ESP32, ESP8266, BK72xx, and RP2040 from config files"
+          - url: https://github.com/hencou/esphome_components
+            description: "Itho fans, MiLight, LD2410S, DCF77, and an I2C sniffer"
           - url: https://github.com/hostcc/esphome-component-dynamic-on-time
             description: "ESPHome schedule whose time can change"
           - url: https://github.com/slimcdk/esphome-custom-components
@@ -913,8 +917,6 @@ categories:
         repos:
           - url: https://github.com/gheine/esphome-airplay
             description: "ESPHome external component: AirPlay 1 (RAOP) receiver as a media"
-          - url: https://github.com/hencou/esphome_components
-            description: "Itho fans, MiLight, LD2410S, DCF77, and an I2C sniffer"
           - url: https://github.com/moellere/lorawan-for-esphome
             description: "LoRaWAN MAC for ESPHome - OTAA join + sensor uplinks"
           - url: https://github.com/n-ia-hane/esphome-intercom
@@ -1100,6 +1102,8 @@ categories:
             description: "Local Salus iT600 devices on a UGE600 gateway"
           - url: https://github.com/kesteraernoudt/dobiss
             description: "Dobiss NXT lights, switches, and covers"
+          - url: https://github.com/killer0071234/ha-hiq
+            description: "Local HIQ lights, blinds, climate, and scenes"
           - url: https://github.com/koenkk/zigbee2mqtt
             description: "Bridges Zigbee devices to MQTT, with no vendor hub"
           - url: https://github.com/koying/mqtt_discoverystream_ha
@@ -1468,6 +1472,8 @@ categories:
             description: "Selve covers through a local USB-RF gateway"
           - url: https://github.com/kodi1/darksky_m
           - url: https://github.com/kotborealis/home-assistant-custom-components-cover-time-based-synced
+          - url: https://github.com/rrooggiieerr/homeassistant-xyscreens
+            description: "XY Screens and See Max projector screens and lifts"
           - url: https://github.com/safepay/cover.hd_powerview
           - url: https://github.com/sillyfrog/automate-pulse-v2
             description: "Rollease shades through a local Pulse v2 hub"
@@ -1729,8 +1735,6 @@ categories:
             description: "Syncs light color temperature with daylight"
           - url: https://github.com/dave-code-ruiz/elkbledom
             description: "BLE LED strips and bulbs: ELK, MELK, LEDBLE, and Xrocker"
-          - url: https://github.com/dougrathbone/cgateweb-homeassistant
-            description: "Add-on that bridges Clipsal C-Bus to MQTT"
           - url: https://github.com/fsaris/home-assistant-awox
             description: "AwoX and Eglo mesh lights, development on hold"
           - url: https://github.com/hellqvio86/home_assistant_casambi
@@ -2133,8 +2137,6 @@ categories:
             description: "Alternative speed in qBittorrent"
           - url: https://github.com/kalanda/homeassistant-aemet-sensor
           - url: https://github.com/kartax/home-assistant-binance
-          - url: https://github.com/killer0071234/ha-hiq
-            description: "Local HIQ lights, blinds, climate, and scenes"
           - url: https://github.com/kodi1/esp_wd
           - url: https://github.com/kodi1/meteoalarm
           - url: https://github.com/kodi1/songpal_m
@@ -2237,8 +2239,6 @@ categories:
           - url: https://github.com/ronnywinkler/homeassistant.homey
           - url: https://github.com/rospogrigio/localtuya
             description: "Local Tuya switches, lights, covers, fans, and climate"
-          - url: https://github.com/rrooggiieerr/homeassistant-xyscreens
-            description: "XY Screens and See Max projector screens and lifts"
           - url: https://github.com/rsnodgrass/hass-adtpulse
           - url: https://github.com/rsnodgrass/hass-helium
           - url: https://github.com/rsnodgrass/hass-integrations
