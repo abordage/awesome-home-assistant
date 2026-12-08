@@ -1018,6 +1018,8 @@ categories:
           - url: https://github.com/syssi/xiaomi_cooker
             description: "Controls a Xiaomi rice cooker and pressure cooker"
           - url: https://github.com/tikismoke/home-assistant-nespressoble
+          - url: https://github.com/wuwentao/midea_ac_lan
+            description: "Controls Midea M-Smart appliances over the LAN"
       - name: Battery
         repos:
           - url: https://github.com/andrew-codechimp/ha-battery-notes
@@ -1125,7 +1127,10 @@ categories:
           - url: https://github.com/a529987659852/openwbmqtt
           - url: https://github.com/alandtse/tesla
             description: "Tesla vehicles via a third-party refresh token"
-          - url: https://github.com/arjenvrh/audi_connect_ha
+          - url: https://github.com/andreadegiovine/homeassistant-stellantis-vehicles
+            description: "PSA and Leapmotor vehicle controls"
+          - url: https://github.com/audiconnect/audi_connect_ha
+            description: "Audi range, mileage, locks, and pre-heating"
           - url: https://github.com/dahlb/ha_kia_hyundai
           - url: https://github.com/drakhart/ha-super-soco-custom
             description: "Reads Vmoto and Super Soco power, battery, and location"
@@ -1176,16 +1181,12 @@ categories:
             description: "Floureon (Broadlink based) thermostat integration"
           - url: https://github.com/amosyuen/ha-eight-sleep-climate
           - url: https://github.com/andersonshatch/midea-ac-py
-          - url: https://github.com/andreadegiovine/homeassistant-stellantis-vehicles
-            description: "PSA and Leapmotor vehicle controls"
           - url: https://github.com/anonym-tsk/homeassistant-climate-xiaomi-remote
           - url: https://github.com/asantaga/wiserhomeassistantplatform
             description: "Local Drayton Wiser heating, lights, and blinds"
           - url: https://github.com/asev/homeassistant-helios
           - url: https://github.com/asev/homeassistant-uponor
           - url: https://github.com/atxbyea/samsungrac
-          - url: https://github.com/audiconnect/audi_connect_ha
-            description: "Audi range, mileage, locks, and pre-heating"
           - url: https://github.com/avolmensky/panasonic_eolia
           - url: https://github.com/barban-dev/homeassistant-midea-dehumidifier
             description: "EVA II PRO WiFi Smart Dehumidifier"
@@ -1236,8 +1237,6 @@ categories:
             description: "Virtual thermostat for windows, motion, and presence"
           - url: https://github.com/joggs/home_assistant_ebeco
           - url: https://github.com/jonkristian/wasteplan_trv
-          - url: https://github.com/jseidl/magic-areas
-            description: "Tracks room presence and runs lights, climate, and media"
           - url: https://github.com/jurajnyiri/homeassistant-atrea
             description: "allowing control of Atrea ventilation units"
           - url: https://github.com/kamaradclimber/heishamon-homeassistant
@@ -1267,8 +1266,6 @@ categories:
             description: "OJ Microline Wi-Fi thermostat"
           - url: https://github.com/robhofmann/homeassistant-greeclimatecomponent
             description: "Controls Gree-protocol air conditioners on the LAN or cloud"
-          - url: https://github.com/rospogrigio/localtuya
-            description: "Local Tuya switches, lights, covers, fans, and climate"
           - url: https://github.com/rsnodgrass/hass-lunos
           - url: https://github.com/ryannazaretian/hacs-nexia-climate-integration
           - url: https://github.com/sanghviharshit/ha-mila
@@ -1301,8 +1298,6 @@ categories:
             description: "integration of ThermIQ-MQTT, providing control and logging"
           - url: https://github.com/thevoltagesource/lennoxicomfort
           - url: https://github.com/willcodeforcats/tekmar-482
-          - url: https://github.com/wuwentao/midea_ac_lan
-            description: "Controls Midea M-Smart appliances over the LAN"
           - url: https://github.com/yonatanp/electrasmart-custom-component
             description: "Home automation integration with Electra Smart"
       - name: Covers
@@ -2070,6 +2065,8 @@ categories:
           - url: https://github.com/robmarkcole/hass-machinebox-classificationbox
           - url: https://github.com/rogerselwyn/o365-homeassistant
           - url: https://github.com/ronnywinkler/homeassistant.homey
+          - url: https://github.com/rospogrigio/localtuya
+            description: "Local Tuya switches, lights, covers, fans, and climate"
           - url: https://github.com/rowysock/home-assistant-homewhiz
             description: "devices that can connect to HomeWhiz"
           - url: https://github.com/rroller/netgear
@@ -2214,6 +2211,8 @@ categories:
           - url: https://github.com/geoffreylagaisse/hass-microsoft-graph
             description: "Microsoft Graph API Presence Integration"
           - url: https://github.com/joseska/mitrastar_gpt-2541gnac_ha
+          - url: https://github.com/jseidl/magic-areas
+            description: "Tracks room presence and runs lights, climate, and media"
           - url: https://github.com/juacas/honor_x3
           - url: https://github.com/juacas/zte_tracker
           - url: https://github.com/mkerix/room-assistant
