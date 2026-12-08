@@ -1312,30 +1312,32 @@ categories:
       - name: Energy
         repos:
           - url: https://github.com/alexdelprete/ha-abb-powerone-pvi-sunspec
-            description: "ABB, Power-One, and FIMER SunSpec inverters"
+            description: "Legacy ABB, Power-One, and FIMER inverters"
           - url: https://github.com/aohzan/hass-prixcarburant
             description: "Fuel prices at stations in France"
           - url: https://github.com/asantaga/lightwaverf_ha_energysensor
             description: "Sensor for the LightwaveRF energy monitor"
           - url: https://github.com/atymic/project_three_zero_ha
           - url: https://github.com/azogue/ha-pvpc-custom
-            description: "Spain electricity hourly pricing (PVPC)"
+            description: "Spain hourly PVPC prices, ahead of core HA"
           - url: https://github.com/binsentsu/home-assistant-solaredge-modbus
-            description: "Component for reading data locally"
+            description: "Reads one SolarEdge inverter over Modbus"
           - url: https://github.com/bjreplay/ha-solcast-solar
+            description: "Solcast PV forecast, with shading dampening"
           - url: https://github.com/bottlecapdave/homeassistant-octopusenergy
             description: "UK Octopus electricity and gas tariffs"
           - url: https://github.com/bouwew/sems2mqtt
           - url: https://github.com/bramstroker/homeassistant-powercalc
             description: "Estimates power and energy without a plug"
           - url: https://github.com/breina/powertaggateway
-            description: "integration for EcoStruxure gateways; SmartLink, PowerTag Link"
+            description: "Schneider PowerTag circuit current, voltage, and power"
           - url: https://github.com/cjne/ha-sunspec
+            description: "SunSpec inverters and meters over Modbus"
           - url: https://github.com/cnstudio/taipower-bimonthly-energy-cost-homeassistant
-            description: "Calculate Taipower"
+            description: "Taipower 60-day bill from kWh"
           - url: https://github.com/cubicpill/china_southern_power_grid_stat
           - url: https://github.com/custom-components/nordpool
-            description: "allows you to pull in the energy prices"
+            description: "Nordic, Baltic, and part of Western Europe spot prices"
           - url: https://github.com/custom-components/srp_energy
           - url: https://github.com/cyberjunky/home-assistant-toon_smartmeter
             description: "Gas, power, and solar from a rooted Toon"
@@ -1343,33 +1345,36 @@ categories:
           - url: https://github.com/darwinsbuddy/wienernetzesmartmeter
             description: "WienerNetze smart meter sensors"
           - url: https://github.com/davidrapan/ha-solarman
+            description: "Solarman stick loggers over Modbus TCP"
           - url: https://github.com/djansen1987/sajesolar
+            description: "SAJ eSolar portal, most accounts moved to Elekeeper"
           - url: https://github.com/drc38/fronius_solarweb
           - url: https://github.com/elden1337/hass-peaq
-            description: "aids in both peak-level energy charge avoidance and spotprice-aware"
+            description: "EV charging below the peak or on cheap hours, no new features"
           - url: https://github.com/elden1337/hass-peaqhvac
           - url: https://github.com/epaulsen/energytariff
+            description: "Norwegian grid-tariff steps from a whole-home meter"
           - url: https://github.com/faanskit/ha-esolar
           - url: https://github.com/gieljnssns/kostalpiko-sensor-homeassistant
           - url: https://github.com/henricm/ha-ferroamp
             description: "Ferroamp MQTT sensors for EnergyHub, SSO, ESM and ESO"
           - url: https://github.com/hif2k1/battery_sim
-            description: "home battery simulator - allows you to model how much energy you"
+            description: "Simulates home-battery savings from import and export"
           - url: https://github.com/hultenvp/home_assistant_omnik_solar
           - url: https://github.com/hultenvp/solis-sensor
-            description: "integration for the SolisCloud PV Monitoring portal"
+            description: "Solis inverters via the unstable SolisCloud API"
           - url: https://github.com/ignaciohr/de-dietrich-c230-ha
           - url: https://github.com/infradom/ecopower_dynamic_grid_prices
           - url: https://github.com/j-lindvig/fuelprices_dk
             description: "Scraping of 5 types of fuel from 8 different fuelcompanies"
           - url: https://github.com/jaccor/hass-entso-e
-            description: "Integration to fetch day ahead energy prices from European"
+            description: "Day-ahead prices for European countries from ENTSO-E"
           - url: https://github.com/jmcollin78/solar_optimizer
-            description: "Solar Optimizer integration starts and stops"
+            description: "Switches loads when solar production has spare power"
           - url: https://github.com/jnxxx/homeassistant-dabblerdk_powermeterreader
             description: "Reads Echelon meters via the Dabbler"
           - url: https://github.com/jrfernandes/ontario_energy_board
-            description: "component that installs a sensor with the current"
+            description: "Ontario electricity and gas rates from OEB open data"
           - url: https://github.com/jugla/keyatome
             description: "component to handle key atome (linky) -conso live feature"
           - url: https://github.com/juicejuice/homeassistant_redback
@@ -1383,54 +1388,61 @@ categories:
             description: "District-heating use from eforsyning.dk"
           - url: https://github.com/laszlojakab/homeassistant-easycontrols
           - url: https://github.com/lavermanjj/home-assistant-solarfocus
-            description: "Solarfocus eco manager touch integration"
+            description: "Solarfocus heat pumps, boilers, and hot water"
           - url: https://github.com/lewei50/ha_iammeter_modbus
           - url: https://github.com/linsvensson/sensor.greenely
             description: "get usage data and prices from Greenely"
           - url: https://github.com/luuuis/hass_omie
+            description: "Spain and Portugal day-ahead prices from OMIE"
           - url: https://github.com/luuuis/hass_wibeee
+            description: "Wibeee and Mirubee circuit power monitors"
           - url: https://github.com/macxq/foxess-ha
-            description: "& FoxESS integration. Monitor you photovoltaic installation directly"
+            description: "FoxESS inverters through the FoxESS cloud API"
           - url: https://github.com/madpilot/hass-amber-electric
           - url: https://github.com/magico13/ha-emporia-vue
             description: "Minute-by-minute power from an Emporia Vue"
           - url: https://github.com/mampfes/ha_epex_spot
+            description: "Electricity prices from the EPEX Spot exchange"
           - url: https://github.com/mandinger/fork-ha-octopus-spain
           - url: https://github.com/markgdev/home-assistant_octopusagile
           - url: https://github.com/marq24/ha-evcc
             description: "Controls local evcc solar charging for an EV"
           - url: https://github.com/martinarva/dynamic_energy_cost
-            description: "integration to provide real-time and cumulative energy"
+            description: "Cost sensors from a price and a power sensor"
           - url: https://github.com/max5962/prixcarburant-home-assistant
           - url: https://github.com/mchwalisz/home-assistant-senec
           - url: https://github.com/metbril/home-assistant-brandstofprijzen
             description: "component for fuel prices from United Consumers"
           - url: https://github.com/miguelangellv/gas_station_spain
+            description: "Fuel prices at gas stations in Spain"
           - url: https://github.com/miguelangellv/octopus_spain
-            description: "Componente para que obtiene la ultima factura y la Solar"
+            description: "Spanish Octopus bills and the Solar Wallet"
           - url: https://github.com/mletenay/home-assistant-goodwe-inverter
-            description: "Experimental version of integration for Goodwe"
+            description: "Experimental GoodWe EMS and Eco charge modes"
           - url: https://github.com/mmillmor/geo_home
           - url: https://github.com/mtrab/energidataservice
           - url: https://github.com/mytselection/carbu_com
-            description: "Actual fuel prices (super, diesel, lpg) per gasstation supported"
+            description: "Cheapest fuel stations in Europe and the US"
           - url: https://github.com/nathanmarlor/foxess_modbus
-            description: "FoxESS inverter integration"
+            description: "Local FoxESS H-series inverters and derivatives, no cloud"
           - url: https://github.com/patman15/bms_ble-ha
-            description: "allows to monitor Bluetooth Low Energy (BLE) battery management"
+            description: "Monitors BLE battery management systems"
           - url: https://github.com/pawelhulek/pgnig-sensor
+            description: "PGNiG gas use through the Orlen eBOK API"
           - url: https://github.com/piotrmachowski/home-assistant-custom-components-gne-pv-monitoring
             description: "uses official API"
           - url: https://github.com/piotrmachowski/home-assistant-custom-components-tauron-amiplus
-            description: "uses unofficial API"
+            description: "Tauron use, generation"
           - url: https://github.com/rabits/ha-ef-ble
+            description: "Local EcoFlow stations and chargers over Bluetooth"
           - url: https://github.com/robbinjanssen/home-assistant-omnik-inverter
-            description: "Read the current, daily and total Wh"
+            description: "Reads an Omnik inverter on the LAN"
           - url: https://github.com/ryanwinter/hass-rainforest-emu-2
           - url: https://github.com/safepay/sensor.fronius
           - url: https://github.com/saniho/apienedis
+            description: "French Enedis electricity consumption"
           - url: https://github.com/sfstar/hass-victron
-            description: "Integration to fetch data from the victron gx device via modbusTCP"
+            description: "Reads a Victron GX over Modbus TCP"
           - url: https://github.com/slesinger/homeassistant-predistribuce
             description: "integration to display info about energy plan"
           - url: https://github.com/stephanjoubert/home_assistant_solarman
@@ -1439,21 +1451,22 @@ categories:
           - url: https://github.com/thomluther/ha-anker-solix
             description: "Anker Solix batteries and inverters via the Anker cloud"
           - url: https://github.com/tijsverkoyen/homeassistant-fusionsolar
+            description: "Huawei FusionSolar plants via kiosk or OpenAPI"
           - url: https://github.com/timsoethout/goodwe-sems-home-assistant
-            description: "integration for monitoring GoodWe SEMS+ solar"
+            description: "GoodWe SEMS+ cloud data and inverter controls"
           - url: https://github.com/timvancann/homeassistant-growatt
           - url: https://github.com/toreamun/amshan-homeassistant
             description: "Power meter integration for AMS, HAN, and P1"
           - url: https://github.com/uvejota/homeassistant-edata
-            description: "integration for spanish energy data providers"
+            description: "Spanish Datadis use, generation, and peak power"
           - url: https://github.com/weltenwort/home-assistant-rct-power-integration
-            description: "integrate with RCT Power inverters."
+            description: "Reads RCT Power inverters"
           - url: https://github.com/willcodeforcats/solaredge-modbus-multi
-            description: "Complete SolarEdge Integration (Modbus/TCP)"
+            description: "SolarEdge inverters, meters, and batteries"
           - url: https://github.com/wills106/homeassistant-solax-modbus
-            description: "SolaX Power Modbus custom_component"
+            description: "Local Modbus for SolaX, Solis, Growatt, and Sofar"
           - url: https://github.com/wimb0/home-assistant-saj-modbus
-            description: "Component for reading data locally from SAJ R5"
+            description: "Local SAJ R5, Sununo, Suntrio, and Zonneplan"
           - url: https://github.com/wlcrs/huawei_solar
             description: "Huawei solar inverters over Modbus"
           - url: https://github.com/zsbt/hass-w1000-portal
