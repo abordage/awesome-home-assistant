@@ -1028,6 +1028,8 @@ categories:
           - url: https://github.com/custom-components/ups
           - url: https://github.com/jugla/battery_consumption
             description: "Computes battery charge and discharge from its level"
+          - url: https://github.com/patman15/bms_ble-ha
+            description: "Monitors BLE battery management systems"
           - url: https://github.com/racailloux/home-assistant-pijuice
       - name: Bluetooth
         repos:
@@ -1134,6 +1136,8 @@ categories:
           - url: https://github.com/dahlb/ha_kia_hyundai
           - url: https://github.com/drakhart/ha-super-soco-custom
             description: "Reads Vmoto and Super Soco power, battery, and location"
+          - url: https://github.com/elden1337/hass-peaq
+            description: "EV charging below the peak or on cheap hours, no new features"
           - url: https://github.com/epenet/hassrenaultze
           - url: https://github.com/fondberg/easee_hass
             description: "Controls Easee EV chargers and equalizers"
@@ -1251,6 +1255,8 @@ categories:
           - url: https://github.com/klacol/homeassistant-clage_homeserver
           - url: https://github.com/klejejs/ha-thermia-heat-pump-integration
             description: "Thermia heat pumps through the online API"
+          - url: https://github.com/lavermanjj/home-assistant-solarfocus
+            description: "Solarfocus heat pumps, boilers, and hot water"
           - url: https://github.com/libdyson-wg/ha-dyson
             description: "Controls Wi-Fi Dyson devices"
           - url: https://github.com/mac-zhou/midea-ac-py
@@ -1349,8 +1355,6 @@ categories:
           - url: https://github.com/djansen1987/sajesolar
             description: "SAJ eSolar portal, most accounts moved to Elekeeper"
           - url: https://github.com/drc38/fronius_solarweb
-          - url: https://github.com/elden1337/hass-peaq
-            description: "EV charging below the peak or on cheap hours, no new features"
           - url: https://github.com/elden1337/hass-peaqhvac
           - url: https://github.com/epaulsen/energytariff
             description: "Norwegian grid-tariff steps from a whole-home meter"
@@ -1387,8 +1391,6 @@ categories:
           - url: https://github.com/kpoppel/homeassistant-eforsyning
             description: "District-heating use from eforsyning.dk"
           - url: https://github.com/laszlojakab/homeassistant-easycontrols
-          - url: https://github.com/lavermanjj/home-assistant-solarfocus
-            description: "Solarfocus heat pumps, boilers, and hot water"
           - url: https://github.com/lewei50/ha_iammeter_modbus
           - url: https://github.com/linsvensson/sensor.greenely
             description: "get usage data and prices from Greenely"
@@ -1425,8 +1427,6 @@ categories:
             description: "Cheapest fuel stations in Europe and the US"
           - url: https://github.com/nathanmarlor/foxess_modbus
             description: "Local FoxESS H-series inverters and derivatives, no cloud"
-          - url: https://github.com/patman15/bms_ble-ha
-            description: "Monitors BLE battery management systems"
           - url: https://github.com/pawelhulek/pgnig-sensor
             description: "PGNiG gas use through the Orlen eBOK API"
           - url: https://github.com/piotrmachowski/home-assistant-custom-components-gne-pv-monitoring
