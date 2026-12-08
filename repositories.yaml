@@ -2363,57 +2363,68 @@ categories:
         repos:
           - url: https://github.com/akasma74/hass-custom-alarm
           - url: https://github.com/alryaz/hass-pandora-cas
-            description: "Pandora car alarm and telemetry"
+            description: "Pandora and Benish location, lock, and engine"
           - url: https://github.com/alryaz/hass-pik-intercom
-            description: "PIK intercom"
+            description: "PIK intercom video and door unlock"
           - url: https://github.com/amitfin/oref_alert
+            description: "Israeli Home Front Command alerts and a map"
           - url: https://github.com/and3rsl/visonicalarm-for-hassio
           - url: https://github.com/augustas2/eldes
+            description: "Eldes alarm panels, no longer maintained"
           - url: https://github.com/caronc/ha-ultrasync
-            description: "integration (installable through HACS) for Interlogix ZeroWire"
+            description: "Interlogix ZeroWire, xGen, and Hills ComNav panels"
           - url: https://github.com/cyberjunky/home-assistant-p2000
             description: "Dutch P2000 emergency pages, filtered"
           - url: https://github.com/davesmeghead/visonic
+            description: "Local Visonic PowerMax and PowerMaster panels"
           - url: https://github.com/futuretense/keymaster
+            description: "PIN codes for Z-Wave, Zigbee, Schlage, and Akuvox"
           - url: https://github.com/gicamm/homeassistant-comelit
             description: "Comelit SimpleHome and Vedo systems"
           - url: https://github.com/gjohansson-st/sector
+            description: "Sector Alarm panels, locks, plugs, and sensors"
           - url: https://github.com/guerrerotook/securitas-direct-new-api
-            description: "contains the new securitas direct API that can"
+            description: "Verisure alarms, locks, and cameras"
           - url: https://github.com/hostcc/hass-gs-alarm
           - url: https://github.com/idodov/redalert
+            description: "AppDaemon monitor of Israeli rocket and hazard alerts"
           - url: https://github.com/imicknl/ha-nest-protect
-            description: "Nest Protect integration. This will allow you to integrate"
+            description: "Nest Protect smoke, heat, CO, occupancy, and Yale locks"
           - url: https://github.com/jbouwh/ha-elro-connects
             description: "Elro Connects K1 alarms, sensors, and sockets"
           - url: https://github.com/konnected-io/noonlight-hass
+            description: "US police, fire, or medical alarm via Noonlight"
           - url: https://github.com/kukulich/home-assistant-jablotron100
-            description: "JABLOTRON 100+ alarm system"
+            description: "Local Jablotron 100+ panels over USB"
           - url: https://github.com/nielsfaber/alarmo
+            description: "Builds an alarm from sensors, codes, and areas"
           - url: https://github.com/patrickhilker/tedee_hass_integration
           - url: https://github.com/pcourbin/imaprotect
           - url: https://github.com/pigotka/ha-cc-jablotron-cloud
             description: "Jablotron alarm sections through the cloud"
           - url: https://github.com/pyalarmdotcom/alarmdotcom
-            description: "allow to interface with Alarm.com"
+            description: "Unofficial Alarm.com alarm, locks, lights, and cameras"
           - url: https://github.com/turbulator/pandora-cas
+            description: "Pandora and Pandect cars via the unofficial p-on.ru API"
           - url: https://github.com/vlumikero/home-assistant-securitas
       - name: Transport
         repos:
           - url: https://github.com/amaximus/bkk_stop
+            description: "Upcoming departures from a Budapest BKK stop"
           - url: https://github.com/bottlecapdave/homeassistant-firstbus
           - url: https://github.com/bremor/public_transport_victoria
-            description: "retrieving departure times for Public Transport"
+            description: "Victoria train, tram, and bus departures"
           - url: https://github.com/bruxy70/cz-public-transport
           - url: https://github.com/droso-hass/idfm
-            description: "Ile-de-France transit"
+            description: "Ile-de-France departures and line traffic"
           - url: https://github.com/fermartv/emt_madrid
-            description: "Custom sensor to have the arrival time of the EMT Madrid buses"
+            description: "Waiting time for the next two EMT Madrid buses"
           - url: https://github.com/hasl-sensor/integration
-            description: "Swedish Public Transport Sensor (HASL)"
+            description: "Stockholm SL and Swedish departures via Resrobot"
           - url: https://github.com/make-all/metlink-nz
+            description: "Live departures from Greater Wellington stops"
           - url: https://github.com/morosanmihail/ha-londontfl
-            description: "Simple sensor to retrieve departures from Transport"
+            description: "London TfL departures and strike alerts"
           - url: https://github.com/peetereczek/ztm
           - url: https://github.com/piotrmachowski/home-assistant-custom-components-rozkladzik
           - url: https://github.com/ricveal/ha-bus_burgos
@@ -2421,7 +2432,7 @@ categories:
           - url: https://github.com/syssi/nextbike
             description: "Nextbike bikes in a chosen radius"
           - url: https://github.com/teknisksupport/home-assistant-resrobot
-            description: "Get departure times for swedish public"
+            description: "Next departures from a Swedish ResRobot stop"
           - url: https://github.com/tofuschnitzel/home-assistant-wienerlinien
       - name: Vacuums
         repos:
@@ -2429,49 +2440,53 @@ categories:
           - url: https://github.com/deblockt/hass-proscenic-790t-vacuum
           - url: https://github.com/deebotuniverse/deebot-4-home-assistant
           - url: https://github.com/definitio/ha-sox
+            description: "Plays audio on a Xiaomi vacuum with a sound server"
           - url: https://github.com/ericpignet/home-assistant-lg_hombot
           - url: https://github.com/hypfer/valetudo
           - url: https://github.com/jezza34000/homeassistant_weback_component
-            description: "Control vacuum using Weback app"
+            description: "Neatsvor, Tesvor, and other WeBack vacuums"
           - url: https://github.com/jm-73/indego
+            description: "Bosch Indego mower, map, battery, and schedule"
           - url: https://github.com/marotoweb/home-assistant-vacuum-viomise
-            description: "Hacky support for Viomi SE (V-RVCLM21A)"
+            description: "Viomi SE vacuum with brush, filter, and mop life"
           - url: https://github.com/mikey0000/mammotion-ha
+            description: "Mammotion mowers and Spino pool cleaners"
           - url: https://github.com/mtrab/landroid_cloud
             description: "Worx, Kress, and LandXcape mowers via the cloud"
           - url: https://github.com/piotrmachowski/home-assistant-custom-components-xiaomi-cloud-map-extractor
-            description: "Cloud map"
+            description: "Vacuum maps"
           - url: https://github.com/tasshack/dreame-vacuum
-            description: "integration for Dreame robot vacuums with map support"
+            description: "Dreame, MOVA, Mijia, and Trouver vacuums, cloud or local"
       - name: Waste
         repos:
           - url: https://github.com/amaximus/fkf-garbage-collection
-            description: "FKF Budapest Garbage Collection"
+            description: "MOHU Budapest bin days, including green waste"
           - url: https://github.com/bruxy70/garbage-collection
           - url: https://github.com/cadsters/acv-hass-component
           - url: https://github.com/custom-components/sensor.stadtreinigung_hamburg
-            description: "Stadtreinigung Hamburg - get garbage"
+            description: "Next date for each Hamburg bin type"
           - url: https://github.com/cyberjunky/home-assistant-hvcgroep
-            description: "fetches garbage pickup dates for parts"
+            description: "HVC Groep bin days in parts of the Netherlands"
           - url: https://github.com/dcmeglio/homeassistant-waste_management
           - url: https://github.com/heyajohnny/afvalinfo
-            description: "Provides sensors for multiple Dutch waste collectors."
+            description: "Dutch bin days, including Diftar and cleaning"
           - url: https://github.com/mampfes/hacs_waste_collection_schedule
-            description: "Garbage collection schedule framework"
+            description: "Pickup days from many waste collectors"
           - url: https://github.com/martinvdm/garbage-nissewaard-homeassistant
           - url: https://github.com/olibos/homeassistant-recycleapp
-            description: "Waste collection & recycling park schedules for Belgium"
+            description: "Belgian bin and recycling park days from RecycleApp"
           - url: https://github.com/pippyn/home-assistant-sensor-afvalbeheer
-            description: "Dutch and Belgian waste collection sensors"
+            description: "Dutch and Belgian waste sensors and a calendar"
           - url: https://github.com/popeen/home-assistant-custom-component-motalavattenavfall
           - url: https://github.com/remco770/garbage-bar-homeassistant
           - url: https://github.com/robbrad/ukbincollectiondata
-            description: "UK Council Bin Collection Data Parser Outputting Bin Data"
+            description: "UK council bin days, including sites with no API"
           - url: https://github.com/tombrien/cardiffwaste-ha
             description: "integration to provide sensors for waste collections"
           - url: https://github.com/tuxuser/abfallapi_jumomind_ha
           - url: https://github.com/tuxuser/abfallapi_regioit_ha
           - url: https://github.com/xirixiz/homeassistant-afvalwijzer
+            description: "Dutch waste pickup dates for many collectors"
       - name: Water
         repos:
           - url: https://github.com/amaximus/water_quality_fvm
@@ -2481,28 +2496,32 @@ categories:
           - url: https://github.com/eyalcha/read_your_meter
           - url: https://github.com/hwmland/homeassistant-xmrpool_stat
           - url: https://github.com/jeroenterheerdt/hasmartirrigation
+            description: "Waters what sun, heat, and wind took from the soil"
           - url: https://github.com/jurajnyiri/homeassistant-tavos
           - url: https://github.com/kpoppel/homeassistant-novafos
             description: "wrapper around the Novafos KMD water metering data"
           - url: https://github.com/markvader/sonic
           - url: https://github.com/oncleben31/ha-pool_pump
           - url: https://github.com/petergridge/irrigation-v5
+            description: "Timed or volume watering with rain and eco cycles"
           - url: https://github.com/py-smart-gardena/hass-gardena-smart-system
             description: "Gardena Smart System via the cloud gateway"
           - url: https://github.com/rgc99/irrigation_unlimited
+            description: "Zone schedules, sequences, and sun-based watering"
           - url: https://github.com/rsnodgrass/hass-flo-water
           - url: https://github.com/rsnodgrass/hass-poolmath
+            description: "Pool Math chlorine, pH, and alkalinity"
           - url: https://github.com/sebr/bhyve-home-assistant
             description: "Orbit B-Hyve hose timers and sprinkler controllers"
           - url: https://github.com/sh00t2kill/dolphin-robot
-            description: "Maytronics Dolphin pool cleaner"
+            description: "Maytronics Dolphin pool robots via MyDolphin Plus"
           - url: https://github.com/sh00t2kill/petoneer_custom_component
           - url: https://github.com/stephan192/hochwasserportal
             description: "German river gauges from the state portals"
           - url: https://github.com/tamaygz/ha-catalunya-beaches
             description: "Provides realtime catalan beach & bathing data from gencat"
           - url: https://github.com/tomasmcguinness/homeassistant-mixergy
-            description: "Add support for Mixergy's smart water tank"
+            description: "Mixergy tank charge, temperatures, and boost"
           - url: https://github.com/vinteo/hass-opensprinkler
             description: "OpenSprinkler stations, programs, and rain delay"
       - name: Weather
@@ -2522,7 +2541,7 @@ categories:
           - url: https://github.com/custom-components/weatheralerts
             description: "integration that gives you a sensor with weather"
           - url: https://github.com/cytech/home-assistant-wundergroundpws
-            description: "Personal weather station data"
+            description: "Weather Underground station and forecast"
           - url: https://github.com/danieldiazi/homeassistant-meteogalicia
             description: "integration that gives you weather info"
           - url: https://github.com/dolezsa/thermal_comfort
@@ -2533,6 +2552,7 @@ categories:
           - url: https://github.com/finity69x2/nws_alerts
             description: "US National Weather Service alerts"
           - url: https://github.com/fl550/dwd_weather
+            description: "German DWD forecast, radar, pollen, and warnings"
           - url: https://github.com/garbled1/homeassistant_ecowitt
           - url: https://github.com/golles/ha-knmi
             description: "integrates KNMI weather service (via Weerlive.nl)"
