@@ -377,6 +377,8 @@ categories:
           - url: https://github.com/thomasloven/lovelace-state-switch
             description: "Dynamically replace cards depending on occasion"
           - url: https://github.com/tmjo/charger-card
+          - url: https://github.com/tomasrudh/analogclock
+            description: "Analog clock with a localized date"
           - url: https://github.com/tomvanswam/compass-card
             description: "Shows a direction on a compass dial"
           - url: https://github.com/turbulator/pandora-cas-card
@@ -803,8 +805,6 @@ categories:
             description: "Weather, forecast, marine data, and alerts"
           - url: https://github.com/sopelj/lovelace-kanji-clock-card
             description: "simple clock widget using Japanese Kanji for date"
-          - url: https://github.com/tomasrudh/analogclock
-            description: "Analog clock with a localized date"
           - url: https://github.com/villhellm/lovelace-clock-card
           - url: https://github.com/wassy92x/lovelace-digital-clock
   - name: ESPHome
@@ -817,8 +817,6 @@ categories:
           - url: https://github.com/lizbit-official/esphome-pumpsaver
           - url: https://github.com/tillfleisch/esphome-philips-smart-coffee
             description: "Philips 2200 and 3200 coffee machines"
-          - url: https://github.com/yoziru/esphome-tesla-ble
-            description: "Controls a Tesla over Bluetooth, on an ESP32"
       - name: Bluetooth
         repos:
           - url: https://github.com/aronsky/esphome-components
@@ -828,8 +826,11 @@ categories:
           - url: https://github.com/dmamontov/esphome-blekeyboard
           - url: https://github.com/esphome/bluetooth-proxies
             description: "Tested devices that proxy Bluetooth"
+          - url: https://github.com/yoziru/esphome-tesla-ble
+            description: "Controls a Tesla over Bluetooth, on an ESP32"
       - name: Components
         repos:
+          - url: https://github.com/dhewg/esphome-miot
           - url: https://github.com/dzikus/esphome-fiido-bms
             description: "ESPHome component for Fiido ebikes: battery telemetry plus"
           - url: https://github.com/dzikus/esphome-oclean
@@ -842,6 +843,8 @@ categories:
           - url: https://github.com/hostcc/esphome-component-dynamic-on-time
           - url: https://github.com/slimcdk/esphome-custom-components
             description: "Trinamic stepper drivers for ESPHome"
+          - url: https://github.com/ssieb/esphome_components
+            description: "Personal ESPHome components, some now upstream"
       - name: Energy
         repos:
           - url: https://github.com/bullshit/esphome-components
@@ -862,9 +865,10 @@ categories:
             description: "ESPHome component to monitor and control a Jikong Battery"
           - url: https://github.com/syssi/esphome-pipsolar
             description: "ESPHome component to monitor and control a pipsolar inverter"
+          - url: https://github.com/szczepanleon/esphome-components
+            description: "ESPHome components for wireless M-Bus meter reading"
       - name: Environment
         repos:
-          - url: https://github.com/dhewg/esphome-miot
           - url: https://github.com/domistyle/esphome-panasonic-ac
             description: "Local control for Panasonic air conditioners"
           - url: https://github.com/elupus/esphome-nibe
@@ -879,8 +883,6 @@ categories:
             description: "Wired controller for LG HVAC units using ESPHome"
           - url: https://github.com/kpwhiver/opentherm-gateway-esphome
           - url: https://github.com/mvdnes/esphome-otgw
-          - url: https://github.com/n-ia-hane/esphome-intercom
-            description: "SIP phone system for Home Assistant and ESP32"
           - url: https://github.com/omerfaruk-aran/esphome_samsung_hvac_bus
             description: "Controls Samsung HVAC units over the bus"
           - url: https://github.com/palakis/esphome-native-hdmi-cec
@@ -895,8 +897,6 @@ categories:
           - url: https://github.com/mdvorak/esphome-adaptive-lighting
           - url: https://github.com/mmakaay/esphome-xiaomi_bslamp2
             description: "ESPHome integration for the Xiaomi Mijia Bedside Lamp"
-          - url: https://github.com/ssieb/esphome_components
-            description: "Personal ESPHome components, some now upstream"
           - url: https://github.com/syssi/esphome-yeelight-ceiling-light
             description: "Firmware for Yeelight ceiling lights"
       - name: Network
@@ -907,6 +907,8 @@ categories:
             description: "ESPHome external components: Itho ventilation, MiLight/MiBoxer"
           - url: https://github.com/moellere/lorawan-for-esphome
             description: "LoRaWAN MAC for ESPHome - OTAA join + sensor uplinks"
+          - url: https://github.com/n-ia-hane/esphome-intercom
+            description: "SIP phone system for Home Assistant and ESP32"
           - url: https://github.com/n-ia-hane/esphome-voip-stack
             description: "SIP phone component for ESPHome and ESP32: SIP/SDP/RTP"
           - url: https://github.com/nebulous/esphome-uart-link
@@ -915,8 +917,6 @@ categories:
             description: "HomeKit support for ESPHome on an ESP32"
           - url: https://github.com/robomagus/esphome-telnet-server
             description: "Telnet server implementation for ESPHome that implements"
-          - url: https://github.com/szczepanleon/esphome-components
-            description: "ESPHome components for wireless M-Bus meter reading"
           - url: https://github.com/tiehfood/esphome-gps-pps-ntp-server
             description: "Stratum-1 NTP server timed by GPS and PPS"
       - name: Security
