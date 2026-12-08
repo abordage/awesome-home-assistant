@@ -362,8 +362,6 @@ categories:
           - url: https://github.com/tarheelgrad1998/gallery-card
           - url: https://github.com/tech7fox/sip-hass-card
             description: "Makes and receives SIP calls from the dashboard"
-          - url: https://github.com/thomasloven/hass-lovelace_gen
-            description: "Extends the Lovelace YAML parser"
           - url: https://github.com/thomasloven/lovelace-auto-entities
             description: "Fills cards with entities that match a filter"
           - url: https://github.com/thomasloven/lovelace-card-modder
@@ -2059,6 +2057,8 @@ categories:
           - url: https://github.com/thisisthetechie/home-assistant-sickgear
           - url: https://github.com/thomas55555/husqvarna_automower
           - url: https://github.com/thomasloven/hass-favicon
+          - url: https://github.com/thomasloven/hass-lovelace_gen
+            description: "Extends the Lovelace YAML parser"
           - url: https://github.com/thomasprior/2minersinfo
           - url: https://github.com/thomasprior/flexpoolinfo
           - url: https://github.com/tiemooowh/homeassistant-teletask
