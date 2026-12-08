@@ -132,6 +132,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - NSPanel firmware styled like a dashboard [joBr99/nspanel-lovelace-ui](https://github.com/joBr99/nspanel-lovelace-ui) ☆`998`
 - Maps buttons and remotes to lights and scenes [xaviml/controllerx](https://github.com/xaviml/controllerx) ☆`372`
 - Gateway from a Qolsys IQ Panel to alarm entities [xaf/qolsysgw](https://github.com/xaf/qolsysgw) ☆`223`
+- AppDaemon monitor of Israeli rocket and hazard alerts [idodov/RedAlert](https://github.com/idodov/RedAlert) ☆`62`
 - Speaks the time and reminders on smart speakers [UbhiTS/ad-alexatalkingclock](https://github.com/UbhiTS/ad-alexatalkingclock) ☆`41`
 ## Automations
 
@@ -641,11 +642,13 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - NIU scooters and a last-track map [marcelwestrahome/home-assistant-niu-component](https://github.com/marcelwestrahome/home-assistant-niu-component) ☆`75`
 - EV charging below the peak or on cheap hours, no new features [elden1337/hass-peaq](https://github.com/elden1337/hass-peaq) ☆`70`
 - Pod Point charger status and schedule [mattrayner/pod-point-home-assistant-component](https://github.com/mattrayner/pod-point-home-assistant-component) ☆`41`
+- Pandora and Benish location, lock, and engine [alryaz/hass-pandora-cas](https://github.com/alryaz/hass-pandora-cas) ☆`61`
 - Nissan Leaf data sent by the LeafSpy phone app [jesserockz/ha-leafspy](https://github.com/jesserockz/ha-leafspy) ☆`37`
 - Evnex chargers through the Evnex cloud [hardbyte/ha-evnex](https://github.com/hardbyte/ha-evnex) ☆`36`
 - Tracks cars through the Bouncie web service [mandarons/ha-bouncie](https://github.com/mandarons/ha-bouncie) ☆`50`
 - Silence scooters [lorenzo-deluca/homeassistant-silence](https://github.com/lorenzo-deluca/homeassistant-silence) ☆`28`
 - Charge Amps chargers, community maintained [hass-chargeamps/hass-chargeamps](https://github.com/hass-chargeamps/hass-chargeamps) ☆`41`
+- Pandora and Pandect cars via the unofficial p-on.ru API [turbulator/pandora-cas](https://github.com/turbulator/pandora-cas) ☆`49`
 - Controls a Garo wallbox [sockless-coding/garo_wallbox](https://github.com/sockless-coding/garo_wallbox) ☆`26`
 - Reads Vmoto and Super Soco power, battery, and location [drakhart/ha-vmoto-super-soco](https://github.com/drakhart/ha-vmoto-super-soco) ☆`18`
 - GeoRide tracker position and lock [ptimatth/GeorideHA](https://github.com/ptimatth/GeorideHA) ☆`25`
@@ -913,6 +916,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - SVT Play programs and channels [lindell/home-assistant-svt-play](https://github.com/lindell/home-assistant-svt-play) ☆`33`
 - Virgin Media TiVo boxes and channel list [bertbert72/HomeAssistant_VirginTivo](https://github.com/bertbert72/HomeAssistant_VirginTivo) ☆`29`
 - Freebox Player remote over the network [Pouzor/freebox_player](https://github.com/Pouzor/freebox_player) ☆`22`
+- Plays audio on a Xiaomi vacuum with a sound server [definitio/ha-sox](https://github.com/definitio/ha-sox) ☆`26`
 - TV4 Play programs [lindell/home-assistant-tv4-play](https://github.com/lindell/home-assistant-tv4-play) ☆`20`
 
 <a id="integrations--network"></a>
@@ -1046,87 +1050,83 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="integrations--security"></a>
 **Security**
 
-- Easy to use alarm system integration for Home Assistant [nielsfaber/alarmo](https://github.com/nielsfaber/alarmo) ☆`2,392`
-- Nest Protect integration. This will allow you to integrate [iMicknl/ha-nest-protect](https://github.com/iMicknl/ha-nest-protect) ☆`503`
-- Home Assistant integration for managing Z-Wave enabled locks [FutureTense/keymaster](https://github.com/FutureTense/keymaster) ☆`354`
-- Israeli Oref Alerts [amitfin/oref_alert](https://github.com/amitfin/oref_alert) ☆`214`
-- Allow to interface with Alarm.com [pyalarmdotcom/alarmdotcom](https://github.com/pyalarmdotcom/alarmdotcom) ☆`169`
-- Contains the new securitas direct API that can [guerrerotook/securitas-direct-new-api](https://github.com/guerrerotook/securitas-direct-new-api) ☆`140`
-- Visonic Custom Component for integration with Home Assistant [davesmeghead/visonic](https://github.com/davesmeghead/visonic) ☆`112`
-- JABLOTRON 100+ alarm system [kukulich/home-assistant-jablotron100](https://github.com/kukulich/home-assistant-jablotron100) ☆`105`
-- Integration to Sector Alarm for Home Assistant [gjohansson-ST/sector](https://github.com/gjohansson-ST/sector) ☆`63`
+- Builds an alarm from sensors, codes, and areas [nielsfaber/alarmo](https://github.com/nielsfaber/alarmo) ☆`2,392`
+- Nest Protect smoke, heat, CO, occupancy, and Yale locks [iMicknl/ha-nest-protect](https://github.com/iMicknl/ha-nest-protect) ☆`503`
+- PIN codes for Z-Wave, Zigbee, Schlage, and Akuvox [FutureTense/keymaster](https://github.com/FutureTense/keymaster) ☆`354`
+- Israeli Home Front Command alerts and a map [amitfin/oref_alert](https://github.com/amitfin/oref_alert) ☆`214`
+- Unofficial Alarm.com alarm, locks, lights, and cameras [pyalarmdotcom/alarmdotcom](https://github.com/pyalarmdotcom/alarmdotcom) ☆`169`
+- Verisure alarms, locks, and cameras [guerrerotook/securitas-direct-new-api](https://github.com/guerrerotook/securitas-direct-new-api) ☆`140`
+- Local Visonic PowerMax and PowerMaster panels [davesmeghead/visonic](https://github.com/davesmeghead/visonic) ☆`112`
+- Local Jablotron 100+ panels over USB [kukulich/home-assistant-jablotron100](https://github.com/kukulich/home-assistant-jablotron100) ☆`105`
+- Sector Alarm panels, locks, plugs, and sensors [gjohansson-ST/sector](https://github.com/gjohansson-ST/sector) ☆`63`
 - Dutch P2000 emergency pages, filtered [cyberjunky/home-assistant-p2000](https://github.com/cyberjunky/home-assistant-p2000) ☆`65`
-- HomeAssistant integration for Noonlight [konnected-io/noonlight-hass](https://github.com/konnected-io/noonlight-hass) ☆`78`
-- Integration (installable through HACS) for Interlogix ZeroWire [caronc/ha-ultrasync](https://github.com/caronc/ha-ultrasync) ☆`40`
-- Israeli Red Alert Service for Home Assistant [idodov/RedAlert](https://github.com/idodov/RedAlert) ☆`62`
-- PIK intercom [alryaz/hass-pik-intercom](https://github.com/alryaz/hass-pik-intercom) ☆`63`
-- Pandora car alarm and telemetry [alryaz/hass-pandora-cas](https://github.com/alryaz/hass-pandora-cas) ☆`61`
+- US police, fire, or medical alarm via Noonlight [konnected-io/noonlight-hass](https://github.com/konnected-io/noonlight-hass) ☆`78`
+- Interlogix ZeroWire, xGen, and Hills ComNav panels [caronc/ha-ultrasync](https://github.com/caronc/ha-ultrasync) ☆`40`
+- PIK intercom video and door unlock [alryaz/hass-pik-intercom](https://github.com/alryaz/hass-pik-intercom) ☆`63`
 - Comelit SimpleHome and Vedo systems [gicamm/homeassistant-comelit](https://github.com/gicamm/homeassistant-comelit) ☆`33`
 - Jablotron alarm sections through the cloud [Pigotka/ha-cc-jablotron-cloud](https://github.com/Pigotka/ha-cc-jablotron-cloud) ☆`29`
-- Home Assistant custom component for Eldes Alarm system [augustas2/eldes](https://github.com/augustas2/eldes) ☆`23`
-- Home Assistant custom component for Pandora Car Alarm System [turbulator/pandora-cas](https://github.com/turbulator/pandora-cas) ☆`49`
+- Eldes alarm panels, no longer maintained [augustas2/eldes](https://github.com/augustas2/eldes) ☆`23`
 - Elro Connects K1 alarms, sensors, and sockets [jbouwh/ha-elro-connects](https://github.com/jbouwh/ha-elro-connects) ☆`18`
 
 <a id="integrations--transport"></a>
 **Transport**
 
-- Swedish Public Transport Sensor (HASL) [hasl-sensor/integration](https://github.com/hasl-sensor/integration) ☆`52`
-- Retrieving departure times for Public Transport [bremor/public_transport_victoria](https://github.com/bremor/public_transport_victoria) ☆`50`
-- Simple sensor to retrieve departures from Transport [morosanmihail/HA-LondonTfL](https://github.com/morosanmihail/HA-LondonTfL) ☆`43`
-- HomeAssistant custom component for Budapest public transportation [amaximus/bkk_stop](https://github.com/amaximus/bkk_stop) ☆`43`
-- Metlink Wellington Public Transport integration for Home Assistant [make-all/metlink-nz](https://github.com/make-all/metlink-nz) ☆`18`
-- Ile-de-France transit [droso-hass/idfm](https://github.com/droso-hass/idfm) ☆`32`
+- Stockholm SL and Swedish departures via Resrobot [hasl-sensor/integration](https://github.com/hasl-sensor/integration) ☆`52`
+- Victoria train, tram, and bus departures [bremor/public_transport_victoria](https://github.com/bremor/public_transport_victoria) ☆`50`
+- London TfL departures and strike alerts [morosanmihail/HA-LondonTfL](https://github.com/morosanmihail/HA-LondonTfL) ☆`43`
+- Upcoming departures from a Budapest BKK stop [amaximus/bkk_stop](https://github.com/amaximus/bkk_stop) ☆`43`
+- Live departures from Greater Wellington stops [make-all/metlink-nz](https://github.com/make-all/metlink-nz) ☆`18`
+- Ile-de-France departures and line traffic [droso-hass/idfm](https://github.com/droso-hass/idfm) ☆`32`
 - Nextbike bikes in a chosen radius [syssi/nextbike](https://github.com/syssi/nextbike) ☆`26`
-- Custom sensor to have the arrival time of the EMT Madrid buses [fermartv/emt_madrid](https://github.com/fermartv/emt_madrid) ☆`25`
-- Get departure times for swedish public [TekniskSupport/home-assistant-resrobot](https://github.com/TekniskSupport/home-assistant-resrobot) ☆`18`
+- Waiting time for the next two EMT Madrid buses [fermartv/emt_madrid](https://github.com/fermartv/emt_madrid) ☆`25`
+- Next departures from a Swedish ResRobot stop [TekniskSupport/home-assistant-resrobot](https://github.com/TekniskSupport/home-assistant-resrobot) ☆`18`
 
 <a id="integrations--vacuums"></a>
 **Vacuums**
 
 - Cloud replacement for vacuum robots enabling local-only operation [Hypfer/Valetudo](https://github.com/Hypfer/Valetudo) ☆`10,113`
-- Integration for Dreame robot vacuums with map support [Tasshack/dreame-vacuum](https://github.com/Tasshack/dreame-vacuum) ☆`2,343`
-- Cloud map [PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) ☆`1,439`
-- Home Assistant integration for Mammotion lawn mowers [mikey0000/Mammotion-HA](https://github.com/mikey0000/Mammotion-HA) ☆`566`
+- Dreame, MOVA, Mijia, and Trouver vacuums, cloud or local [Tasshack/dreame-vacuum](https://github.com/Tasshack/dreame-vacuum) ☆`2,343`
+- Vacuum maps [PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) ☆`1,439`
+- Mammotion mowers and Spino pool cleaners [mikey0000/Mammotion-HA](https://github.com/mikey0000/Mammotion-HA) ☆`566`
 - Worx, Kress, and LandXcape mowers via the cloud [MTrab/landroid_cloud](https://github.com/MTrab/landroid_cloud) ☆`351`
-- Home Assistant Custom Component for Bosch Indego Lawn Mower [sander1988/Indego](https://github.com/sander1988/Indego) ☆`105`
-- Control vacuum using Weback app [Jezza34000/homeassistant_weback_component](https://github.com/Jezza34000/homeassistant_weback_component) ☆`39`
-- Hacky support for Viomi SE (V-RVCLM21A) [marotoweb/home-assistant-vacuum-viomise](https://github.com/marotoweb/home-assistant-vacuum-viomise) ☆`24`
-- A Home Assistant integration to turn your vacuum into an audio player. [definitio/ha-sox](https://github.com/definitio/ha-sox) ☆`26`
+- Bosch Indego mower, map, battery, and schedule [sander1988/Indego](https://github.com/sander1988/Indego) ☆`105`
+- Neatsvor, Tesvor, and other WeBack vacuums [Jezza34000/homeassistant_weback_component](https://github.com/Jezza34000/homeassistant_weback_component) ☆`39`
+- Viomi SE vacuum with brush, filter, and mop life [marotoweb/home-assistant-vacuum-viomise](https://github.com/marotoweb/home-assistant-vacuum-viomise) ☆`24`
 
 <a id="integrations--waste"></a>
 **Waste**
 
-- Garbage collection schedule framework [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) ☆`2,350`
-- UK Council Bin Collection Data Parser Outputting Bin Data [robbrad/UKBinCollectionData](https://github.com/robbrad/UKBinCollectionData) ☆`374`
-- Dutch and Belgian waste collection sensors [pippyn/Home-Assistant-Sensor-Afvalbeheer](https://github.com/pippyn/Home-Assistant-Sensor-Afvalbeheer) ☆`386`
-- Provides sensors for some Dutch waste collectors [xirixiz/homeassistant-afvalwijzer](https://github.com/xirixiz/homeassistant-afvalwijzer) ☆`256`
-- Provides sensors for multiple Dutch waste collectors. [heyajohnny/afvalinfo](https://github.com/heyajohnny/afvalinfo) ☆`119`
-- Waste collection & recycling park schedules for Belgium [olibos/HomeAssistant-RecycleApp](https://github.com/olibos/HomeAssistant-RecycleApp) ☆`62`
-- FKF Budapest Garbage Collection [amaximus/fkf-garbage-collection](https://github.com/amaximus/fkf-garbage-collection) ☆`27`
-- Fetches garbage pickup dates for parts [cyberjunky/home-assistant-hvcgroep](https://github.com/cyberjunky/home-assistant-hvcgroep) ☆`23`
-- Stadtreinigung Hamburg - get garbage [custom-components/sensor.stadtreinigung_hamburg](https://github.com/custom-components/sensor.stadtreinigung_hamburg) ☆`31`
+- Pickup days from many waste collectors [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) ☆`2,350`
+- UK council bin days, including sites with no API [robbrad/UKBinCollectionData](https://github.com/robbrad/UKBinCollectionData) ☆`374`
+- Dutch and Belgian waste sensors and a calendar [pippyn/Home-Assistant-Sensor-Afvalbeheer](https://github.com/pippyn/Home-Assistant-Sensor-Afvalbeheer) ☆`386`
+- Dutch waste pickup dates for many collectors [xirixiz/homeassistant-afvalwijzer](https://github.com/xirixiz/homeassistant-afvalwijzer) ☆`256`
+- Dutch bin days, including Diftar and cleaning [heyajohnny/afvalinfo](https://github.com/heyajohnny/afvalinfo) ☆`119`
+- Belgian bin and recycling park days from RecycleApp [olibos/HomeAssistant-RecycleApp](https://github.com/olibos/HomeAssistant-RecycleApp) ☆`62`
+- MOHU Budapest bin days, including green waste [amaximus/fkf-garbage-collection](https://github.com/amaximus/fkf-garbage-collection) ☆`27`
+- HVC Groep bin days in parts of the Netherlands [cyberjunky/home-assistant-hvcgroep](https://github.com/cyberjunky/home-assistant-hvcgroep) ☆`23`
+- Next date for each Hamburg bin type [custom-components/sensor.stadtreinigung_hamburg](https://github.com/custom-components/sensor.stadtreinigung_hamburg) ☆`31`
 
 <a id="integrations--water"></a>
 **Water**
 
-- Smart Irrigation custom component for Home Assistant [altmenorg/HAsmartirrigation](https://github.com/altmenorg/HAsmartirrigation) ☆`575`
-- Irrigation controller for Home Assistant [rgc99/irrigation_unlimited](https://github.com/rgc99/irrigation_unlimited) ☆`472`
+- Waters what sun, heat, and wind took from the soil [altmenorg/HAsmartirrigation](https://github.com/altmenorg/HAsmartirrigation) ☆`575`
+- Zone schedules, sequences, and sun-based watering [rgc99/irrigation_unlimited](https://github.com/rgc99/irrigation_unlimited) ☆`472`
 - Orbit B-Hyve hose timers and sprinkler controllers [sebr/bhyve-home-assistant](https://github.com/sebr/bhyve-home-assistant) ☆`338`
 - Gardena Smart System via the cloud gateway [py-smart-gardena/hass-gardena-smart-system](https://github.com/py-smart-gardena/hass-gardena-smart-system) ☆`322`
 - OpenSprinkler stations, programs, and rain delay [vinteo/hass-opensprinkler](https://github.com/vinteo/hass-opensprinkler) ☆`265`
-- Irrigation custom component for Home Assistant [petergridge/Irrigation-V5](https://github.com/petergridge/Irrigation-V5) ☆`117`
-- Maytronics Dolphin pool cleaner [sh00t2kill/dolphin-robot](https://github.com/sh00t2kill/dolphin-robot) ☆`83`
-- Add support for Mixergy's smart water tank [tomasmcguinness/homeassistant-mixergy](https://github.com/tomasmcguinness/homeassistant-mixergy) ☆`42`
+- Timed or volume watering with rain and eco cycles [petergridge/Irrigation-V5](https://github.com/petergridge/Irrigation-V5) ☆`117`
+- Maytronics Dolphin pool robots via MyDolphin Plus [sh00t2kill/dolphin-robot](https://github.com/sh00t2kill/dolphin-robot) ☆`83`
+- Mixergy tank charge, temperatures, and boost [tomasmcguinness/homeassistant-mixergy](https://github.com/tomasmcguinness/homeassistant-mixergy) ☆`42`
 - German river gauges from the state portals [stephan192/hochwasserportal](https://github.com/stephan192/hochwasserportal) ☆`38`
-- Pool Math for Home Assistant [rsnodgrass/hass-poolmath](https://github.com/rsnodgrass/hass-poolmath) ☆`45`
+- Pool Math chlorine, pH, and alkalinity [rsnodgrass/hass-poolmath](https://github.com/rsnodgrass/hass-poolmath) ☆`45`
 
 <a id="integrations--weather"></a>
 **Weather**
 
 - Dew point, heat index, and feels-like temperatures [dolezsa/thermal_comfort](https://github.com/dolezsa/thermal_comfort) ☆`941`
 - Replacement for the default Dark Sky integration [Pirate-Weather/pirate-weather-ha](https://github.com/Pirate-Weather/pirate-weather-ha) ☆`580`
-- Personal weather station data [cytech/Home-Assistant-wundergroundpws](https://github.com/cytech/Home-Assistant-wundergroundpws) ☆`371`
-- Deutscher Wetterdienst integration for Home-Assistant [FL550/dwd_weather](https://github.com/FL550/dwd_weather) ☆`381`
+- Weather Underground station and forecast [cytech/Home-Assistant-wundergroundpws](https://github.com/cytech/Home-Assistant-wundergroundpws) ☆`371`
+- German DWD forecast, radar, pollen, and warnings [FL550/dwd_weather](https://github.com/FL550/dwd_weather) ☆`381`
 - Nearby lightning strikes from Blitzortung [mrk-its/homeassistant-blitzortung](https://github.com/mrk-its/homeassistant-blitzortung) ☆`362`
 - Retrieving weather information from the Bureau [bremor/bureau_of_meteorology](https://github.com/bremor/bureau_of_meteorology) ☆`299`
 - Yandex weather intergration for Home Assistant [IATkachenko/HA-YandexWeather](https://github.com/IATkachenko/HA-YandexWeather) ☆`224`
@@ -1215,9 +1215,9 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Button for any entity, with its own actions [custom-cards/button-card](https://github.com/custom-cards/button-card) ☆`2,544`
 1. Bambu Lab printers via the cloud or LAN [greghesp/ha-bambulab](https://github.com/greghesp/ha-bambulab) ☆`2,505`
 1. Home Assistant for Apple platforms [home-assistant/iOS](https://github.com/home-assistant/iOS) ☆`2,438`
-1. Easy to use alarm system integration for Home Assistant [nielsfaber/alarmo](https://github.com/nielsfaber/alarmo) ☆`2,392`
-1. Garbage collection schedule framework [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) ☆`2,350`
-1. Integration for Dreame robot vacuums with map support [Tasshack/dreame-vacuum](https://github.com/Tasshack/dreame-vacuum) ☆`2,343`
+1. Builds an alarm from sensors, codes, and areas [nielsfaber/alarmo](https://github.com/nielsfaber/alarmo) ☆`2,392`
+1. Pickup days from many waste collectors [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) ☆`2,350`
+1. Dreame, MOVA, Mijia, and Trouver vacuums, cloud or local [Tasshack/dreame-vacuum](https://github.com/Tasshack/dreame-vacuum) ☆`2,343`
 1. The official Apps repository for Home Assistant [home-assistant/apps](https://github.com/home-assistant/apps) ☆`2,286`
 1. BLE monitor for passive BLE sensors [custom-components/ble_monitor](https://github.com/custom-components/ble_monitor) ☆`2,257`
 1. Real-time camera streams over WebRTC [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) ☆`2,221`
@@ -1239,8 +1239,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Fills cards with entities that match a filter [thomasloven/lovelace-auto-entities](https://github.com/thomasloven/lovelace-auto-entities) ☆`1,848`
 1. Local voice satellite on an Echo Dot [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) ☆`1,784`
 1. Minimalistic media card for Home Assistant Lovelace UI [kalkih/mini-media-player](https://github.com/kalkih/mini-media-player) ☆`1,736`
-1. Touch panel kiosk for a Linux device [leukipp/touchkio](https://github.com/leukipp/touchkio) ☆`1,720`
 1. Community app repository, added by default [hassio-addons/repository](https://github.com/hassio-addons/repository) ☆`1,720`
+1. Touch panel kiosk for a Linux device [leukipp/touchkio](https://github.com/leukipp/touchkio) ☆`1,720`
 1. Estimates power and energy without a plug [bramstroker/homeassistant-powercalc](https://github.com/bramstroker/homeassistant-powercalc) ☆`1,671`
 1. Control devices by mapping them onto an SVG [ExperienceLovelace/ha-floorplan](https://github.com/ExperienceLovelace/ha-floorplan) ☆`1,668`
 1. Local voice assistant for old Echo devices [wilbowes/EchoMuse](https://github.com/wilbowes/EchoMuse) ☆`1,648`
@@ -1254,7 +1254,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Importable automation blueprints, maintained as a set [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,485`
 1. Conversation agent that controls devices [jekalmin/extended_openai_conversation](https://github.com/jekalmin/extended_openai_conversation) ☆`1,465`
 1. UI and API to train and run facial recognition [jakowenko/double-take](https://github.com/jakowenko/double-take) ☆`1,448`
-1. Cloud map [PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) ☆`1,439`
+1. Vacuum maps [PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) ☆`1,439`
 1. Eufy cameras, doorbells, and sensors, no longer updated [fuatakgun/eufy_security](https://github.com/fuatakgun/eufy_security) ☆`1,415`
 1. Personal mobile-first dashboard, shared as-is [Clooos/Home-Assistant-Mobile-First](https://github.com/Clooos/Home-Assistant-Mobile-First) ☆`1,395`
 1. 3D floor plan you draw and control [Mastershort/neonplan3d](https://github.com/Mastershort/neonplan3d) ☆`1,372`
