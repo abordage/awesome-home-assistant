@@ -1206,8 +1206,6 @@ categories:
             description: "reads and displays the boiler status values"
           - url: https://github.com/cyberjunky/home-assistant-toon_climate
             description: "Controls a rooted Toon thermostat"
-          - url: https://github.com/cyberjunky/home-assistant-toon_smartmeter
-            description: "Gas, power, and solar from a rooted Toon"
           - url: https://github.com/cyr-ius/hass-heatzy
             description: "Controls Heatzy pilot-wire modules for electric heaters"
           - url: https://github.com/daenny/climate_group
@@ -1253,12 +1251,8 @@ categories:
           - url: https://github.com/klacol/homeassistant-clage_homeserver
           - url: https://github.com/klejejs/ha-thermia-heat-pump-integration
             description: "Thermia heat pumps through the online API"
-          - url: https://github.com/kpoppel/homeassistant-eforsyning
-            description: "District-heating use from eforsyning.dk"
           - url: https://github.com/libdyson-wg/ha-dyson
             description: "Controls Wi-Fi Dyson devices"
-          - url: https://github.com/limych/ha-temperature-feels-like
-            description: "Feels-like temperature from temp, humidity, and wind"
           - url: https://github.com/mac-zhou/midea-ac-py
           - url: https://github.com/mbuchber/ha_heliotherm
             description: "Heliotherm and Brotje NEO heat pumps"
@@ -1281,8 +1275,6 @@ categories:
           - url: https://github.com/ryannazaretian/hacs-nexia-climate-integration
           - url: https://github.com/sanghviharshit/ha-mila
             description: "Controls a Mila air purifier and its air sensors"
-          - url: https://github.com/scottyphillips/echonetlite_homeassistant
-            description: "ECHONET Lite climate, fans, sensors, switches"
           - url: https://github.com/scratman/hasmartthermostat
             description: "PID thermostat for heaters, coolers, and valves"
           - url: https://github.com/shedc/homeassistant-mastertherm
@@ -1314,8 +1306,6 @@ categories:
             description: "Controls Electra Smart air conditioners"
       - name: Covers
         repos:
-          - url: https://github.com/albertogeniola/meross-homeassistant
-            description: "Controls Meross switches, lights, and covers"
           - url: https://github.com/kodi1/darksky_m
           - url: https://github.com/kotborealis/home-assistant-custom-components-cover-time-based-synced
           - url: https://github.com/safepay/cover.hd_powerview
@@ -1347,6 +1337,8 @@ categories:
           - url: https://github.com/custom-components/nordpool
             description: "allows you to pull in the energy prices"
           - url: https://github.com/custom-components/srp_energy
+          - url: https://github.com/cyberjunky/home-assistant-toon_smartmeter
+            description: "Gas, power, and solar from a rooted Toon"
           - url: https://github.com/dahlb/ha_sense
           - url: https://github.com/darwinsbuddy/wienernetzesmartmeter
             description: "WienerNetze smart meter sensors"
@@ -1387,6 +1379,8 @@ categories:
             description: "integration for Senertec energy units."
           - url: https://github.com/knudsvik/energyscore
             description: "score how energy is utilized based on price point"
+          - url: https://github.com/kpoppel/homeassistant-eforsyning
+            description: "District-heating use from eforsyning.dk"
           - url: https://github.com/laszlojakab/homeassistant-easycontrols
           - url: https://github.com/lavermanjj/home-assistant-solarfocus
             description: "Solarfocus eco manager touch integration"
@@ -1425,8 +1419,6 @@ categories:
           - url: https://github.com/patman15/bms_ble-ha
             description: "allows to monitor Bluetooth Low Energy (BLE) battery management"
           - url: https://github.com/pawelhulek/pgnig-sensor
-          - url: https://github.com/petretiandrea/home-assistant-tapo-p100
-            description: "Tapo plugs, bulbs, light strips, and switches"
           - url: https://github.com/piotrmachowski/home-assistant-custom-components-gne-pv-monitoring
             description: "uses official API"
           - url: https://github.com/piotrmachowski/home-assistant-custom-components-tauron-amiplus
@@ -1646,6 +1638,8 @@ categories:
           - url: https://github.com/aex351/home-assistant-neerslag-app
             description: "Neerslag app. All-in-one package (Sensors + Card)."
           - url: https://github.com/aijayadams/hass-blueair
+          - url: https://github.com/albertogeniola/meross-homeassistant
+            description: "Controls Meross switches, lights, and covers"
           - url: https://github.com/alemuro/ha-cecotec-conga
           - url: https://github.com/alexxit/dashcast
           - url: https://github.com/alexxit/sonofflan
@@ -2033,6 +2027,8 @@ categories:
           - url: https://github.com/peribeir/homeassistant-rademacher
             description: "provides access to Rademacher Devices connected"
           - url: https://github.com/peternijssen/home-assistant-jumbo
+          - url: https://github.com/petretiandrea/home-assistant-tapo-p100
+            description: "Tapo plugs, bulbs, light strips, and switches"
           - url: https://github.com/petro31/ha-integration-multizone-controller
             description: "Integration that creates a multi-zone"
           - url: https://github.com/pfunkmallone/hacs-camect-integration
@@ -2102,6 +2098,8 @@ categories:
           - url: https://github.com/rytilahti/homeassistant-upnp-availability
           - url: https://github.com/scaarup/aula
           - url: https://github.com/schwarzenbergf/irtrans
+          - url: https://github.com/scottyphillips/echonetlite_homeassistant
+            description: "ECHONET Lite climate, fans, sensors, switches"
           - url: https://github.com/sebr/bhyve-home-assistant
           - url: https://github.com/sergeylysov/sst_cloud
           - url: https://github.com/sese-schneider/ha-personio
@@ -2398,6 +2396,8 @@ categories:
           - url: https://github.com/iatkachenko/ha-yandexweather
           - url: https://github.com/jugla/worldtidesinfocustom
           - url: https://github.com/limych/ha-gismeteo
+          - url: https://github.com/limych/ha-temperature-feels-like
+            description: "Feels-like temperature from temp, humidity, and wind"
           - url: https://github.com/mawinkler/astroweather
           - url: https://github.com/muxa/home-assistant-niwa-tides
           - url: https://github.com/petergridge/openweathermaphistory
