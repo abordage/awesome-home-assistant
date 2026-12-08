@@ -1128,53 +1128,53 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Weather Underground station and forecast [cytech/Home-Assistant-wundergroundpws](https://github.com/cytech/Home-Assistant-wundergroundpws) ☆`371`
 - German DWD forecast, radar, pollen, and warnings [FL550/dwd_weather](https://github.com/FL550/dwd_weather) ☆`381`
 - Nearby lightning strikes from Blitzortung [mrk-its/homeassistant-blitzortung](https://github.com/mrk-its/homeassistant-blitzortung) ☆`362`
-- Retrieving weather information from the Bureau [bremor/bureau_of_meteorology](https://github.com/bremor/bureau_of_meteorology) ☆`299`
-- Yandex weather intergration for Home Assistant [IATkachenko/HA-YandexWeather](https://github.com/IATkachenko/HA-YandexWeather) ☆`224`
+- Australian Bureau of Meteorology weather [bremor/bureau_of_meteorology](https://github.com/bremor/bureau_of_meteorology) ☆`299`
+- Yandex weather forecast and sensors [IATkachenko/HA-YandexWeather](https://github.com/IATkachenko/HA-YandexWeather) ☆`224`
 - US National Weather Service alerts [finity69x2/nws_alerts](https://github.com/finity69x2/nws_alerts) ☆`183`
-- Integrates KNMI weather service (via Weerlive.nl) [golles/ha-knmi](https://github.com/golles/ha-knmi) ☆`168`
-- Integration that gives you a sensor with weather [custom-components/weatheralerts](https://github.com/custom-components/weatheralerts) ☆`161`
-- Asynchronous Astro Weather Forecast for Home Assistant [mawinkler/astroweather](https://github.com/mawinkler/astroweather) ☆`162`
-- ColorfulClouds weather integration [fineemb/Colorfulclouds-weather](https://github.com/fineemb/Colorfulclouds-weather) ☆`157`
-- Gismeteo Weather Provider for Home Assistant [Limych/ha-gismeteo](https://github.com/Limych/ha-gismeteo) ☆`164`
-- Integrates weather data (measurements and forecasts) [hg1337/homeassistant-dwd](https://github.com/hg1337/homeassistant-dwd) ☆`137`
+- KNMI weather for the Netherlands via Weerlive [golles/ha-knmi](https://github.com/golles/ha-knmi) ☆`168`
+- US alerts from alerts.weather.gov [custom-components/weatheralerts](https://github.com/custom-components/weatheralerts) ☆`161`
+- Astronomy conditions from Met.no and Open-Meteo [mawinkler/astroweather](https://github.com/mawinkler/astroweather) ☆`162`
+- Caiyun forecast and the rest of its weather data [fineemb/Colorfulclouds-weather](https://github.com/fineemb/Colorfulclouds-weather) ☆`157`
+- Gismeteo forecast and sensors [Limych/ha-gismeteo](https://github.com/Limych/ha-gismeteo) ☆`164`
+- DWD station measurements and forecasts [hg1337/homeassistant-dwd](https://github.com/hg1337/homeassistant-dwd) ☆`137`
 - Feels-like temperature from temp, humidity, and wind [Limych/ha-apparent-temperature](https://github.com/Limych/ha-apparent-temperature) ☆`126`
-- Sensor that uses the OpenWeatherMap API to get [petergridge/openweathermaphistory](https://github.com/petergridge/openweathermaphistory) ☆`78`
+- OpenWeatherMap history, forecast, and observations [petergridge/openweathermaphistory](https://github.com/petergridge/openweathermaphistory) ☆`78`
 - Dutch rain from Buienalarm and Buienradar [aex351/home-assistant-neerslag-app](https://github.com/aex351/home-assistant-neerslag-app) ☆`89`
 - Says if the coming weather suits a car wash [Limych/ha-car_wash](https://github.com/Limych/ha-car_wash) ☆`92`
-- Italian Civil Protection weather [caiosweet/Home-Assistant-custom-components-DPC-Alert](https://github.com/caiosweet/Home-Assistant-custom-components-DPC-Alert) ☆`64`
-- Israel Meteorological Service (IMS) integration component [GuyKh/ims-custom-component](https://github.com/GuyKh/ims-custom-component) ☆`61`
-- Enables local support for Ambient Weather personal weather [tlskinneriv/awnet_local](https://github.com/tlskinneriv/awnet_local) ☆`42`
+- Italian civil protection alerts [caiosweet/Home-Assistant-custom-components-DPC-Alert](https://github.com/caiosweet/Home-Assistant-custom-components-DPC-Alert) ☆`64`
+- Israel Meteorological Service forecast and alerts [GuyKh/ims-custom-component](https://github.com/GuyKh/ims-custom-component) ☆`61`
+- Ambient Weather stations on the local network [tlskinneriv/awnet_local](https://github.com/tlskinneriv/awnet_local) ☆`42`
 - Nearest Narodmon sensors of a chosen type [Limych/ha-narodmon](https://github.com/Limych/ha-narodmon) ☆`41`
-- Integration that gives you weather info [Danieldiazi/homeassistant-meteogalicia](https://github.com/Danieldiazi/homeassistant-meteogalicia) ☆`22`
-- Clientraw weather parser (clientraw.txt) [pilotak/homeassistant-clientraw](https://github.com/pilotak/homeassistant-clientraw) ☆`19`
-- Uses official API to get [PiotrMachowski/Home-Assistant-custom-components-Burze.dzis.net](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Burze.dzis.net) ☆`42`
+- Forecast for a chosen Galician municipality [Danieldiazi/homeassistant-meteogalicia](https://github.com/Danieldiazi/homeassistant-meteogalicia) ☆`22`
+- Reads a weather station clientraw.txt file [pilotak/homeassistant-clientraw](https://github.com/pilotak/homeassistant-clientraw) ☆`19`
+- Polish weather warnings [PiotrMachowski/Home-Assistant-custom-components-Burze.dzis.net](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Burze.dzis.net) ☆`42`
 - Says if the forecast calls for a tire change [Limych/ha-snowtire](https://github.com/Limych/ha-snowtire) ☆`37`
 - Storm alerts on antistorm.eu [PiotrMachowski/Home-Assistant-custom-components-Antistorm](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Antistorm) ☆`17`
 ## Tools
 
-- Open source home automation that puts local control and privacy [home-assistant/core](https://github.com/home-assistant/core) ☆`92,781`
-- Control the system from AI assistants [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,347`
-- Visual editor for ESPHome displays [koosoli/ESPHomeDesigner](https://github.com/koosoli/ESPHomeDesigner) ☆`1,171`
-- Flash ESP devices in the browser [esphome/esp-web-tools](https://github.com/esphome/esp-web-tools) ☆`709`
-- Keep track of missing entities and actions in your config files [dummylabs/thewatchman](https://github.com/dummylabs/thewatchman) ☆`707`
-- Improved Backup Service that can Automatically Remove [jcwillox/hass-auto-backup](https://github.com/jcwillox/hass-auto-backup) ☆`468`
-- Configuration UI for Home Assistant [danielperna84/hass-configurator](https://github.com/danielperna84/hass-configurator) ☆`338`
-- NodeJS RESTful API which can be used to report the state [philhawthorne/ha-dockermon](https://github.com/philhawthorne/ha-dockermon) ☆`287`
-- Explore and analyse your Home Assistant data [robmarkcole/HASS-data-detective](https://github.com/robmarkcole/HASS-data-detective) ☆`208`
+- Local home automation that keeps control and privacy first [home-assistant/core](https://github.com/home-assistant/core) ☆`92,781`
+- Configures and automates from Claude, ChatGPT, and others [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,347`
+- Visual editor for ESPHome, e-paper, and HTTP displays [koosoli/ESPHomeDesigner](https://github.com/koosoli/ESPHomeDesigner) ☆`1,171`
+- Flashes ESP devices from the browser [esphome/esp-web-tools](https://github.com/esphome/esp-web-tools) ☆`709`
+- Reports missing entities and actions in YAML config [dummylabs/thewatchman](https://github.com/dummylabs/thewatchman) ☆`707`
+- Backups that exclude items, expire, and use generations [jcwillox/hass-auto-backup](https://github.com/jcwillox/hass-auto-backup) ☆`468`
+- Edits configuration files in the browser [danielperna84/hass-configurator](https://github.com/danielperna84/hass-configurator) ☆`338`
+- Docker container status, start, stop, pause, and restart [philhawthorne/ha-dockermon](https://github.com/philhawthorne/ha-dockermon) ☆`287`
+- Explores the recorder database from Python notebooks [robmarkcole/HASS-data-detective](https://github.com/robmarkcole/HASS-data-detective) ☆`208`
 ## Voice
 
-- Local voice satellite on an Echo Dot [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) ☆`1,784`
+- Local voice satellite on an old Echo, Alexa removed [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) ☆`1,784`
 - Local voice assistant for old Echo devices [wilbowes/EchoMuse](https://github.com/wilbowes/EchoMuse) ☆`1,648`
-- Conversation agent that controls devices [jekalmin/extended_openai_conversation](https://github.com/jekalmin/extended_openai_conversation) ☆`1,465`
-- Local voice firmware for the Echo Show 5 [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) ☆`1,009`
-- Home Assistant Voice PE [esphome/home-assistant-voice-pe](https://github.com/esphome/home-assistant-voice-pe) ☆`792`
+- OpenAI agent that calls services [jekalmin/extended_openai_conversation](https://github.com/jekalmin/extended_openai_conversation) ☆`1,465`
+- Linux firmware that replaces Alexa on Echo devices [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) ☆`1,009`
+- ESPHome firmware for the Voice Preview Edition [esphome/home-assistant-voice-pe](https://github.com/esphome/home-assistant-voice-pe) ☆`792`
 - Suggests automations for new devices with AI [ITSpecialist111/ai_automation_suggester](https://github.com/ITSpecialist111/ai_automation_suggester) ☆`815`
 - Speech from Microsoft Edge, no API key [hasscc/hass-edge-tts](https://github.com/hasscc/hass-edge-tts) ☆`491`
 - Wyoming server for speech to text [OHF-Voice/wyoming-faster-whisper](https://github.com/OHF-Voice/wyoming-faster-whisper) ☆`422`
 - Wyoming protocol server for Piper text to speech system [OHF-Voice/wyoming-piper](https://github.com/OHF-Voice/wyoming-piper) ☆`231`
-- Control devices from Tmall Genie, Xiaoai, and Xiaodu speakers [Blear/HassLife](https://github.com/Blear/HassLife) ☆`221`
+- Controls devices from Tmall Genie, Xiaoai, and Xiaodu speakers [Blear/HassLife](https://github.com/Blear/HassLife) ☆`221`
 - Wyoming server for wake word detection [rhasspy/wyoming-openwakeword](https://github.com/rhasspy/wyoming-openwakeword) ☆`210`
-- Integration for RHVoice - a local text-to-speech engine. [definitio/ha-rhvoice](https://github.com/definitio/ha-rhvoice) ☆`54`
+- Reads text aloud through a local RHVoice server [definitio/ha-rhvoice](https://github.com/definitio/ha-rhvoice) ☆`54`
 
 
 ---
@@ -1183,7 +1183,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. Open source home automation that puts local control and privacy [home-assistant/core](https://github.com/home-assistant/core) ☆`92,781`
+1. Local home automation that keeps control and privacy first [home-assistant/core](https://github.com/home-assistant/core) ☆`92,781`
 1. NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,312`
 1. Local firmware for ESP8266 and ESP32 devices [arendst/Tasmota](https://github.com/arendst/Tasmota) ☆`25,066`
 1. Official Xiaomi Home devices [XiaoMi/ha_xiaomi_home](https://github.com/XiaoMi/ha_xiaomi_home) ☆`22,408`
@@ -1192,7 +1192,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Controls ESP32, ESP8266, BK72xx, and RP2040 from config files [esphome/esphome](https://github.com/esphome/esphome) ☆`12,251`
 1. Cloud replacement for vacuum robots enabling local-only operation [Hypfer/Valetudo](https://github.com/Hypfer/Valetudo) ☆`10,113`
 1. Wi-Fi motion sensing for ESP32 [francescopace/espectre](https://github.com/francescopace/espectre) ☆`9,942`
-1. Control the system from AI assistants [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,347`
+1. Configures and automates from Claude, ChatGPT, and others [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,347`
 1. Installs, updates, and finds custom integrations [hacs/integration](https://github.com/hacs/integration) ☆`7,905`
 1. Xiaomi devices over Wi-Fi, BLE, and Zigbee [al-one/hass-xiaomi-miot](https://github.com/al-one/hass-xiaomi-miot) ☆`6,295`
 1. NVR that streams cameras to HomeKit, Google Home, and Alexa [koush/scrypted](https://github.com/koush/scrypted) ☆`6,078`
@@ -1237,7 +1237,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Applies CSS to cards and other frontend parts [thomasloven/lovelace-card-mod](https://github.com/thomasloven/lovelace-card-mod) ☆`1,871`
 1. Browser as a player, camera, and dashboard [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) ☆`1,863`
 1. Fills cards with entities that match a filter [thomasloven/lovelace-auto-entities](https://github.com/thomasloven/lovelace-auto-entities) ☆`1,848`
-1. Local voice satellite on an Echo Dot [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) ☆`1,784`
+1. Local voice satellite on an old Echo, Alexa removed [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) ☆`1,784`
 1. Minimalistic media card for Home Assistant Lovelace UI [kalkih/mini-media-player](https://github.com/kalkih/mini-media-player) ☆`1,736`
 1. Community app repository, added by default [hassio-addons/repository](https://github.com/hassio-addons/repository) ☆`1,720`
 1. Touch panel kiosk for a Linux device [leukipp/touchkio](https://github.com/leukipp/touchkio) ☆`1,720`
@@ -1252,7 +1252,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Controls Samsung appliances over the LAN, with no cloud [mbillow/localthings](https://github.com/mbillow/localthings) ☆`1,527`
 1. Personal config with 500+ automations [geekofweek/homeassistant](https://github.com/geekofweek/homeassistant) ☆`1,492`
 1. Importable automation blueprints, maintained as a set [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,485`
-1. Conversation agent that controls devices [jekalmin/extended_openai_conversation](https://github.com/jekalmin/extended_openai_conversation) ☆`1,465`
+1. OpenAI agent that calls services [jekalmin/extended_openai_conversation](https://github.com/jekalmin/extended_openai_conversation) ☆`1,465`
 1. UI and API to train and run facial recognition [jakowenko/double-take](https://github.com/jakowenko/double-take) ☆`1,448`
 1. Vacuum maps [PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) ☆`1,439`
 1. Eufy cameras, doorbells, and sensors, no longer updated [fuatakgun/eufy_security](https://github.com/fuatakgun/eufy_security) ☆`1,415`
@@ -1274,7 +1274,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Power flow card, extended from the official one [flixlix/power-flow-card-plus](https://github.com/flixlix/power-flow-card-plus) ☆`1,227`
 1. Python automations, with state bound to variables [custom-components/pyscript](https://github.com/custom-components/pyscript) ☆`1,202`
 1. OpenID Connect authentication provider [christiaangoossens/hass-oidc-auth](https://github.com/christiaangoossens/hass-oidc-auth) ☆`1,199`
-1. Visual editor for ESPHome displays [koosoli/ESPHomeDesigner](https://github.com/koosoli/ESPHomeDesigner) ☆`1,171`
+1. Visual editor for ESPHome, e-paper, and HTTP displays [koosoli/ESPHomeDesigner](https://github.com/koosoli/ESPHomeDesigner) ☆`1,171`
 1. Anker Solix batteries and inverters via the Anker cloud [thomluther/ha-anker-solix](https://github.com/thomluther/ha-anker-solix) ☆`1,146`
 1. Brand icons you call with the phu: prefix [elax46/custom-brand-icons](https://github.com/elax46/custom-brand-icons) ☆`1,134`
 1. Remotes drawn to look like the physical ones [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,122`
@@ -1292,24 +1292,24 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 > Updated in the last two months, and still under the star threshold. Newest first.
 
 1. (HACS) integration for Hella's ONYX.CENTER [muhlba91/onyx-homeassistant-integration](https://github.com/muhlba91/onyx-homeassistant-integration) ☆`13`
-1. Displays downloads information provided by the MyJDownloader [Nyaran/myjdownloader-card](https://github.com/Nyaran/myjdownloader-card) ☆`14`
-1. SIP phone component for ESPHome and ESP32: SIP/SDP/RTP [n-IA-hane/esphome-voip-stack](https://github.com/n-IA-hane/esphome-voip-stack) ☆`14`
-1. HIQ-Home Integration for Home Assistant HACS Store [killer0071234/ha-hiq](https://github.com/killer0071234/ha-hiq) ☆`6`
-1. ESPHome component MQ sensor [ananyevgv/esphome-components](https://github.com/ananyevgv/esphome-components) ☆`6`
+1. JDownloader downloads, speed limit, play, and pause [Nyaran/myjdownloader-card](https://github.com/Nyaran/myjdownloader-card) ☆`14`
+1. ESP32 SIP phone with calls and optional video [n-IA-hane/esphome-voip-stack](https://github.com/n-IA-hane/esphome-voip-stack) ☆`14`
+1. Local HIQ lights, blinds, climate, and scenes [killer0071234/ha-hiq](https://github.com/killer0071234/ha-hiq) ☆`6`
+1. Gas, particle, touch, wind, and radiation sensors [ananyevgv/esphome-components](https://github.com/ananyevgv/esphome-components) ☆`6`
 1. Som Energia for Home Assistant [hectorespert/som-energia-hass](https://github.com/hectorespert/som-energia-hass) ☆`10`
-1. QuestDB State Storage (QSS) store entity states inside a QuestDB. [CM000n/qss](https://github.com/CM000n/qss) ☆`12`
+1. Stores entity states in QuestDB [CM000n/qss](https://github.com/CM000n/qss) ☆`12`
 1. Home Assistant custom component for GCE Ecodevices RT2 [pcourbin/ecodevices_rt2](https://github.com/pcourbin/ecodevices_rt2) ☆`11`
 1. Components reads statistics from a The Things [cyberjunky/home-assistant-ttn_gateway](https://github.com/cyberjunky/home-assistant-ttn_gateway) ☆`2`
-1. Reads and displays the boiler status values [cyberjunky/home-assistant-toon_boilerstatus](https://github.com/cyberjunky/home-assistant-toon_boilerstatus) ☆`14`
-1. ESPHome: Dynamic 'on-time' component [hostcc/esphome-component-dynamic-on-time](https://github.com/hostcc/esphome-component-dynamic-on-time) ☆`9`
-1. ESPHome component for Omron Bluetooth blood pressure monitors [dzikus/esphome-omron](https://github.com/dzikus/esphome-omron) ☆`4`
-1. Integration for XY Screens, See Max (and others?) [rrooggiieerr/homeassistant-xyscreens](https://github.com/rrooggiieerr/homeassistant-xyscreens) ☆`6`
-1. Provides realtime catalan beach & bathing data from gencat [tamaygz/ha-catalunya-beaches](https://github.com/tamaygz/ha-catalunya-beaches) ☆`1`
-1. ESPHome external components: Itho ventilation, MiLight/MiBoxer [hencou/esphome_components](https://github.com/hencou/esphome_components) ☆`1`
-1. Integration for Senertec energy units. [Kleinrotti/hass-senertec](https://github.com/Kleinrotti/hass-senertec) ☆`3`
-1. Add-on: Bridge Clipsal C-Bus lighting systems [dougrathbone/cgateweb-homeassistant](https://github.com/dougrathbone/cgateweb-homeassistant) ☆`6`
-1. Custom entity rows that prevent users from unlocking a lock [frozenwizard/onlylocklock](https://github.com/frozenwizard/onlylocklock) ☆`4`
-1. Simple clock widget using Japanese Kanji for date [sopelj/lovelace-kanji-clock-card](https://github.com/sopelj/lovelace-kanji-clock-card) ☆`4`
+1. Rooted Toon boiler temperature and pressure [cyberjunky/home-assistant-toon_boilerstatus](https://github.com/cyberjunky/home-assistant-toon_boilerstatus) ☆`14`
+1. ESPHome schedule whose time can change [hostcc/esphome-component-dynamic-on-time](https://github.com/hostcc/esphome-component-dynamic-on-time) ☆`9`
+1. Reads an Omron blood pressure cuff over BLE [dzikus/esphome-omron](https://github.com/dzikus/esphome-omron) ☆`4`
+1. XY Screens and See Max projector screens and lifts [rrooggiieerr/homeassistant-xyscreens](https://github.com/rrooggiieerr/homeassistant-xyscreens) ☆`6`
+1. Catalan beach water, weather, and safety [tamaygz/ha-catalunya-beaches](https://github.com/tamaygz/ha-catalunya-beaches) ☆`1`
+1. Itho fans, MiLight, LD2410S, DCF77, and an I2C sniffer [hencou/esphome_components](https://github.com/hencou/esphome_components) ☆`1`
+1. Read-only sensors for Senertec Dachs heating units [Kleinrotti/hass-senertec](https://github.com/Kleinrotti/hass-senertec) ☆`3`
+1. Add-on that bridges Clipsal C-Bus to MQTT [dougrathbone/cgateweb-homeassistant](https://github.com/dougrathbone/cgateweb-homeassistant) ☆`6`
+1. Rows that allow lock, close, or arm, not the reverse [frozenwizard/onlylocklock](https://github.com/frozenwizard/onlylocklock) ☆`4`
+1. Clock card with the date and time in kanji [sopelj/lovelace-kanji-clock-card](https://github.com/sopelj/lovelace-kanji-clock-card) ☆`4`
 1. ESPHome component for Oclean toothbrushes: battery, dock state [dzikus/esphome-oclean](https://github.com/dzikus/esphome-oclean) ☆`2`
 1. Provides sensors for multiple wind turbines [jobvk/Home-Assistant-Windcentrale](https://github.com/jobvk/Home-Assistant-Windcentrale) ☆`14`
 1. Feed recently added tv shows and movies to the "Upcoming [boralyl/kodi-recently-added](https://github.com/boralyl/kodi-recently-added) ☆`13`
