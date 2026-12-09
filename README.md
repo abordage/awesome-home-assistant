@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-home-assistant?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-835-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-833-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-home-assistant?color=blue)](https://github.com/abordage/awesome-home-assistant/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-611,951-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-611,681-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-home-assistant)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -552,8 +552,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="integrations--bridges"></a>
 **Bridges**
 
-- Local firmware for ESP8266 and ESP32 devices [arendst/Tasmota](https://github.com/arendst/Tasmota) ☆`25,066`
-- Bridges Zigbee devices to MQTT, with no vendor hub [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,901`
+- Local firmware for ESP8266 and ESP32 devices [arendst/Tasmota](https://github.com/arendst/Tasmota) ☆`25,067`
+- Bridges Zigbee devices to MQTT, with no vendor hub [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,903`
 - MQTT gateway for 433MHz, IR, and BLE [1technophile/OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) ☆`4,137`
 - Controls climate, media players, fans, and lights over infrared [smartHomeHub/SmartIR](https://github.com/smartHomeHub/SmartIR) ☆`2,880`
 - Milight gateway replacement for an ESP8266 or ESP32 [sidoh/esp8266_milight_hub](https://github.com/sidoh/esp8266_milight_hub) ☆`1,051`
@@ -591,8 +591,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="integrations--cameras"></a>
 **Cameras**
 
-- NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,312`
-- Low-latency camera streaming gateway [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`14,845`
+- NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,344`
+- Low-latency camera streaming gateway [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`14,860`
 - NVR that streams cameras to HomeKit, Google Home, and Alexa [koush/scrypted](https://github.com/koush/scrypted) ☆`6,083`
 - Real-time camera streams over WebRTC [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) ☆`2,221`
 - Adds Tapo cameras, doorbells, and chimes [JurajNyiri/HomeAssistant-Tapo-Control](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control) ☆`2,091`
@@ -612,7 +612,6 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Detects people with a thermal sensor and shows the image [TheRealWaldo/thermal](https://github.com/TheRealWaldo/thermal) ☆`77`
 - Camera that shows a QR code [DeerMaximum/QR-Code-Generator](https://github.com/DeerMaximum/QR-Code-Generator) ☆`62`
 - Camera that stores frames and plays them as MJPEG [evilmarty/mjpeg-timelapse](https://github.com/evilmarty/mjpeg-timelapse) ☆`29`
-- Shows and controls Shinobi NVR cameras [elad-bar/ha-shinobi](https://github.com/elad-bar/ha-shinobi) ☆`54`
 - Beward doorbells as camera and sensor entities [Limych/ha-beward](https://github.com/Limych/ha-beward) ☆`26`
 - Color detection in camera images [NickM-27/swatch-hass-integration](https://github.com/NickM-27/swatch-hass-integration) ☆`16`
 
@@ -743,20 +742,20 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Reads a meter pulse LED with an ESPHome sensor [klaasnicolaas/home-assistant-glow](https://github.com/klaasnicolaas/home-assistant-glow) ☆`1,284`
 - Anker Solix batteries and inverters via the Anker cloud [thomluther/ha-anker-solix](https://github.com/thomluther/ha-anker-solix) ☆`1,147`
 - UK Octopus electricity and gas tariffs [BottlecapDave/HomeAssistant-OctopusEnergy](https://github.com/BottlecapDave/HomeAssistant-OctopusEnergy) ☆`1,060`
+- Controls local evcc solar charging for an EV [marq24/ha-evcc](https://github.com/marq24/ha-evcc) ☆`1,000`
 - EcoFlow stations through the EcoFlow cloud [tolwi/hassio-ecoflow-cloud](https://github.com/tolwi/hassio-ecoflow-cloud) ☆`936`
 - Huawei solar inverters over Modbus [wlcrs/huawei_solar](https://github.com/wlcrs/huawei_solar) ☆`957`
-- Controls local evcc solar charging for an EV [marq24/ha-evcc](https://github.com/marq24/ha-evcc) ☆`1,000`
 - Minute-by-minute power from an Emporia Vue [magico13/ha-emporia-vue](https://github.com/magico13/ha-emporia-vue) ☆`769`
 - Solarman stick loggers over Modbus TCP [davidrapan/ha-solarman](https://github.com/davidrapan/ha-solarman) ☆`564`
-- Nordic, Baltic, and part of Western Europe spot prices [custom-components/nordpool](https://github.com/custom-components/nordpool) ☆`581`
 - Local Modbus for SolaX, Solis, Growatt, and Sofar [wills106/homeassistant-solax-modbus](https://github.com/wills106/homeassistant-solax-modbus) ☆`540`
+- Nordic, Baltic, and part of Western Europe spot prices [custom-components/nordpool](https://github.com/custom-components/nordpool) ☆`581`
 - Solcast PV forecast, with shading dampening [BJReplay/ha-solcast-solar](https://github.com/BJReplay/ha-solcast-solar) ☆`486`
 - Local EcoFlow stations and chargers over Bluetooth [rabits/ha-ef-ble](https://github.com/rabits/ha-ef-ble) ☆`451`
 - Reads one SolarEdge inverter over Modbus [binsentsu/home-assistant-solaredge-modbus](https://github.com/binsentsu/home-assistant-solaredge-modbus) ☆`423`
 - Local FoxESS H-series inverters and derivatives, no cloud [nathanmarlor/foxess_modbus](https://github.com/nathanmarlor/foxess_modbus) ☆`357`
 - Hoymiles inverters over Wi-Fi [suaveolent/ha-hoymiles-wifi](https://github.com/suaveolent/ha-hoymiles-wifi) ☆`364`
-- Spanish Datadis use, generation, and peak power [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) ☆`342`
 - SolarEdge inverters, meters, and batteries [WillCodeForCats/solaredge-modbus-multi](https://github.com/WillCodeForCats/solaredge-modbus-multi) ☆`345`
+- Spanish Datadis use, generation, and peak power [uvejota/homeassistant-edata](https://github.com/uvejota/homeassistant-edata) ☆`342`
 - Solis inverters via the unstable SolisCloud API [hultenvp/solis-sensor](https://github.com/hultenvp/solis-sensor) ☆`335`
 - Reads a Victron GX over Modbus TCP [sfstar/hass-victron](https://github.com/sfstar/hass-victron) ☆`324`
 - Electricity prices from the EPEX Spot exchange [mampfes/ha_epex_spot](https://github.com/mampfes/ha_epex_spot) ☆`326`
@@ -881,7 +880,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 <a id="integrations--media"></a>
 **Media**
 
-- Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,437`
+- Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,438`
 - Amazon Echo control through the unofficial API [alandtse/alexa_media_player](https://github.com/alandtse/alexa_media_player) ☆`2,019`
 - Yandex speakers, local or cloud by model [AlexxIT/YandexStation](https://github.com/AlexxIT/YandexStation) ☆`2,038`
 - Browser as a player, camera, and dashboard [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) ☆`1,863`
@@ -891,7 +890,6 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Google Home and Nest speakers: alarms, timers and Bluetooth [leikoilja/ha-google-home](https://github.com/leikoilja/ha-google-home) ☆`581`
 - Keeps a dashboard on a Chromecast display [b0mbays/continuously_casting_dashboards](https://github.com/b0mbays/continuously_casting_dashboards) ☆`533`
 - YouTube Music on a chosen media player [KoljaWindeler/ytube_music_player](https://github.com/KoljaWindeler/ytube_music_player) ☆`402`
-- Casts a web page to a Chromecast [AlexxIT/DashCast](https://github.com/AlexxIT/DashCast) ☆`280`
 - Media player from on, off, and play actions [Sennevds/media_player.template](https://github.com/Sennevds/media_player.template) ☆`152`
 - Shairport Sync player over MQTT [parautenbach/hass-shairport-sync](https://github.com/parautenbach/hass-shairport-sync) ☆`123`
 - Yamaha receivers over the YNCA protocol [mvdwetering/yamaha_ynca](https://github.com/mvdwetering/yamaha_ynca) ☆`117`
@@ -1152,7 +1150,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Storm alerts on antistorm.eu [PiotrMachowski/Home-Assistant-custom-components-Antistorm](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Antistorm) ☆`17`
 ## Tools
 
-- Local home automation that keeps control and privacy first [home-assistant/core](https://github.com/home-assistant/core) ☆`92,781`
+- Local home automation that keeps control and privacy first [home-assistant/core](https://github.com/home-assistant/core) ☆`92,794`
 - Configures and automates from Claude, ChatGPT, and others [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,347`
 - Visual editor for ESPHome, e-paper, and HTTP displays [koosoli/ESPHomeDesigner](https://github.com/koosoli/ESPHomeDesigner) ☆`1,172`
 - Flashes ESP devices from the browser [esphome/esp-web-tools](https://github.com/esphome/esp-web-tools) ☆`709`
@@ -1183,12 +1181,12 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. Local home automation that keeps control and privacy first [home-assistant/core](https://github.com/home-assistant/core) ☆`92,781`
-1. NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,312`
-1. Local firmware for ESP8266 and ESP32 devices [arendst/Tasmota](https://github.com/arendst/Tasmota) ☆`25,066`
+1. Local home automation that keeps control and privacy first [home-assistant/core](https://github.com/home-assistant/core) ☆`92,794`
+1. NVR with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`38,344`
+1. Local firmware for ESP8266 and ESP32 devices [arendst/Tasmota](https://github.com/arendst/Tasmota) ☆`25,067`
 1. Official Xiaomi Home devices [XiaoMi/ha_xiaomi_home](https://github.com/XiaoMi/ha_xiaomi_home) ☆`22,410`
-1. Bridges Zigbee devices to MQTT, with no vendor hub [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,901`
-1. Low-latency camera streaming gateway [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`14,845`
+1. Bridges Zigbee devices to MQTT, with no vendor hub [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,903`
+1. Low-latency camera streaming gateway [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`14,860`
 1. Controls ESP32, ESP8266, BK72xx, and RP2040 from config files [esphome/esphome](https://github.com/esphome/esphome) ☆`12,251`
 1. Cloud replacement for vacuum robots enabling local-only operation [Hypfer/Valetudo](https://github.com/Hypfer/Valetudo) ☆`10,119`
 1. Wi-Fi motion sensing for ESP32 [francescopace/espectre](https://github.com/francescopace/espectre) ☆`9,951`
@@ -1205,7 +1203,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Line graph and the current value of a sensor [kalkih/mini-graph-card](https://github.com/kalkih/mini-graph-card) ☆`3,929`
 1. Local Tuya devices over Wi-Fi, without the cloud [make-all/tuya-local](https://github.com/make-all/tuya-local) ☆`3,840`
 1. Adjusts light brightness and color from the sun [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting) ☆`3,622`
-1. Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,437`
+1. Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,438`
 1. Sonoff eWeLink devices over LAN or the cloud [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) ☆`3,368`
 1. Android kiosk with voice, music, and a photo screen [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite) ☆`3,318`
 1. Custom dashboard, now continued in a fork [matt8707/ha-fusion](https://github.com/matt8707/ha-fusion) ☆`3,023`
@@ -1278,8 +1276,8 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Anker Solix batteries and inverters via the Anker cloud [thomluther/ha-anker-solix](https://github.com/thomluther/ha-anker-solix) ☆`1,147`
 1. Brand icons you call with the phu: prefix [elax46/custom-brand-icons](https://github.com/elax46/custom-brand-icons) ☆`1,134`
 1. Remotes drawn to look like the physical ones [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,122`
-1. Exposes Home Assistant devices to Alice and Marusia [dext0r/yandex_smart_home](https://github.com/dext0r/yandex_smart_home) ☆`1,106`
 1. Replays lights and covers from past days [slashback100/presence_simulation](https://github.com/slashback100/presence_simulation) ☆`1,106`
+1. Exposes Home Assistant devices to Alice and Marusia [dext0r/yandex_smart_home](https://github.com/dext0r/yandex_smart_home) ☆`1,106`
 1. Frosted glass theme in light or dark [wessamlauf/homeassistant-frosted-glass-themes](https://github.com/wessamlauf/homeassistant-frosted-glass-themes) ☆`1,088`
 1. Shows production, storage, and use in 2.5D [ReikanYsora/Helios](https://github.com/ReikanYsora/Helios) ☆`1,084`
 1. Controls entities from a Stream Deck and shows state [cgiesche/streamdeck-homeassistant](https://github.com/cgiesche/streamdeck-homeassistant) ☆`1,068`
@@ -1292,6 +1290,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 > Updated in the last two months, and still under the star threshold. Newest first.
 
 1. Wrapper around the Novafos KMD water metering data [kpoppel/homeassistant-novafos](https://github.com/kpoppel/homeassistant-novafos) ☆`13`
+1. HA Integration for Centro Funzionale Regione Toscana [shogunxam/Home-Assistant-custom-components-cfr-toscana](https://github.com/shogunxam/Home-Assistant-custom-components-cfr-toscana) ☆`7`
 1. Hella ONYX covers, lights, and sensors [muhlba91/onyx-homeassistant-integration](https://github.com/muhlba91/onyx-homeassistant-integration) ☆`13`
 1. JDownloader downloads, speed limit, play, and pause [Nyaran/myjdownloader-card](https://github.com/Nyaran/myjdownloader-card) ☆`14`
 1. ESP32 SIP phone with calls and optional video [n-IA-hane/esphome-voip-stack](https://github.com/n-IA-hane/esphome-voip-stack) ☆`14`
@@ -1340,7 +1339,6 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Meter readings from an EMU M-Bus Center [redlukas/emu_mbus_center](https://github.com/redlukas/emu_mbus_center) ☆`5`
 1. ERDI laser distance over UART [ErdiTech/erdi-lrf-home-assistant](https://github.com/ErdiTech/erdi-lrf-home-assistant) ☆`0`
 1. Blue theme with semi-transparent cards [3ative/3ative-blue-theme](https://github.com/3ative/3ative-blue-theme) ☆`8`
-1. Centrometal boilers through the CM WiFi-Box [9a4gl/hass-centrometal-boiler](https://github.com/9a4gl/hass-centrometal-boiler) ☆`13`
 
 
 
