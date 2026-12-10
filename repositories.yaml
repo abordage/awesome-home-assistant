@@ -516,6 +516,7 @@ categories:
             description: "Builds a dashboard from your rooms and devices"
       - name: Icons
         repos:
+          - url: https://github.com/animaraicons/animara-free-sampler
           - url: https://github.com/arallsopp/hass-hue-icons
             description: "Additional vector icons to model Philips Hue bulbs"
           - url: https://github.com/benct/lovelace-battery-entity-row
