@@ -424,8 +424,6 @@ categories:
             description: "Australian rain radar that pans and zooms"
           - url: https://github.com/mindfreeze/ha-sankey-chart
             description: "Sankey chart of flows between numeric entities"
-          - url: https://github.com/mlamberts78/weather-chart-card
-            description: "Weather chart, no longer maintained"
           - url: https://github.com/rianadon/timer-bar-card
             description: "Progress bar for timers and timed devices"
           - url: https://github.com/romrider/apexcharts-card
@@ -478,8 +476,6 @@ categories:
           - url: https://github.com/lozzd/octopus-energy-rates-card
             description: "Octopus Energy prices for each half hour"
           - url: https://github.com/reptilex/tesla-style-solar-power-card
-          - url: https://github.com/saniho/content-card-linky
-            description: "Linky card, replaced by MyElectricalData"
           - url: https://github.com/sese-schneider/ha-energy-overview-card
             description: "Voltage, current, power, and frequency"
           - url: https://github.com/slipx06/sunsynk-power-flow-card
@@ -705,8 +701,6 @@ categories:
           - url: https://github.com/basnijholt/lovelace-ios-light-mode-theme
           - url: https://github.com/basnijholt/lovelace-ios-themes
             description: "Themes inspired by iOS Dark and Light Mode"
-          - url: https://github.com/bbbenji/synthwave-hass
-            description: "Synthwave theme, no longer maintained"
           - url: https://github.com/catppuccin/home-assistant
           - url: https://github.com/chaptergy/noctis-grey
           - url: https://github.com/coltondick/nordic-theme-main
@@ -770,8 +764,6 @@ categories:
           - url: https://github.com/piitaya/lovelace-mushroom-themes
             description: "Only the square and shadow Mushroom themes"
           - url: https://github.com/poeschl/slate_red
-          - url: https://github.com/qiz-li/lovelace-soft-ui
-            description: "Neumorphic theme, no longer maintained"
           - url: https://github.com/robinwittebol/whatsapp-theme
             description: "Light and dark theme in WhatsApp colors"
           - url: https://github.com/seangreen2/slate_theme
@@ -1008,8 +1000,6 @@ categories:
           - url: https://github.com/adamoutler/anycubic-homeassistant
             description: "Controls Anycubic Mono X and Mono SE printers"
           - url: https://github.com/andre0512/hon
-          - url: https://github.com/astrandb/miele
-            description: "Unmaintained Miele integration, replaced by core"
           - url: https://github.com/banto6/haier
             description: "Connects Haier smart-home devices"
           - url: https://github.com/chris-mc1/homeconnect_local_hass
@@ -1037,8 +1027,6 @@ categories:
             description: "Reads and controls Electrolux and AEG Wellbeing devices"
           - url: https://github.com/kongo09/philips-airpurifier-coap
             description: "Philips purifiers and humidifiers over local CoAP"
-          - url: https://github.com/marcolivierarsenault/moonraker-home-assistant
-            description: "Klipper via Moonraker, unmaintained"
           - url: https://github.com/mauro-midolo/homeassistant_electrolux_status
           - url: https://github.com/mbillow/localthings
             description: "Controls Samsung appliances over the LAN, with no cloud"
@@ -1172,8 +1160,6 @@ categories:
           - url: https://github.com/c1pher-cn/homeassistan-ezviz
           - url: https://github.com/deermaximum/qr-code-generator
             description: "Camera that shows a QR code"
-          - url: https://github.com/elad-bar/ha-blueiris
-            description: "Blue Iris cameras and sensors, author no longer maintains"
           - url: https://github.com/elad-bar/ha-shinobi
             description: "Shows and controls Shinobi NVR cameras"
           - url: https://github.com/evilmarty/mjpeg-timelapse
@@ -1181,8 +1167,6 @@ categories:
           - url: https://github.com/eyalcha/thermal
           - url: https://github.com/felipecrs/hass-expose-camera-stream-source
             description: "Camera stream URL for go2rtc and Frigate"
-          - url: https://github.com/fuatakgun/eufy_security
-            description: "Eufy cameras, doorbells, and sensors, no longer updated"
           - url: https://github.com/jakowenko/double-take
             description: "UI and API to train and run facial recognition"
           - url: https://github.com/jurajnyiri/homeassistant-tapo-control
@@ -1702,8 +1686,6 @@ categories:
             description: "Local SAJ R5, Sununo, Suntrio, and Zonneplan"
           - url: https://github.com/wlcrs/huawei_solar
             description: "Huawei solar inverters over Modbus"
-          - url: https://github.com/zigul/homeassistant-cezdistribuce
-            description: "CEZ HDO windows, replaced by ha_cez_distribuce"
           - url: https://github.com/zsbt/hass-w1000-portal
       - name: Finance
         repos:
@@ -1732,8 +1714,6 @@ categories:
           - url: https://github.com/edwork/homeassistant-peloton-sensor
             description: "integration for Peloton: live workout sensors"
           - url: https://github.com/guylewin/home-assistant-lifetime-fitness
-          - url: https://github.com/iatkachenko/ha-sleepasandroid
-            description: "Sleep as Android events, replaced by core HA"
           - url: https://github.com/jcgoette/baby_buddy_homeassistant
             description: "Baby Buddy sensors, timers, and data entries"
           - url: https://github.com/jxlarrea/ha-emfitqs
@@ -1828,8 +1808,6 @@ categories:
           - url: https://github.com/dylandoamaral/trakt-integration
             description: "Trakt calendar for the upcoming media card"
           - url: https://github.com/exkajfash/media_player.elkoep_lara
-          - url: https://github.com/fondberg/spotcast
-            description: "Spotify on Chromecast and Connect devices, abandoned"
           - url: https://github.com/gcorgnet/sensor.emby_upcoming_media
           - url: https://github.com/giachello/beoplay
             description: "Bang & Olufsen speakers and TVs from 2015 on"
@@ -2103,8 +2081,6 @@ categories:
           - url: https://github.com/freakshock88/hass-populartimes
           - url: https://github.com/frenck/spook
             description: "Finds broken automations, devices, and entities"
-          - url: https://github.com/freol35241/ltss
-            description: "Long-term sensor history in TimescaleDB, unmaintained"
           - url: https://github.com/garbled1/balboa_homeassistan
           - url: https://github.com/geoffreylagaisse/hass-microsoft-graph
             description: "Teams availability of the signed-in user"
@@ -2248,8 +2224,6 @@ categories:
             description: "PetKit feeders, fountains, and litter boxes"
           - url: https://github.com/robmarkcole/hass-amazon-rekognition
           - url: https://github.com/robmarkcole/hass-machinebox-classificationbox
-          - url: https://github.com/rogerselwyn/o365-homeassistant
-            description: "Office 365 calendar, mail, and tasks, deprecated"
           - url: https://github.com/ronnywinkler/homeassistant.homey
           - url: https://github.com/rospogrigio/localtuya
             description: "Local Tuya switches, lights, covers, fans, and climate"
@@ -2273,8 +2247,6 @@ categories:
           - url: https://github.com/sha-darim/brandriskute
           - url: https://github.com/shogunxam/home-assistant-custom-components-cfr-toscana
           - url: https://github.com/shutupflanders/sensor.moneydashboard
-          - url: https://github.com/sian-lee-sa/home-assistant-switch-manager
-            description: "Wireless switch actions, now deprecated"
           - url: https://github.com/slg/home-assistant-whatpulse
           - url: https://github.com/snarky-snark/home-assistant-variables
             description: "Variables set by hand, a template, or SQL"
@@ -2391,8 +2363,6 @@ categories:
           - url: https://github.com/amitfin/oref_alert
             description: "Israeli Home Front Command alerts and a map"
           - url: https://github.com/and3rsl/visonicalarm-for-hassio
-          - url: https://github.com/augustas2/eldes
-            description: "Eldes alarm panels, no longer maintained"
           - url: https://github.com/caronc/ha-ultrasync
             description: "Interlogix ZeroWire, xGen, and Hills ComNav panels"
           - url: https://github.com/cyberjunky/home-assistant-p2000
