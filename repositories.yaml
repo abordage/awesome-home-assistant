@@ -1221,7 +1221,7 @@ categories:
           - url: https://github.com/custom-components/zaptec
             description: "Zaptec chargers through the Zaptec cloud"
           - url: https://github.com/dahlb/ha_kia_hyundai
-          - url: https://github.com/drakhart/ha-super-soco-custom
+          - url: https://github.com/drakhart/ha-vmoto-super-soco
             description: "Reads Vmoto and Super Soco power, battery, and location"
           - url: https://github.com/durgnomis-drol/ha_toyota
             description: "Toyota vehicles in Europe, development stopped"
@@ -1423,7 +1423,7 @@ categories:
             description: "OJ Microline floor thermostats"
           - url: https://github.com/robertd502/home-assistant-flair
             description: "Flair vents, pucks, and rooms"
-          - url: https://github.com/robhofmann/homeassistant-greeclimatecomponent
+          - url: https://github.com/hass-gree/gree-climate
             description: "Controls Gree-protocol air conditioners on the LAN or cloud"
           - url: https://github.com/rsnodgrass/hass-lunos
             description: "Controls LUNOS heat-recovery fans through relays"
@@ -1615,9 +1615,9 @@ categories:
             description: "Dutch fuel prices from UnitedConsumers"
           - url: https://github.com/miguelangellv/balance_neto
             description: "Hourly net billing for Spanish solar exports"
-          - url: https://github.com/miguelangellv/gas_station_spain
+          - url: https://github.com/miguelangellv/ha-gas-station-spain
             description: "Fuel prices at gas stations in Spain"
-          - url: https://github.com/miguelangellv/octopus_spain
+          - url: https://github.com/miguelangellv/ha-octopus-spain
             description: "Spanish Octopus bills and the Solar Wallet"
           - url: https://github.com/mletenay/home-assistant-goodwe-inverter
             description: "Experimental GoodWe EMS and Eco charge modes"
@@ -1686,7 +1686,7 @@ categories:
             description: "SolarEdge inverters, meters, and batteries"
           - url: https://github.com/wills106/homeassistant-solax-modbus
             description: "Local Modbus for SolaX, Solis, Growatt, and Sofar"
-          - url: https://github.com/wimb0/home-assistant-saj-modbus
+          - url: https://github.com/wimb0/home-assistant-saj-r5-modbus
             description: "Local SAJ R5, Sununo, Suntrio, and Zonneplan"
           - url: https://github.com/wlcrs/huawei_solar
             description: "Huawei solar inverters over Modbus"
@@ -2575,7 +2575,7 @@ categories:
             description: "Nearest Narodmon sensors of a chosen type"
           - url: https://github.com/limych/ha-snowtire
             description: "Says if the forecast calls for a tire change"
-          - url: https://github.com/limych/ha-temperature-feels-like
+          - url: https://github.com/Limych/ha-apparent-temperature
             description: "Feels-like temperature from temp, humidity, and wind"
           - url: https://github.com/mawinkler/astroweather
             description: "Astronomy conditions from Met.no and Open-Meteo"
