@@ -661,9 +661,9 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Nissan Leaf data sent by the LeafSpy phone app [jesserockz/ha-leafspy](https://github.com/jesserockz/ha-leafspy) ☆`38`
 - Pandora and Benish location, lock, and engine [alryaz/hass-pandora-cas](https://github.com/alryaz/hass-pandora-cas) ☆`61`
 - Tracks cars through the Bouncie web service [mandarons/ha-bouncie](https://github.com/mandarons/ha-bouncie) ☆`50`
-- Silence scooters [lorenzo-deluca/homeassistant-silence](https://github.com/lorenzo-deluca/homeassistant-silence) ☆`28`
 - Pandora and Pandect cars via the unofficial p-on.ru API [turbulator/pandora-cas](https://github.com/turbulator/pandora-cas) ☆`49`
 - Reads Vmoto and Super Soco power, battery, and location [drakhart/ha-vmoto-super-soco](https://github.com/drakhart/ha-vmoto-super-soco) ☆`18`
+- Silence scooters [lorenzo-deluca/homeassistant-silence](https://github.com/lorenzo-deluca/homeassistant-silence) ☆`28`
 - GeoRide tracker position and lock [ptimatth/GeorideHA](https://github.com/ptimatth/GeorideHA) ☆`25`
 
 <a id="integrations--chargers"></a>
@@ -1376,6 +1376,11 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. Blue theme with semi-transparent cards [3ative/3ative-blue-theme](https://github.com/3ative/3ative-blue-theme) ☆`8`
 
 
+
+## Related
+
+- [awesome-selfhosted](https://github.com/abordage/awesome-selfhosted) - Software you run on your own iron instead of SaaS
+- [awesome-indoor-cycling](https://github.com/abordage/awesome-indoor-cycling) - Smart trainers, FTMS stacks, and virtual rides
 
 ## Contributing
 
