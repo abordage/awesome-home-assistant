@@ -1776,8 +1776,6 @@ categories:
           - url: https://github.com/vaskivskyi/ha-chroma
             description: "Razer Chroma lights through the Chroma SDK"
           - url: https://github.com/wez/govee-lan-hass
-      - name: Logging
-        repos:
       - name: Mail
         repos:
           - url: https://github.com/bobtheshoplifter/homeassistant-posten
