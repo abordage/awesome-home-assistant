@@ -1047,6 +1047,10 @@ categories:
           - url: https://github.com/tikismoke/home-assistant-nespressoble
           - url: https://github.com/wuwentao/midea_ac_lan
             description: "Controls Midea M-Smart appliances over the LAN"
+          - url: https://github.com/dcmeglio/homeassistant-petsafe
+            description: "PetSafe feeders and ScoopFree litter boxes"
+          - url: https://github.com/robertd502/home-assistant-petkit
+            description: "PetKit feeders, fountains, and litter boxes"
       - name: Battery
         repos:
           - url: https://github.com/andrew-codechimp/ha-battery-notes
@@ -1149,6 +1153,8 @@ categories:
             description: "Upcoming events from an iCal feed"
           - url: https://github.com/tykeal/homeassistant-rental-control
             description: "Calendars and sensors for rental check-in"
+          - url: https://github.com/RogerSelwyn/MS365-Calendar
+            description: "Microsoft 365 calendar in Home Assistant"
       - name: Cameras
         repos:
           - url: https://github.com/alexxit/go2rtc
@@ -1476,6 +1482,8 @@ categories:
           - url: https://github.com/safepay/cover.hd_powerview
           - url: https://github.com/sillyfrog/automate-pulse-v2
             description: "Rollease shades through a local Pulse v2 hub"
+          - url: https://github.com/andrzejchm/blebox_shutterbox_tilt
+            description: "HACS integration for BleBox shutterBox that adds tilt"
       - name: Energy
         repos:
           - url: https://github.com/alexdelprete/ha-abb-powerone-pvi-sunspec
@@ -1770,8 +1778,6 @@ categories:
           - url: https://github.com/wez/govee-lan-hass
       - name: Logging
         repos:
-          - url: https://github.com/legrego/homeassistant-elasticsearch
-            description: "Publishes entity state changes to Elasticsearch"
       - name: Mail
         repos:
           - url: https://github.com/bobtheshoplifter/homeassistant-posten
@@ -1781,6 +1787,8 @@ categories:
           - url: https://github.com/moralmunky/home-assistant-mail-and-packages
             description: "Today's packages and USPS mail images"
           - url: https://github.com/rikman122/homeassistant-correos_spain
+          - url: https://github.com/RogerSelwyn/MS365-Mail
+            description: "Microsoft 365 mail in Home Assistant"
       - name: Media
         repos:
           - url: https://github.com/aarondavidschneider/sonosalarm
@@ -1961,8 +1969,6 @@ categories:
             description: "Retries an action until it succeeds"
           - url: https://github.com/amosyuen/ha-registry
           - url: https://github.com/anarion80/sodexo_dla_ciebie
-          - url: https://github.com/andrzejchm/blebox_shutterbox_tilt
-            description: "HACS integration for BleBox shutterBox that adds tilt"
           - url: https://github.com/andvikt/mega_hacs
           - url: https://github.com/aneeshd/schedule_state
             description: "Sensor whose state follows a time schedule"
@@ -1992,10 +1998,7 @@ categories:
           - url: https://github.com/breina/nad_controller
           - url: https://github.com/bremor/bonaire_myclimate
           - url: https://github.com/brianegge/home-assistant-sdnotify
-          - url: https://github.com/briis/hass-weatherflow
           - url: https://github.com/burnnat/ha-hdhomerun
-          - url: https://github.com/c-st/auto_areas
-            description: "Turns room areas into presence automations"
           - url: https://github.com/cagnulein/switchbot_press
           - url: https://github.com/caiosweet/home-assistant-custom-components-ingv
             description: "Italian earthquake reports from INGV"
@@ -2040,8 +2043,6 @@ categories:
           - url: https://github.com/danielsmith-eu/home-assistant-themeparks-integration
           - url: https://github.com/danobot/entity-controller
             description: "Timed automations for lights and other entities"
-          - url: https://github.com/dcmeglio/homeassistant-petsafe
-            description: "PetSafe feeders and ScoopFree litter boxes"
           - url: https://github.com/ddanssaert/home-assistant-ipcamlive
           - url: https://github.com/deblockt/hass-aria2
           - url: https://github.com/dgomes/ha_rrd_recorder
@@ -2113,7 +2114,6 @@ categories:
           - url: https://github.com/imicknl/ha-tahoma
           - url: https://github.com/inthedaylight14/nginx-proxy-manager-switches
             description: "Nginx Proxy Manager host switches"
-          - url: https://github.com/iprak/weatherapi
           - url: https://github.com/isabellaalstrom/sensor.krisinformation
           - url: https://github.com/itchannel/apex-ha
             description: "Local Neptune Apex aquarium controller"
@@ -2226,14 +2226,8 @@ categories:
           - url: https://github.com/regulad/hass-lacrosseview
           - url: https://github.com/rkoebrugge/hacs-youless-component
           - url: https://github.com/rob196/home-assistant-fxmarketapi
-          - url: https://github.com/robertd502/home-assistant-petkit
-            description: "PetKit feeders, fountains, and litter boxes"
           - url: https://github.com/robmarkcole/hass-amazon-rekognition
           - url: https://github.com/robmarkcole/hass-machinebox-classificationbox
-          - url: https://github.com/RogerSelwyn/MS365-Calendar
-            description: "Microsoft 365 calendar in Home Assistant"
-          - url: https://github.com/RogerSelwyn/MS365-Mail
-            description: "Microsoft 365 mail in Home Assistant"
           - url: https://github.com/RogerSelwyn/MS365-Teams
             description: "Microsoft 365 Teams in Home Assistant"
           - url: https://github.com/RogerSelwyn/MS365-ToDo
@@ -2311,7 +2305,6 @@ categories:
             description: "Virtual devices, mock hardware, and physics simulation engines"
           - url: https://github.com/ualex73/monitor_docker
             description: "Docker host and container stats, start and stop"
-          - url: https://github.com/vanstinator/hass-raincloud
           - url: https://github.com/vasqued2/ha-teamtracker
             description: "Live sports scores from ESPN"
           - url: https://github.com/verbalinsurection/next_rocket_launch
@@ -2331,6 +2324,8 @@ categories:
           - url: https://github.com/youdroid/home-assistant-gogs
           - url: https://github.com/zacherythomas/homeassistant-smartrent
             description: "SmartRent locks, thermostats, sensors, switches"
+          - url: https://github.com/legrego/homeassistant-elasticsearch
+            description: "Publishes entity state changes to Elasticsearch"
       - name: Presence
         repos:
           - url: https://github.com/adamnaj/linksys_velop
@@ -2367,6 +2362,8 @@ categories:
           - url: https://github.com/slashback100/presence_simulation
             description: "Replays lights and covers from past days"
           - url: https://github.com/troykelly/hacs-trackimo
+          - url: https://github.com/c-st/auto_areas
+            description: "Turns room areas into presence automations"
       - name: Security
         repos:
           - url: https://github.com/akasma74/hass-custom-alarm
@@ -2601,6 +2598,9 @@ categories:
             description: "Ambient Weather stations on the local network"
           - url: https://github.com/toringer/home-assistant-met-next-6-hours-forecast
           - url: https://github.com/viktak/ha-cc-openweathermap_all
+          - url: https://github.com/briis/hass-weatherflow
+          - url: https://github.com/iprak/weatherapi
+          - url: https://github.com/vanstinator/hass-raincloud
   - name: Tools
     repos:
       - url: https://github.com/danielperna84/hass-configurator
