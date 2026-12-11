@@ -476,6 +476,8 @@ categories:
           - url: https://github.com/lozzd/octopus-energy-rates-card
             description: "Octopus Energy prices for each half hour"
           - url: https://github.com/reptilex/tesla-style-solar-power-card
+          - url: https://github.com/MyElectricalData/content-card-linky
+            description: "Linky card for the MyElectricalData sensors"
           - url: https://github.com/sese-schneider/ha-energy-overview-card
             description: "Voltage, current, power, and frequency"
           - url: https://github.com/slipx06/sunsynk-power-flow-card
@@ -1160,6 +1162,8 @@ categories:
           - url: https://github.com/c1pher-cn/homeassistan-ezviz
           - url: https://github.com/deermaximum/qr-code-generator
             description: "Camera that shows a QR code"
+          - url: https://github.com/kramttocs/ha-blueiris
+            description: "Blue Iris cameras and sensors in Home Assistant"
           - url: https://github.com/elad-bar/ha-shinobi
             description: "Shows and controls Shinobi NVR cameras"
           - url: https://github.com/evilmarty/mjpeg-timelapse
@@ -1167,6 +1171,8 @@ categories:
           - url: https://github.com/eyalcha/thermal
           - url: https://github.com/felipecrs/hass-expose-camera-stream-source
             description: "Camera stream URL for go2rtc and Frigate"
+          - url: https://github.com/mega-yfue/ha-eufy-sdk-addon
+            description: "Eufy Security add-on that replaces the old integration"
           - url: https://github.com/jakowenko/double-take
             description: "UI and API to train and run facial recognition"
           - url: https://github.com/jurajnyiri/homeassistant-tapo-control
@@ -1686,6 +1692,8 @@ categories:
             description: "Local SAJ R5, Sununo, Suntrio, and Zonneplan"
           - url: https://github.com/wlcrs/huawei_solar
             description: "Huawei solar inverters over Modbus"
+          - url: https://github.com/Cmajda/ha_cez_distribuce
+            description: "CEZ HDO low and high tariff schedule"
           - url: https://github.com/zsbt/hass-w1000-portal
       - name: Finance
         repos:
@@ -1808,6 +1816,8 @@ categories:
           - url: https://github.com/dylandoamaral/trakt-integration
             description: "Trakt calendar for the upcoming media card"
           - url: https://github.com/exkajfash/media_player.elkoep_lara
+          - url: https://github.com/Mincka/spotcast
+            description: "Starts Spotify on an idle Chromecast or Connect device"
           - url: https://github.com/gcorgnet/sensor.emby_upcoming_media
           - url: https://github.com/giachello/beoplay
             description: "Bang & Olufsen speakers and TVs from 2015 on"
@@ -2224,6 +2234,14 @@ categories:
             description: "PetKit feeders, fountains, and litter boxes"
           - url: https://github.com/robmarkcole/hass-amazon-rekognition
           - url: https://github.com/robmarkcole/hass-machinebox-classificationbox
+          - url: https://github.com/RogerSelwyn/MS365-Calendar
+            description: "Microsoft 365 calendar in Home Assistant"
+          - url: https://github.com/RogerSelwyn/MS365-Mail
+            description: "Microsoft 365 mail in Home Assistant"
+          - url: https://github.com/RogerSelwyn/MS365-Teams
+            description: "Microsoft 365 Teams in Home Assistant"
+          - url: https://github.com/RogerSelwyn/MS365-ToDo
+            description: "Microsoft 365 to-do tasks in Home Assistant"
           - url: https://github.com/ronnywinkler/homeassistant.homey
           - url: https://github.com/rospogrigio/localtuya
             description: "Local Tuya switches, lights, covers, fans, and climate"
@@ -2247,6 +2265,8 @@ categories:
           - url: https://github.com/sha-darim/brandriskute
           - url: https://github.com/shogunxam/home-assistant-custom-components-cfr-toscana
           - url: https://github.com/shutupflanders/sensor.moneydashboard
+          - url: https://github.com/macpit/Home-Assistant-Switch-Manager
+            description: "Handles wireless switch button presses"
           - url: https://github.com/slg/home-assistant-whatpulse
           - url: https://github.com/snarky-snark/home-assistant-variables
             description: "Variables set by hand, a template, or SQL"
