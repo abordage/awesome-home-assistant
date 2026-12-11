@@ -2057,8 +2057,6 @@ categories:
           - url: https://github.com/dmoranf/home-assistant-wattio
           - url: https://github.com/doudz/homeassistant-myjdownloader
             description: "JDownloader status, speed, and new links"
-          - url: https://github.com/dougiteixeira/proxmoxve
-            description: "Proxmox nodes, guests, and storage, beyond core"
           - url: https://github.com/dphae/bsh
           - url: https://github.com/duhow/hass-aigues-barcelona
           - url: https://github.com/dynasticorpheus/gigasetelements-ha
@@ -2248,8 +2246,6 @@ categories:
           - url: https://github.com/rsnodgrass/hass-integrations
           - url: https://github.com/rsnodgrass/hass-sensorpush
           - url: https://github.com/rt400/reversotts-ha
-          - url: https://github.com/ruaan-deysel/ha-unraid
-            description: "Unraid system, VMs, and containers via GraphQL"
           - url: https://github.com/ryanmac8/ha-mint-mobile
           - url: https://github.com/ryanmac8/home-assistant-marta
           - url: https://github.com/schwarzenbergf/irtrans
@@ -2304,8 +2300,6 @@ categories:
             description: "Deletes old Home Assistant backups"
           - url: https://github.com/tom-winkler/ha-webfleet-integration
           - url: https://github.com/tomaae/homeassistant-openmediavault
-          - url: https://github.com/tomaae/homeassistant-truenas
-            description: "TrueNAS system, disks, pools, and datasets"
           - url: https://github.com/toreamun/victorsmartkill-homeassistant
             description: "Victor Smart-Kill mouse and rat traps"
           - url: https://github.com/toringer/home-assistant-metnowcast
@@ -2414,6 +2408,14 @@ categories:
           - url: https://github.com/pyalarmdotcom/alarmdotcom
             description: "Unofficial Alarm.com alarm, locks, lights, and cameras"
           - url: https://github.com/vlumikero/home-assistant-securitas
+      - name: Servers
+        repos:
+          - url: https://github.com/dougiteixeira/proxmoxve
+            description: "Proxmox nodes, guests, and storage, beyond core"
+          - url: https://github.com/ruaan-deysel/ha-unraid
+            description: "Unraid system, VMs, and containers via GraphQL"
+          - url: https://github.com/tomaae/homeassistant-truenas
+            description: "TrueNAS system, disks, pools, and datasets"
       - name: Transport
         repos:
           - url: https://github.com/amaximus/bkk_stop
