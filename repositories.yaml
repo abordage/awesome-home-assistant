@@ -436,6 +436,7 @@ categories:
           - url: https://github.com/rianadon/timer-bar-card
             description: "Progress bar for timers and timed devices"
           - url: https://github.com/romrider/apexcharts-card
+            description: "Charts entity history with ApexCharts on Lovelace"
           - url: https://github.com/sdelliot/pie-chart-card
           - url: https://github.com/selvalt7/modern-circular-gauge
             description: "Gauge card with a needle, half circle, or pie"
@@ -495,6 +496,7 @@ categories:
       - name: Icons
         repos:
           - url: https://github.com/animaraicons/animara-free-sampler
+            description: "Twelve animated device icons for dashboards"
           - url: https://github.com/arallsopp/hass-hue-icons
             description: "Additional vector icons to model Philips Hue bulbs"
           - url: https://github.com/benct/lovelace-battery-entity-row
@@ -2152,6 +2154,7 @@ categories:
           - url: https://github.com/seven-io/home-assistant
           - url: https://github.com/sha-darim/brandriskute
           - url: https://github.com/shogunxam/home-assistant-custom-components-cfr-toscana
+            description: "Tuscany weather and flood alerts"
           - url: https://github.com/shutupflanders/sensor.moneydashboard
           - url: https://github.com/macpit/Home-Assistant-Switch-Manager
             description: "Handles wireless switch button presses"
