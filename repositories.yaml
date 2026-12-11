@@ -680,7 +680,7 @@ categories:
           - url: https://github.com/therealsimon42/simon42-dashboard-strategy
             description: "Builds views from areas, entities, and states"
           - url: https://github.com/ui-lovelace-minimalist/ui
-            description: "Theme of cards and chips; maintainers wanted"
+            description: "Theme of cards and chips"
           - url: https://github.com/willsanderson/hemma
             description: "Builds a dashboard from your rooms and devices"
       - name: Themes
@@ -1862,7 +1862,7 @@ categories:
             description: "Sonoff eWeLink devices over LAN or the cloud"
           - url: https://github.com/alryaz/hass-energosbyt-plus
           - url: https://github.com/alryaz/hass-hekr-component
-            description: "Hekr devices, looking for a maintainer"
+            description: "Hekr devices"
           - url: https://github.com/alryaz/hass-moscow-pgu
           - url: https://github.com/alryaz/hass-tns-energo
           - url: https://github.com/amaximus/fire_protection_hu
@@ -2329,7 +2329,7 @@ categories:
       - name: Solar
         repos:
           - url: https://github.com/alexdelprete/ha-abb-powerone-pvi-sunspec
-            description: "Legacy ABB, Power-One, and FIMER inverters"
+            description: "ABB, Power-One, and FIMER inverters"
           - url: https://github.com/binsentsu/home-assistant-solaredge-modbus
             description: "Reads one SolarEdge inverter over Modbus"
           - url: https://github.com/bjreplay/ha-solcast-solar
@@ -2363,7 +2363,7 @@ categories:
           - url: https://github.com/miguelangellv/ha-octopus-spain
             description: "Spanish Octopus bills and the Solar Wallet"
           - url: https://github.com/mletenay/home-assistant-goodwe-inverter
-            description: "Experimental GoodWe EMS and Eco charge modes"
+            description: "GoodWe EMS and Eco charge modes"
           - url: https://github.com/nathanmarlor/foxess_modbus
             description: "Local FoxESS H-series inverters and derivatives, no cloud"
           - url: https://github.com/robbinjanssen/home-assistant-omnik-inverter
