@@ -397,6 +397,15 @@ categories:
           - url: https://github.com/zanna-37/hass-swipe-navigation
             description: "Swipes between dashboard views"
           - url: https://github.com/zsarnett/slideshow-card
+          - url: https://github.com/clooos/bubble-card
+            description: "Cards with pop-ups and a module store"
+          - url: https://github.com/custom-cards/button-card
+            description: "Button for any entity, with its own actions"
+          - url: https://github.com/custom-cards/check-button-card
+          - url: https://github.com/gerardag/person-entity-card
+          - url: https://github.com/phischdev/lovelace-mushroom-better-sliders
+          - url: https://github.com/piitaya/lovelace-mushroom
+            description: "Card collection you edit without writing YAML"
       - name: Charts
         repos:
           - url: https://github.com/aex351/home-assistant-neerslag-card
@@ -483,35 +492,6 @@ categories:
           - url: https://github.com/slipx06/sunsynk-power-flow-card
             description: "Animated power flow, styled like the inverter screen"
           - url: https://github.com/ulic75/power-flow-card
-      - name: Frameworks
-        repos:
-          - url: https://github.com/aaliankhan/mushroom-strategy
-            description: "strategy to automatically generate a dashboard"
-          - url: https://github.com/clooos/bubble-card
-            description: "Cards with pop-ups and a module store"
-          - url: https://github.com/clooos/home-assistant-mobile-first
-            description: "Personal mobile-first dashboard, shared as-is"
-          - url: https://github.com/custom-cards/button-card
-            description: "Button for any entity, with its own actions"
-          - url: https://github.com/custom-cards/check-button-card
-          - url: https://github.com/digilive/mushroom-strategy
-            description: "Generates a Mushroom dashboard for your areas"
-          - url: https://github.com/dwainscheeren/dwains-lovelace-dashboard
-            description: "Auto-built dashboard; new work is elsewhere"
-          - url: https://github.com/experiencelovelace/ha-floorplan
-            description: "Control devices by mapping them onto an SVG"
-          - url: https://github.com/gerardag/person-entity-card
-          - url: https://github.com/matt8707/ha-fusion
-            description: "Custom dashboard, now continued in a fork"
-          - url: https://github.com/phischdev/lovelace-mushroom-better-sliders
-          - url: https://github.com/piitaya/lovelace-mushroom
-            description: "Card collection you edit without writing YAML"
-          - url: https://github.com/therealsimon42/simon42-dashboard-strategy
-            description: "Builds views from areas, entities, and states"
-          - url: https://github.com/ui-lovelace-minimalist/ui
-            description: "Theme of cards and chips; maintainers wanted"
-          - url: https://github.com/willsanderson/hemma
-            description: "Builds a dashboard from your rooms and devices"
       - name: Icons
         repos:
           - url: https://github.com/animaraicons/animara-free-sampler
@@ -683,6 +663,26 @@ categories:
             description: "Slider on a row of an entities card"
           - url: https://github.com/thomasloven/lovelace-template-entity-row
           - url: https://github.com/wassy92x/lovelace-entities-btn-group
+      - name: Strategies
+        repos:
+          - url: https://github.com/aaliankhan/mushroom-strategy
+            description: "strategy to automatically generate a dashboard"
+          - url: https://github.com/clooos/home-assistant-mobile-first
+            description: "Personal mobile-first dashboard, shared as-is"
+          - url: https://github.com/digilive/mushroom-strategy
+            description: "Generates a Mushroom dashboard for your areas"
+          - url: https://github.com/dwainscheeren/dwains-lovelace-dashboard
+            description: "Auto-built dashboard; new work is elsewhere"
+          - url: https://github.com/experiencelovelace/ha-floorplan
+            description: "Control devices by mapping them onto an SVG"
+          - url: https://github.com/matt8707/ha-fusion
+            description: "Custom dashboard, now continued in a fork"
+          - url: https://github.com/therealsimon42/simon42-dashboard-strategy
+            description: "Builds views from areas, entities, and states"
+          - url: https://github.com/ui-lovelace-minimalist/ui
+            description: "Theme of cards and chips; maintainers wanted"
+          - url: https://github.com/willsanderson/hemma
+            description: "Builds a dashboard from your rooms and devices"
       - name: Themes
         repos:
           - url: https://github.com/3ative/3ative-blue-theme
@@ -979,6 +979,48 @@ categories:
       - url: https://github.com/yjajkiew/domotique
   - name: Integrations
     subcategories:
+      - name: 3D Printers
+        repos:
+          - url: https://github.com/adamoutler/anycubic-homeassistant
+            description: "Controls Anycubic Mono X and Mono SE printers"
+          - url: https://github.com/godely/ha-dremel-3d-printer
+          - url: https://github.com/greghesp/ha-bambulab
+            description: "Bambu Lab printers via the cloud or LAN"
+          - url: https://github.com/jellespijker/home-assistant-ultimaker
+            description: "UltiMaker 3, S3, S5, S7, and S8 printers"
+          - url: https://github.com/modrzew/hass-flashforge-adventurer-3
+      - name: Air Conditioning
+        repos:
+          - url: https://github.com/andersonshatch/midea-ac-py
+          - url: https://github.com/anonym-tsk/homeassistant-climate-xiaomi-remote
+            description: "Controls an AC via a Xiaomi IR remote"
+          - url: https://github.com/atxbyea/samsungrac
+            description: "Controls Samsung ACs locally or through SmartThings"
+          - url: https://github.com/djbulsink/panasonic_ac
+          - url: https://github.com/dlarrick/hass-kumo
+            description: "Mitsubishi mini-splits through Kumo Cloud"
+          - url: https://github.com/georgezhao2010/midea_ac_lan
+          - url: https://github.com/h4de5/home-assistant-toshiba_ac
+            description: "Toshiba air conditioners over Wi-Fi"
+          - url: https://github.com/iprak/winix
+            description: "Controls Winix purifiers, dehumidifiers, and air conditioners"
+          - url: https://github.com/mac-zhou/midea-ac-py
+          - url: https://github.com/mullerdavid/hass_greeext
+            description: "Extra swing positions for the built-in Gree"
+          - url: https://github.com/nbogojevic/homeassistant-midea-air-appliances-lan
+            description: "Local Midea ACs and dehumidifiers"
+          - url: https://github.com/nickneos/ha_harmony_climate_component
+            description: "Controls an IR air conditioner via a Harmony Hub"
+          - url: https://github.com/nyffchanium/argoclima-integration
+            description: "Controls Argo air conditioners on the local network"
+          - url: https://github.com/hass-gree/gree-climate
+            description: "Controls Gree-protocol air conditioners on the LAN or cloud"
+          - url: https://github.com/sockless-coding/panasonic_cc
+            description: "Comfort Cloud air conditioners, heat pumps, and tanks"
+          - url: https://github.com/syssi/xiaomi_airconditioningcompanion
+            description: "Controls Aqara and Xiaomi AC companion units"
+          - url: https://github.com/yonatanp/electrasmart-custom-component
+            description: "Controls Electra Smart air conditioners"
       - name: Air Quality
         repos:
           - url: https://github.com/amaximus/pollen_hu
@@ -999,8 +1041,6 @@ categories:
         repos:
           - url: https://github.com/3dg1luk43/ha_washdata
             description: "Detects cycles, names the program, and estimates time left"
-          - url: https://github.com/adamoutler/anycubic-homeassistant
-            description: "Controls Anycubic Mono X and Mono SE printers"
           - url: https://github.com/andre0512/hon
           - url: https://github.com/banto6/haier
             description: "Connects Haier smart-home devices"
@@ -1014,17 +1054,10 @@ categories:
             description: "Controls Bosch, Siemens, Neff, and Constructa programs"
           - url: https://github.com/elahd/ha-cyclepay
           - url: https://github.com/fineemb/xiaomi-smart-multipurpose-kettle
-          - url: https://github.com/godely/ha-dremel-3d-printer
-          - url: https://github.com/greghesp/ha-bambulab
-            description: "Bambu Lab printers via the cloud or LAN"
           - url: https://github.com/gvigroux/hon
             description: "Haier, Candy, and Hoover appliances in the hOn app"
           - url: https://github.com/homeassistant-mods/home-assistant-miele
             description: "Miele cloud status via the gateway or Wi-Fi"
-          - url: https://github.com/jellespijker/home-assistant-ultimaker
-            description: "UltiMaker 3, S3, S5, S7, and S8 printers"
-          - url: https://github.com/jjjonesjr33/petlibro
-            description: "Pet feeders, fountains, and a smart litter box"
           - url: https://github.com/johnan/homeassistant-wellbeing
             description: "Reads and controls Electrolux and AEG Wellbeing devices"
           - url: https://github.com/kongo09/philips-airpurifier-coap
@@ -1032,7 +1065,6 @@ categories:
           - url: https://github.com/mauro-midolo/homeassistant_electrolux_status
           - url: https://github.com/mbillow/localthings
             description: "Controls Samsung appliances over the LAN, with no cloud"
-          - url: https://github.com/modrzew/hass-flashforge-adventurer-3
           - url: https://github.com/ofalvai/home-assistant-candy
             description: "Candy and Haier laundry and ovens over the LAN"
           - url: https://github.com/ollo69/ha-smartthinq-sensors
@@ -1047,10 +1079,6 @@ categories:
           - url: https://github.com/tikismoke/home-assistant-nespressoble
           - url: https://github.com/wuwentao/midea_ac_lan
             description: "Controls Midea M-Smart appliances over the LAN"
-          - url: https://github.com/dcmeglio/homeassistant-petsafe
-            description: "PetSafe feeders and ScoopFree litter boxes"
-          - url: https://github.com/robertd502/home-assistant-petkit
-            description: "PetKit feeders, fountains, and litter boxes"
       - name: Battery
         repos:
           - url: https://github.com/andrew-codechimp/ha-battery-notes
@@ -1209,9 +1237,8 @@ categories:
           - url: https://github.com/xannor/ha_reolink_discovery
           - url: https://github.com/youdroid/home-assistant-couchpotato
           - url: https://github.com/youdroid/home-assistant-sickchill
-      - name: Cars & EV
+      - name: Cars
         repos:
-          - url: https://github.com/a529987659852/openwbmqtt
           - url: https://github.com/alandtse/tesla
             description: "Tesla vehicles via a third-party refresh token"
           - url: https://github.com/alryaz/hass-pandora-cas
@@ -1220,12 +1247,8 @@ categories:
             description: "PSA and Leapmotor vehicle controls"
           - url: https://github.com/audiconnect/audi_connect_ha
             description: "Audi range, mileage, locks, and pre-heating"
-          - url: https://github.com/cathiele/homeassistant-goecharger
-            description: "Controls a local go-eCharger over API v1"
           - url: https://github.com/cjne/ha-porscheconnect
             description: "Porsche Connect vehicles"
-          - url: https://github.com/custom-components/zaptec
-            description: "Zaptec chargers through the Zaptec cloud"
           - url: https://github.com/dahlb/ha_kia_hyundai
           - url: https://github.com/drakhart/ha-vmoto-super-soco
             description: "Reads Vmoto and Super Soco power, battery, and location"
@@ -1234,10 +1257,6 @@ categories:
           - url: https://github.com/elden1337/hass-peaq
             description: "EV charging below the peak or on cheap hours, no new features"
           - url: https://github.com/epenet/hassrenaultze
-          - url: https://github.com/gndean/home-assistant-hypervolt-charger
-            description: "Hypervolt charger, solar and tariff control"
-          - url: https://github.com/hardbyte/ha-evnex
-            description: "Evnex chargers through the Evnex cloud"
           - url: https://github.com/hyundai-kia-connect/kia_uvo
             description: "Kia Connect and Hyundai Bluelink, EU, Canada, and US"
           - url: https://github.com/itchannel/fordpass-ha
@@ -1246,10 +1265,6 @@ categories:
             description: "Nissan Leaf data sent by the LeafSpy phone app"
           - url: https://github.com/jonasbkarlsson/ev_smart_charging
             description: "Charges an EV in the cheapest electricity intervals"
-          - url: https://github.com/kirei/hass-chargeamps
-            description: "Charge Amps chargers, community maintained"
-          - url: https://github.com/lbbrhzn/ocpp
-            description: "OCPP 1.6 and 2.0.1 chargers, 2.1 experimental"
           - url: https://github.com/lendy007/homeassistant-skodaconnect
           - url: https://github.com/lorenzo-deluca/homeassistant-silence
             description: "Silence scooters"
@@ -1259,15 +1274,9 @@ categories:
             description: "NIU scooters and a last-track map"
           - url: https://github.com/marq24/ha-fordpass
             description: "Ford and Lincoln vehicles, new sign-in blocked"
-          - url: https://github.com/mattrayner/pod-point-home-assistant-component
-            description: "Pod Point charger status and schedule"
-          - url: https://github.com/mbillow/ha-chargepoint
-            description: "ChargePoint home charger, account, and public stations"
           - url: https://github.com/mletenay/home-assistant-ev-charge-control
           - url: https://github.com/msp1974/homeassistant-jlrincontrol
           - url: https://github.com/mtarjoianu/ha_lektrico
-          - url: https://github.com/nordicopen/easee_hass
-            description: "Controls Easee EV chargers and equalizers"
           - url: https://github.com/pimdoos/kia_connect
           - url: https://github.com/ptimatth/georideha
             description: "GeoRide tracker position and lock"
@@ -1277,37 +1286,45 @@ categories:
             description: "Mercedes-Benz vehicles through the Mercedes app"
           - url: https://github.com/robinostlund/homeassistant-volkswagencarnet
             description: "EU Volkswagen Connect, sign-in blocked"
-          - url: https://github.com/sockless-coding/garo_wallbox
-            description: "Controls a Garo wallbox"
-          - url: https://github.com/syssi/homeassistant-goecharger-mqtt
-            description: "Go-e HOME+, HOMEfix, and Gemini over MQTT"
           - url: https://github.com/turbulator/pandora-cas
             description: "Pandora and Pandect cars via the unofficial p-on.ru API"
           - url: https://github.com/widewing/ha-toyota-na
             description: "integration for Toyota Motor (North America) connected services"
+      - name: Chargers
+        repos:
+          - url: https://github.com/a529987659852/openwbmqtt
+          - url: https://github.com/cathiele/homeassistant-goecharger
+            description: "Controls a local go-eCharger over API v1"
+          - url: https://github.com/custom-components/zaptec
+            description: "Zaptec chargers through the Zaptec cloud"
+          - url: https://github.com/gndean/home-assistant-hypervolt-charger
+            description: "Hypervolt charger, solar and tariff control"
+          - url: https://github.com/hardbyte/ha-evnex
+            description: "Evnex chargers through the Evnex cloud"
+          - url: https://github.com/kirei/hass-chargeamps
+            description: "Charge Amps chargers, community maintained"
+          - url: https://github.com/lbbrhzn/ocpp
+            description: "OCPP 1.6 and 2.0.1 chargers, 2.1 experimental"
+          - url: https://github.com/mattrayner/pod-point-home-assistant-component
+            description: "Pod Point charger status and schedule"
+          - url: https://github.com/mbillow/ha-chargepoint
+            description: "ChargePoint home charger, account, and public stations"
+          - url: https://github.com/nordicopen/easee_hass
+            description: "Controls Easee EV chargers and equalizers"
+          - url: https://github.com/sockless-coding/garo_wallbox
+            description: "Controls a Garo wallbox"
+          - url: https://github.com/syssi/homeassistant-goecharger-mqtt
+            description: "Go-e HOME+, HOMEfix, and Gemini over MQTT"
       - name: Climate
         repos:
           - url: https://github.com/0xalon/dolphin
-          - url: https://github.com/9a4gl/hass-centrometal-boiler
-            description: "Centrometal boilers through the CM WiFi-Box"
           - url: https://github.com/aceindy/duepi_evo
             description: "Controls a Duepi Evo pellet stove over Wi-Fi"
-          - url: https://github.com/alexwijn/sat
-            description: "OpenTherm and EMS-ESP thermostat for compatible gateways"
-          - url: https://github.com/algirdasc/hass-floureon
-            description: "Controls Floureon, Beok, and similar Wi-Fi thermostats"
           - url: https://github.com/amosyuen/ha-eight-sleep-climate
-          - url: https://github.com/andersonshatch/midea-ac-py
-          - url: https://github.com/anonym-tsk/homeassistant-climate-xiaomi-remote
-            description: "Controls an AC via a Xiaomi IR remote"
-          - url: https://github.com/asantaga/wiserhomeassistantplatform
-            description: "Local Drayton Wiser heating, lights, and blinds"
           - url: https://github.com/asev/homeassistant-helios
           - url: https://github.com/asev/homeassistant-uponor
           - url: https://github.com/astrandb/sentio
             description: "Sentiotec sauna over RS-485"
-          - url: https://github.com/atxbyea/samsungrac
-            description: "Controls Samsung ACs locally or through SmartThings"
           - url: https://github.com/avolmensky/panasonic_eolia
           - url: https://github.com/barban-dev/homeassistant-midea-dehumidifier
             description: "Midea EVA II PRO and Comfee dehumidifier"
@@ -1315,162 +1332,71 @@ categories:
             description: "Detects a fast humidity rise, for bathroom fans"
           - url: https://github.com/benpru/novus300_rs485
             description: "Paul Novus 300 ventilation over RS-485"
-          - url: https://github.com/bosch-thermostat/home-assistant-bosch-custom-component
-            description: "Bosch and Buderus thermostats"
           - url: https://github.com/cjaliaga/home-assistant-aquarea
           - url: https://github.com/custom-components/climate.e_thermostaat
-          - url: https://github.com/custom-components/climate.programmable_thermostat
-            description: "Target temperature follows a sensor"
-          - url: https://github.com/cyberjunky/home-assistant-toon_boilerstatus
-            description: "Rooted Toon boiler temperature and pressure"
-          - url: https://github.com/cyberjunky/home-assistant-toon_climate
-            description: "Controls a rooted Toon thermostat"
           - url: https://github.com/cyr-ius/hass-heatzy
             description: "Controls Heatzy pilot-wire modules for electric heaters"
           - url: https://github.com/daenny/climate_group
-          - url: https://github.com/dahlb/ha_carrier
-            description: "Carrier Infinity and Bryant thermostats via the cloud"
           - url: https://github.com/danielhiversen/home_assistant_adax
-          - url: https://github.com/danielrivard/homeassistant-innova
-            description: "Controls Innova 2.0 and AirLeaf heat pumps"
-          - url: https://github.com/dave-code-ruiz/uhomeuponor
-            description: "Uponor Smatrix thermostats on the local gateway"
           - url: https://github.com/daxingplay/home-assistant-vaillant-plus
             description: "Vaillant vSmart from the China Vaillant+ app"
           - url: https://github.com/deermaximum/technische-alternative-cmi
             description: "Technische Alternative C.M.I. sensor values"
-          - url: https://github.com/denpamusic/homeassistant-plum-ecomax
-            description: "Local Plum ecoMAX boilers over RS-485"
           - url: https://github.com/dgomes/ha_generic_water_heater
             description: "Water heater from a temperature sensor and a switch"
-          - url: https://github.com/djbulsink/panasonic_ac
-          - url: https://github.com/djerik/wavinsentio-ha
-            description: "Controls a Wavin Sentio floor-heating system"
-          - url: https://github.com/dlarrick/hass-kumo
-            description: "Mitsubishi mini-splits through Kumo Cloud"
-          - url: https://github.com/dominikamann/oekofen-pellematic-compact
-            description: "Local Oekofen boilers and GreenFOX heat pumps"
-          - url: https://github.com/erikkastelec/hass-wem-portal
-            description: "Weishaupt heating sensors from the WEM portal"
           - url: https://github.com/fineemb/smartmi-smart-heater
           - url: https://github.com/fineemb/yeelink-ven-fan
           - url: https://github.com/gazoodle/gecko-home-assistant
             description: "Gecko in.touch2 spas on the local network"
-          - url: https://github.com/georgezhao2010/midea_ac_lan
           - url: https://github.com/golles/ha-kamstrup_403
             description: "Reads a Kamstrup 403 meter through an optical eye"
           - url: https://github.com/golles/home-assistant-sensor-mc66c
           - url: https://github.com/greghesp/ha-evonic
             description: "Local Evonic, European Home, and Element4 fires"
-          - url: https://github.com/h4de5/home-assistant-toshiba_ac
-            description: "Toshiba air conditioners over Wi-Fi"
-          - url: https://github.com/ha-warmup/warmup
-            description: "Controls Warmup underfloor heating"
-          - url: https://github.com/herikw/home-assistant-custom-components
-            description: "Local ATAG One thermostat, heating only"
           - url: https://github.com/hmn/siku-integration
             description: "Controls Siku, Duka, Oxxify, and Blauberg fans"
           - url: https://github.com/hrgaertner/ha-vent-optimization
             description: "How long to open a window to limit mold"
-          - url: https://github.com/iprak/sensi
-            description: "Controls a Sensi thermostat via the unofficial app API"
-          - url: https://github.com/iprak/winix
-            description: "Controls Winix purifiers, dehumidifiers, and air conditioners"
-          - url: https://github.com/jmcollin78/versatile_thermostat
-            description: "Virtual thermostat for windows, motion, and presence"
-          - url: https://github.com/joggs/home_assistant_ebeco
-            description: "Controls Ebeco Wi-Fi thermostats through the cloud"
           - url: https://github.com/jonkristian/wasteplan_trv
           - url: https://github.com/jurajnyiri/homeassistant-atrea
             description: "Controls Atrea ventilation units"
-          - url: https://github.com/kamaradclimber/heishamon-homeassistant
-            description: "Heat pumps on a HeishaMon MQTT gateway"
-          - url: https://github.com/kartoffeltoby/better_thermostat
-            description: "TRV using a room sensor, with open-window shutoff"
           - url: https://github.com/klacol/homeassistant-clage_homeserver
-          - url: https://github.com/klejejs/ha-thermia-heat-pump-integration
-            description: "Thermia heat pumps through the online API"
-          - url: https://github.com/lavermanjj/home-assistant-solarfocus
-            description: "Solarfocus heat pumps, boilers, and hot water"
           - url: https://github.com/libdyson-wg/ha-dyson
             description: "Controls Wi-Fi Dyson devices"
-          - url: https://github.com/mac-zhou/midea-ac-py
           - url: https://github.com/mampfes/ha_freeair_connect
             description: "Readings from a FreeAir Connect unit"
           - url: https://github.com/mathieu-mp/homeassistant-intex-spa
             description: "Intex spas for the Intex Link app"
-          - url: https://github.com/mbuchber/ha_heliotherm
-            description: "Heliotherm and Brotje NEO heat pumps"
           - url: https://github.com/mikelawrence/senseme-hacs
-          - url: https://github.com/mislavmandaric/home-assistant-vaillant-vsmart
-            description: "Vaillant vSMART thermostat and boiler"
-          - url: https://github.com/msvisser/remeha_home
-            description: "Remeha Home thermostats, also some BDR Thermea brands"
-          - url: https://github.com/mtrab/danfoss_ally
-            description: "Danfoss Ally and Icon thermostats via the gateway"
-          - url: https://github.com/mullerdavid/hass_greeext
-            description: "Extra swing positions for the built-in Gree"
-          - url: https://github.com/nbogojevic/homeassistant-midea-air-appliances-lan
-            description: "Local Midea ACs and dehumidifiers"
-          - url: https://github.com/nickneos/ha_harmony_climate_component
-            description: "Controls an IR air conditioner via a Harmony Hub"
           - url: https://github.com/nicole-ashley/homeassistant-goldair-climate
-          - url: https://github.com/nyffchanium/argoclima-integration
-            description: "Controls Argo air conditioners on the local network"
           - url: https://github.com/osk2/panasonic_smart_app
             description: "Controls Panasonic Smart App devices, not Comfort Cloud"
-          - url: https://github.com/pail23/stiebel_eltron_isg_component
-            description: "Stiebel Eltron heat pumps over local Modbus"
           - url: https://github.com/piitaya/home-assistant-qubino-wire-pilot
             description: "Qubino wire-pilot heater modes"
           - url: https://github.com/plmilord/hass.io-custom-component-spaclient
             description: "Coast Spas over the bwa Wi-Fi module"
-          - url: https://github.com/robbinjanssen/home-assistant-ojmicroline-thermostat
-            description: "OJ Microline floor thermostats"
           - url: https://github.com/robertd502/home-assistant-flair
             description: "Flair vents, pucks, and rooms"
-          - url: https://github.com/hass-gree/gree-climate
-            description: "Controls Gree-protocol air conditioners on the LAN or cloud"
           - url: https://github.com/rsnodgrass/hass-lunos
             description: "Controls LUNOS heat-recovery fans through relays"
           - url: https://github.com/ryannazaretian/hacs-nexia-climate-integration
           - url: https://github.com/sanghviharshit/ha-mila
             description: "Controls a Mila air purifier and its air sensors"
-          - url: https://github.com/scratman/hasmartthermostat
-            description: "PID thermostat for heaters, coolers, and valves"
-          - url: https://github.com/shedc/homeassistant-mastertherm
-            description: "Mastertherm air, ground, and water heat pumps"
-          - url: https://github.com/signalkraft/mypyllant-component
-            description: "MyVAILLANT and MiGo Link heat pumps and boilers"
-          - url: https://github.com/skarbo/hass-scinan-thermostat
-            description: "Saswell thermostats, local or through the cloud"
           - url: https://github.com/slesinger/homeassistant-bmr
           - url: https://github.com/snazzybean/roommind
             description: "Room climate control that learns the room"
           - url: https://github.com/snikch/climate.escea
-          - url: https://github.com/sockless-coding/panasonic_cc
-            description: "Comfort Cloud air conditioners, heat pumps, and tanks"
           - url: https://github.com/stackia/ha-deye-dehumidifier
             description: "Controls Deye dehumidifiers through the Deye cloud"
-          - url: https://github.com/swingerman/ha-dual-smart-thermostat
-            description: "Heat, cool, openings, and floor-limit thermostat"
-          - url: https://github.com/syssi/xiaomi_airconditioningcompanion
-            description: "Controls Aqara and Xiaomi AC companion units"
           - url: https://github.com/syssi/xiaomi_airpurifier
             description: "Xiaomi purifiers, humidifiers, fans, and fresh-air units"
           - url: https://github.com/syssi/xiaomi_fan
             description: "Controls Xiaomi Mi pedestal fans"
-          - url: https://github.com/tadasdanielius/daikin_altherma
-            description: "Local Daikin Altherma heat pumps over LAN"
           - url: https://github.com/thermiq/thermiq_mqtt-ha
             description: "Controls Thermia and Danfoss pumps via ThermIQ hardware"
           - url: https://github.com/thevoltagesource/lennoxicomfort
           - url: https://github.com/veista/nilan
             description: "Nilan CTS602 ventilation over Modbus"
-          - url: https://github.com/willcodeforcats/tekmar-482
-            description: "Tekmar thermostats, setpoints, and snowmelt"
-          - url: https://github.com/yonatanp/electrasmart-custom-component
-            description: "Controls Electra Smart air conditioners"
       - name: Covers
         repos:
           - url: https://github.com/kannix2005/homeassistant-selve
@@ -1486,27 +1412,15 @@ categories:
             description: "HACS integration for BleBox shutterBox that adds tilt"
       - name: Energy
         repos:
-          - url: https://github.com/alexdelprete/ha-abb-powerone-pvi-sunspec
-            description: "Legacy ABB, Power-One, and FIMER inverters"
           - url: https://github.com/alryaz/hass-lkcomu-interrao
             description: "Inter RAO personal account data"
           - url: https://github.com/aohzan/ecodevices
             description: "GCE Eco-Devices electricity meter inputs"
-          - url: https://github.com/aohzan/hass-prixcarburant
-            description: "Fuel prices at stations in France"
           - url: https://github.com/asantaga/lightwaverf_ha_energysensor
             description: "Sensor for the LightwaveRF energy monitor"
           - url: https://github.com/atymic/project_three_zero_ha
-          - url: https://github.com/azogue/ha-pvpc-custom
-            description: "Spain hourly PVPC prices, ahead of core HA"
           - url: https://github.com/bacco007/sensor.opennem
             description: "Australian NEM data from OpenElectricity"
-          - url: https://github.com/binsentsu/home-assistant-solaredge-modbus
-            description: "Reads one SolarEdge inverter over Modbus"
-          - url: https://github.com/bjreplay/ha-solcast-solar
-            description: "Solcast PV forecast, with shading dampening"
-          - url: https://github.com/bottlecapdave/homeassistant-octopusenergy
-            description: "UK Octopus electricity and gas tariffs"
           - url: https://github.com/bouwew/sems2mqtt
           - url: https://github.com/bramstroker/homeassistant-powercalc
             description: "Estimates power and energy without a plug"
@@ -1516,59 +1430,24 @@ categories:
             description: "OilFox tank level through the customer API"
           - url: https://github.com/cjne/ha-myenergi
             description: "Myenergi hub devices: Zappi, Eddi, and Harvi"
-          - url: https://github.com/cjne/ha-sunspec
-            description: "SunSpec inverters and meters over Modbus"
           - url: https://github.com/cnstudio/taipower-bimonthly-energy-cost-homeassistant
             description: "Taipower 60-day bill from kWh"
           - url: https://github.com/cubicpill/china_southern_power_grid_stat
-          - url: https://github.com/custom-components/nordpool
-            description: "Nordic, Baltic, and part of Western Europe spot prices"
           - url: https://github.com/custom-components/srp_energy
-          - url: https://github.com/cyberjunky/home-assistant-toon_smartmeter
-            description: "Gas, power, and solar from a rooted Toon"
           - url: https://github.com/dahlb/ha_sense
           - url: https://github.com/darwinsbuddy/wienernetzesmartmeter
             description: "WienerNetze smart meter sensors"
-          - url: https://github.com/davidrapan/ha-solarman
-            description: "Solarman stick loggers over Modbus TCP"
-          - url: https://github.com/dgomes/ha_erse
-            description: "Portuguese electricity tariffs and a cost estimate"
-          - url: https://github.com/djansen1987/sajesolar
-            description: "SAJ eSolar portal, most accounts moved to Elekeeper"
-          - url: https://github.com/dm82m/hass-deltasol-km2
-            description: "Resol KM and DL solar controllers over VBus"
-          - url: https://github.com/drc38/fronius_solarweb
-            description: "Fronius Solar.web for an inverter on another network"
           - url: https://github.com/dvd-dev/hilo
             description: "Hydro-Quebec Hilo thermostats, use, and challenges"
           - url: https://github.com/elden1337/hass-peaqhvac
-          - url: https://github.com/epaulsen/energytariff
-            description: "Norwegian grid-tariff steps from a whole-home meter"
           - url: https://github.com/eseglem/hass-wattbox
             description: "WattBox power status"
-          - url: https://github.com/faanskit/ha-esolar
-          - url: https://github.com/firstof9/ha-openei
-            description: "Utility rates from OpenEI"
-          - url: https://github.com/fsaris/home-assistant-zonneplan-one
-            description: "Zonneplan solar, battery, charger, and prices"
           - url: https://github.com/gieljnssns/kostalpiko-sensor-homeassistant
-          - url: https://github.com/hectorespert/som-energia-hass
-            description: "Som Energia price, compensation, and tariff period"
           - url: https://github.com/henricm/ha-ferroamp
             description: "Ferroamp MQTT sensors for EnergyHub, SSO, ESM and ESO"
           - url: https://github.com/hif2k1/battery_sim
             description: "Simulates home-battery savings from import and export"
-          - url: https://github.com/hultenvp/home_assistant_omnik_solar
-          - url: https://github.com/hultenvp/solis-sensor
-            description: "Solis inverters via the unstable SolisCloud API"
           - url: https://github.com/ignaciohr/de-dietrich-c230-ha
-          - url: https://github.com/infradom/ecopower_dynamic_grid_prices
-          - url: https://github.com/j-lindvig/fuelprices_dk
-            description: "Danish fuel prices from eight companies"
-          - url: https://github.com/jaccor/hass-entso-e
-            description: "Day-ahead prices for European countries from ENTSO-E"
-          - url: https://github.com/jmcollin78/solar_optimizer
-            description: "Switches loads when solar production has spare power"
           - url: https://github.com/jnxxx/homeassistant-dabblerdk_powermeterreader
             description: "Reads Echelon meters via the Dabbler"
           - url: https://github.com/jobvk/home-assistant-windcentrale
@@ -1577,8 +1456,6 @@ categories:
             description: "Danish electricity use from eloverblik.dk"
           - url: https://github.com/jrfernandes/ontario_energy_board
             description: "Ontario electricity and gas rates from OEB open data"
-          - url: https://github.com/jugla/keyatome
-            description: "TotalEnergies Key Atome Linky consumption"
           - url: https://github.com/juicejuice/homeassistant_redback
           - url: https://github.com/kamaradclimber/rte-ecowatt
             description: "French RTE EcoWatt grid signal for coming days"
@@ -1586,58 +1463,24 @@ categories:
             description: "Reads a meter pulse LED with an ESPHome sensor"
           - url: https://github.com/kleinrotti/hass-senertec
             description: "Read-only sensors for Senertec Dachs heating units"
-          - url: https://github.com/knudsvik/energyscore
-            description: "score how energy is utilized based on price point"
           - url: https://github.com/kpoppel/homeassistant-eforsyning
             description: "District-heating use from eforsyning.dk"
           - url: https://github.com/laszlojakab/homeassistant-easycontrols
           - url: https://github.com/ldotlopez/ha-ideenergy
             description: "Spanish i-DE electricity use, advanced account"
           - url: https://github.com/lewei50/ha_iammeter_modbus
-          - url: https://github.com/linsvensson/sensor.greenely
-            description: "get usage data and prices from Greenely"
           - url: https://github.com/ludy87/ecotrend-ista
             description: "Ista EcoTrend consumption data"
-          - url: https://github.com/luuuis/hass_omie
-            description: "Spain and Portugal day-ahead prices from OMIE"
           - url: https://github.com/luuuis/hass_wibeee
             description: "Wibeee and Mirubee circuit power monitors"
-          - url: https://github.com/macxq/foxess-ha
-            description: "FoxESS inverters through the FoxESS cloud API"
           - url: https://github.com/madpilot/hass-amber-electric
           - url: https://github.com/magico13/ha-emporia-vue
             description: "Minute-by-minute power from an Emporia Vue"
-          - url: https://github.com/mampfes/ha_epex_spot
-            description: "Electricity prices from the EPEX Spot exchange"
-          - url: https://github.com/mandinger/fork-ha-octopus-spain
-          - url: https://github.com/markgdev/home-assistant_octopusagile
-          - url: https://github.com/marq24/ha-evcc
-            description: "Controls local evcc solar charging for an EV"
-          - url: https://github.com/martinarva/dynamic_energy_cost
-            description: "Cost sensors from a price and a power sensor"
           - url: https://github.com/masaccio/ha-kingspan-watchman-sensit
             description: "Kingspan Watchman oil tank level"
-          - url: https://github.com/max5962/prixcarburant-home-assistant
           - url: https://github.com/mchwalisz/home-assistant-senec
-          - url: https://github.com/metbril/home-assistant-brandstofprijzen
-            description: "Dutch fuel prices from UnitedConsumers"
-          - url: https://github.com/miguelangellv/balance_neto
-            description: "Hourly net billing for Spanish solar exports"
-          - url: https://github.com/miguelangellv/ha-gas-station-spain
-            description: "Fuel prices at gas stations in Spain"
-          - url: https://github.com/miguelangellv/ha-octopus-spain
-            description: "Spanish Octopus bills and the Solar Wallet"
-          - url: https://github.com/mletenay/home-assistant-goodwe-inverter
-            description: "Experimental GoodWe EMS and Eco charge modes"
           - url: https://github.com/mmillmor/geo_home
             description: "Geo Together smart meters over Wi-Fi"
-          - url: https://github.com/mtrab/energidataservice
-          - url: https://github.com/mytselection/carbu_com
-            description: "Cheapest fuel stations in Europe and the US"
-          - url: https://github.com/nathanmarlor/foxess_modbus
-            description: "Local FoxESS H-series inverters and derivatives, no cloud"
-          - url: https://github.com/netsoft-ruidias/ha-custom-component-precoscombustiveis
-            description: "Portugal fuel prices from DGEG"
           - url: https://github.com/pawelhulek/pgnig-sensor
             description: "PGNiG gas use through the Orlen eBOK API"
           - url: https://github.com/pcourbin/ecodevices_rt2
@@ -1650,30 +1493,15 @@ categories:
             description: "Local EcoFlow stations and chargers over Bluetooth"
           - url: https://github.com/redlukas/emu_mbus_center
             description: "Meter readings from an EMU M-Bus Center"
-          - url: https://github.com/robbinjanssen/home-assistant-omnik-inverter
-            description: "Reads an Omnik inverter on the LAN"
           - url: https://github.com/rwoldberg/ldata-ha
             description: "Leviton smart breakers and Decora Wi-Fi devices"
           - url: https://github.com/ryanwinter/hass-rainforest-emu-2
-          - url: https://github.com/safepay/sensor.fronius
           - url: https://github.com/saniho/apienedis
             description: "French Enedis electricity consumption"
           - url: https://github.com/sfstar/hass-victron
             description: "Reads a Victron GX over Modbus TCP"
-          - url: https://github.com/slesinger/homeassistant-predistribuce
-            description: "PRE Distribuce low-tariff HDO schedule"
-          - url: https://github.com/stephanjoubert/home_assistant_solarman
-          - url: https://github.com/suaveolent/ha-hoymiles-wifi
-            description: "Hoymiles inverters over Wi-Fi"
           - url: https://github.com/swartjean/ha-eskom-loadshedding
             description: "Eskom load-shedding status and schedule"
-          - url: https://github.com/thomluther/ha-anker-solix
-            description: "Anker Solix batteries and inverters via the Anker cloud"
-          - url: https://github.com/tijsverkoyen/homeassistant-fusionsolar
-            description: "Huawei FusionSolar plants via kiosk or OpenAPI"
-          - url: https://github.com/timsoethout/goodwe-sems-home-assistant
-            description: "GoodWe SEMS+ cloud data and inverter controls"
-          - url: https://github.com/timvancann/homeassistant-growatt
           - url: https://github.com/tinuva/ha-coct-loadshedding
             description: "Cape Town load-shedding stage and schedule"
           - url: https://github.com/tolwi/hassio-ecoflow-cloud
@@ -1686,20 +1514,8 @@ categories:
             description: "Norwegian and Swedish meters through an M-Bus adapter"
           - url: https://github.com/uvejota/homeassistant-edata
             description: "Spanish Datadis use, generation, and peak power"
-          - url: https://github.com/weltenwort/home-assistant-rct-power-integration
-            description: "Reads RCT Power inverters"
           - url: https://github.com/wernerhp/ha.integration.load_shedding
             description: "South African load-shedding times from Eskom"
-          - url: https://github.com/willcodeforcats/solaredge-modbus-multi
-            description: "SolarEdge inverters, meters, and batteries"
-          - url: https://github.com/wills106/homeassistant-solax-modbus
-            description: "Local Modbus for SolaX, Solis, Growatt, and Sofar"
-          - url: https://github.com/wimb0/home-assistant-saj-r5-modbus
-            description: "Local SAJ R5, Sununo, Suntrio, and Zonneplan"
-          - url: https://github.com/wlcrs/huawei_solar
-            description: "Huawei solar inverters over Modbus"
-          - url: https://github.com/Cmajda/ha_cez_distribuce
-            description: "CEZ HDO low and high tariff schedule"
           - url: https://github.com/zsbt/hass-w1000-portal
       - name: Finance
         repos:
@@ -1716,6 +1532,21 @@ categories:
           - url: https://github.com/iprak/yahoofinance
             description: "Yahoo Finance quotes, mainly for the US"
           - url: https://github.com/pawelhulek/kontomierz-sensor
+      - name: Fuel
+        repos:
+          - url: https://github.com/aohzan/hass-prixcarburant
+            description: "Fuel prices at stations in France"
+          - url: https://github.com/j-lindvig/fuelprices_dk
+            description: "Danish fuel prices from eight companies"
+          - url: https://github.com/max5962/prixcarburant-home-assistant
+          - url: https://github.com/metbril/home-assistant-brandstofprijzen
+            description: "Dutch fuel prices from UnitedConsumers"
+          - url: https://github.com/miguelangellv/ha-gas-station-spain
+            description: "Fuel prices at gas stations in Spain"
+          - url: https://github.com/mytselection/carbu_com
+            description: "Cheapest fuel stations in Europe and the US"
+          - url: https://github.com/netsoft-ruidias/ha-custom-component-precoscombustiveis
+            description: "Portugal fuel prices from DGEG"
       - name: Health
         repos:
           - url: https://github.com/aohzan/hass-polar
@@ -1737,6 +1568,82 @@ categories:
             description: "Zwift ride power, heart rate, and online state"
           - url: https://github.com/yo-han/home-assistant-carelink
             description: "Medtronic Carelink glucose and pump data"
+      - name: Heating
+        repos:
+          - url: https://github.com/9a4gl/hass-centrometal-boiler
+            description: "Centrometal boilers through the CM WiFi-Box"
+          - url: https://github.com/alexwijn/sat
+            description: "OpenTherm and EMS-ESP thermostat for compatible gateways"
+          - url: https://github.com/algirdasc/hass-floureon
+            description: "Controls Floureon, Beok, and similar Wi-Fi thermostats"
+          - url: https://github.com/asantaga/wiserhomeassistantplatform
+            description: "Local Drayton Wiser heating, lights, and blinds"
+          - url: https://github.com/bosch-thermostat/home-assistant-bosch-custom-component
+            description: "Bosch and Buderus thermostats"
+          - url: https://github.com/custom-components/climate.programmable_thermostat
+            description: "Target temperature follows a sensor"
+          - url: https://github.com/cyberjunky/home-assistant-toon_boilerstatus
+            description: "Rooted Toon boiler temperature and pressure"
+          - url: https://github.com/cyberjunky/home-assistant-toon_climate
+            description: "Controls a rooted Toon thermostat"
+          - url: https://github.com/danielrivard/homeassistant-innova
+            description: "Controls Innova 2.0 and AirLeaf heat pumps"
+          - url: https://github.com/dave-code-ruiz/uhomeuponor
+            description: "Uponor Smatrix thermostats on the local gateway"
+          - url: https://github.com/denpamusic/homeassistant-plum-ecomax
+            description: "Local Plum ecoMAX boilers over RS-485"
+          - url: https://github.com/djerik/wavinsentio-ha
+            description: "Controls a Wavin Sentio floor-heating system"
+          - url: https://github.com/erikkastelec/hass-wem-portal
+            description: "Weishaupt heating sensors from the WEM portal"
+          - url: https://github.com/ha-warmup/warmup
+            description: "Controls Warmup underfloor heating"
+          - url: https://github.com/herikw/home-assistant-custom-components
+            description: "Local ATAG One thermostat, heating only"
+          - url: https://github.com/iprak/sensi
+            description: "Controls a Sensi thermostat via the unofficial app API"
+          - url: https://github.com/jmcollin78/versatile_thermostat
+            description: "Virtual thermostat for windows, motion, and presence"
+          - url: https://github.com/joggs/home_assistant_ebeco
+            description: "Controls Ebeco Wi-Fi thermostats through the cloud"
+          - url: https://github.com/kamaradclimber/heishamon-homeassistant
+            description: "Heat pumps on a HeishaMon MQTT gateway"
+          - url: https://github.com/kartoffeltoby/better_thermostat
+            description: "TRV using a room sensor, with open-window shutoff"
+          - url: https://github.com/klejejs/ha-thermia-heat-pump-integration
+            description: "Thermia heat pumps through the online API"
+          - url: https://github.com/lavermanjj/home-assistant-solarfocus
+            description: "Solarfocus heat pumps, boilers, and hot water"
+          - url: https://github.com/mbuchber/ha_heliotherm
+            description: "Heliotherm and Brotje NEO heat pumps"
+          - url: https://github.com/mislavmandaric/home-assistant-vaillant-vsmart
+            description: "Vaillant vSMART thermostat and boiler"
+          - url: https://github.com/msvisser/remeha_home
+            description: "Remeha Home thermostats, also some BDR Thermea brands"
+          - url: https://github.com/mtrab/danfoss_ally
+            description: "Danfoss Ally and Icon thermostats via the gateway"
+          - url: https://github.com/pail23/stiebel_eltron_isg_component
+            description: "Stiebel Eltron heat pumps over local Modbus"
+          - url: https://github.com/robbinjanssen/home-assistant-ojmicroline-thermostat
+            description: "OJ Microline floor thermostats"
+          - url: https://github.com/scratman/hasmartthermostat
+            description: "PID thermostat for heaters, coolers, and valves"
+          - url: https://github.com/shedc/homeassistant-mastertherm
+            description: "Mastertherm air, ground, and water heat pumps"
+          - url: https://github.com/signalkraft/mypyllant-component
+            description: "MyVAILLANT and MiGo Link heat pumps and boilers"
+          - url: https://github.com/skarbo/hass-scinan-thermostat
+            description: "Saswell thermostats, local or through the cloud"
+          - url: https://github.com/swingerman/ha-dual-smart-thermostat
+            description: "Heat, cool, openings, and floor-limit thermostat"
+          - url: https://github.com/willcodeforcats/tekmar-482
+            description: "Tekmar thermostats, setpoints, and snowmelt"
+          - url: https://github.com/dahlb/ha_carrier
+            description: "Carrier Infinity and Bryant thermostats via the cloud"
+          - url: https://github.com/dominikamann/oekofen-pellematic-compact
+            description: "Local Oekofen boilers and GreenFOX heat pumps"
+          - url: https://github.com/tadasdanielius/daikin_altherma
+            description: "Local Daikin Altherma heat pumps over LAN"
       - name: Lighting
         repos:
           - url: https://github.com/al-one/hass-miio-yeelink
@@ -1981,8 +1888,6 @@ categories:
           - url: https://github.com/basilfx/homeassistant-biketrax
             description: "PowUnity BikeTrax location, alarm, and stolen state"
           - url: https://github.com/battlemoose/waternsw-waterinsights-ha
-          - url: https://github.com/benleb/sureha
-            description: "Sure Petcare flaps and pet location"
           - url: https://github.com/bieniu/ha-zadnego-ale
           - url: https://github.com/bigbadblunt/homeassistant-lightwave2
           - url: https://github.com/bignocciolino/cryptotracker
@@ -2101,7 +2006,6 @@ categories:
           - url: https://github.com/hacs/integration
             description: "Installs, updates, and finds custom integrations"
           - url: https://github.com/handyhat/ha-hildebrandglow-dcc
-          - url: https://github.com/hasscc/petkit
           - url: https://github.com/haswitchplate/openhasp-custom-component
             description: "Syncs entities to openHASP wall panels"
           - url: https://github.com/hcookie/webhook-service-home-assistant
@@ -2113,8 +2017,6 @@ categories:
           - url: https://github.com/inthedaylight14/nginx-proxy-manager-switches
             description: "Nginx Proxy Manager host switches"
           - url: https://github.com/isabellaalstrom/sensor.krisinformation
-          - url: https://github.com/itchannel/apex-ha
-            description: "Local Neptune Apex aquarium controller"
           - url: https://github.com/itchannel/optus-ha
           - url: https://github.com/ittv-tools/homeassistant-kostalplenticore
           - url: https://github.com/j-lindvig/flagdays_dk
@@ -2317,13 +2219,26 @@ categories:
           - url: https://github.com/xiaomi/ha_xiaomi_home
             description: "Official Xiaomi Home devices"
           - url: https://github.com/xraver/mercedes_me_api
-          - url: https://github.com/ydogandjiev/hass-sutro
           - url: https://github.com/youdroid/home-assistant-gitea
           - url: https://github.com/youdroid/home-assistant-gogs
           - url: https://github.com/zacherythomas/homeassistant-smartrent
             description: "SmartRent locks, thermostats, sensors, switches"
           - url: https://github.com/legrego/homeassistant-elasticsearch
             description: "Publishes entity state changes to Elasticsearch"
+      - name: Pets
+        repos:
+          - url: https://github.com/benleb/sureha
+            description: "Sure Petcare flaps and pet location"
+          - url: https://github.com/hasscc/petkit
+          - url: https://github.com/itchannel/apex-ha
+            description: "Local Neptune Apex aquarium controller"
+          - url: https://github.com/ydogandjiev/hass-sutro
+          - url: https://github.com/jjjonesjr33/petlibro
+            description: "Pet feeders, fountains, and a smart litter box"
+          - url: https://github.com/dcmeglio/homeassistant-petsafe
+            description: "PetSafe feeders and ScoopFree litter boxes"
+          - url: https://github.com/robertd502/home-assistant-petkit
+            description: "PetKit feeders, fountains, and litter boxes"
       - name: Presence
         repos:
           - url: https://github.com/adamnaj/linksys_velop
@@ -2411,6 +2326,107 @@ categories:
             description: "Unraid system, VMs, and containers via GraphQL"
           - url: https://github.com/tomaae/homeassistant-truenas
             description: "TrueNAS system, disks, pools, and datasets"
+      - name: Solar
+        repos:
+          - url: https://github.com/alexdelprete/ha-abb-powerone-pvi-sunspec
+            description: "Legacy ABB, Power-One, and FIMER inverters"
+          - url: https://github.com/binsentsu/home-assistant-solaredge-modbus
+            description: "Reads one SolarEdge inverter over Modbus"
+          - url: https://github.com/bjreplay/ha-solcast-solar
+            description: "Solcast PV forecast, with shading dampening"
+          - url: https://github.com/cjne/ha-sunspec
+            description: "SunSpec inverters and meters over Modbus"
+          - url: https://github.com/cyberjunky/home-assistant-toon_smartmeter
+            description: "Gas, power, and solar from a rooted Toon"
+          - url: https://github.com/davidrapan/ha-solarman
+            description: "Solarman stick loggers over Modbus TCP"
+          - url: https://github.com/djansen1987/sajesolar
+            description: "SAJ eSolar portal, most accounts moved to Elekeeper"
+          - url: https://github.com/dm82m/hass-deltasol-km2
+            description: "Resol KM and DL solar controllers over VBus"
+          - url: https://github.com/drc38/fronius_solarweb
+            description: "Fronius Solar.web for an inverter on another network"
+          - url: https://github.com/faanskit/ha-esolar
+          - url: https://github.com/fsaris/home-assistant-zonneplan-one
+            description: "Zonneplan solar, battery, charger, and prices"
+          - url: https://github.com/hultenvp/home_assistant_omnik_solar
+          - url: https://github.com/hultenvp/solis-sensor
+            description: "Solis inverters via the unstable SolisCloud API"
+          - url: https://github.com/jmcollin78/solar_optimizer
+            description: "Switches loads when solar production has spare power"
+          - url: https://github.com/macxq/foxess-ha
+            description: "FoxESS inverters through the FoxESS cloud API"
+          - url: https://github.com/marq24/ha-evcc
+            description: "Controls local evcc solar charging for an EV"
+          - url: https://github.com/miguelangellv/balance_neto
+            description: "Hourly net billing for Spanish solar exports"
+          - url: https://github.com/miguelangellv/ha-octopus-spain
+            description: "Spanish Octopus bills and the Solar Wallet"
+          - url: https://github.com/mletenay/home-assistant-goodwe-inverter
+            description: "Experimental GoodWe EMS and Eco charge modes"
+          - url: https://github.com/nathanmarlor/foxess_modbus
+            description: "Local FoxESS H-series inverters and derivatives, no cloud"
+          - url: https://github.com/robbinjanssen/home-assistant-omnik-inverter
+            description: "Reads an Omnik inverter on the LAN"
+          - url: https://github.com/safepay/sensor.fronius
+          - url: https://github.com/stephanjoubert/home_assistant_solarman
+          - url: https://github.com/suaveolent/ha-hoymiles-wifi
+            description: "Hoymiles inverters over Wi-Fi"
+          - url: https://github.com/thomluther/ha-anker-solix
+            description: "Anker Solix batteries and inverters via the Anker cloud"
+          - url: https://github.com/tijsverkoyen/homeassistant-fusionsolar
+            description: "Huawei FusionSolar plants via kiosk or OpenAPI"
+          - url: https://github.com/timsoethout/goodwe-sems-home-assistant
+            description: "GoodWe SEMS+ cloud data and inverter controls"
+          - url: https://github.com/timvancann/homeassistant-growatt
+          - url: https://github.com/weltenwort/home-assistant-rct-power-integration
+            description: "Reads RCT Power inverters"
+          - url: https://github.com/willcodeforcats/solaredge-modbus-multi
+            description: "SolarEdge inverters, meters, and batteries"
+          - url: https://github.com/wills106/homeassistant-solax-modbus
+            description: "Local Modbus for SolaX, Solis, Growatt, and Sofar"
+          - url: https://github.com/wimb0/home-assistant-saj-r5-modbus
+            description: "Local SAJ R5, Sununo, Suntrio, and Zonneplan"
+          - url: https://github.com/wlcrs/huawei_solar
+            description: "Huawei solar inverters over Modbus"
+      - name: Tariffs
+        repos:
+          - url: https://github.com/azogue/ha-pvpc-custom
+            description: "Spain hourly PVPC prices, ahead of core HA"
+          - url: https://github.com/bottlecapdave/homeassistant-octopusenergy
+            description: "UK Octopus electricity and gas tariffs"
+          - url: https://github.com/custom-components/nordpool
+            description: "Nordic, Baltic, and part of Western Europe spot prices"
+          - url: https://github.com/dgomes/ha_erse
+            description: "Portuguese electricity tariffs and a cost estimate"
+          - url: https://github.com/epaulsen/energytariff
+            description: "Norwegian grid-tariff steps from a whole-home meter"
+          - url: https://github.com/firstof9/ha-openei
+            description: "Utility rates from OpenEI"
+          - url: https://github.com/hectorespert/som-energia-hass
+            description: "Som Energia price, compensation, and tariff period"
+          - url: https://github.com/infradom/ecopower_dynamic_grid_prices
+          - url: https://github.com/jaccor/hass-entso-e
+            description: "Day-ahead prices for European countries from ENTSO-E"
+          - url: https://github.com/jugla/keyatome
+            description: "TotalEnergies Key Atome Linky consumption"
+          - url: https://github.com/knudsvik/energyscore
+            description: "score how energy is utilized based on price point"
+          - url: https://github.com/linsvensson/sensor.greenely
+            description: "get usage data and prices from Greenely"
+          - url: https://github.com/luuuis/hass_omie
+            description: "Spain and Portugal day-ahead prices from OMIE"
+          - url: https://github.com/mampfes/ha_epex_spot
+            description: "Electricity prices from the EPEX Spot exchange"
+          - url: https://github.com/mandinger/fork-ha-octopus-spain
+          - url: https://github.com/markgdev/home-assistant_octopusagile
+          - url: https://github.com/martinarva/dynamic_energy_cost
+            description: "Cost sensors from a price and a power sensor"
+          - url: https://github.com/mtrab/energidataservice
+          - url: https://github.com/slesinger/homeassistant-predistribuce
+            description: "PRE Distribuce low-tariff HDO schedule"
+          - url: https://github.com/Cmajda/ha_cez_distribuce
+            description: "CEZ HDO low and high tariff schedule"
       - name: Transport
         repos:
           - url: https://github.com/amaximus/bkk_stop
