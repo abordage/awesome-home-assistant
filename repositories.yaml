@@ -1228,8 +1228,6 @@ categories:
           - url: https://github.com/elden1337/hass-peaq
             description: "EV charging below the peak or on cheap hours, no new features"
           - url: https://github.com/epenet/hassrenaultze
-          - url: https://github.com/fondberg/easee_hass
-            description: "Controls Easee EV chargers and equalizers"
           - url: https://github.com/gndean/home-assistant-hypervolt-charger
             description: "Hypervolt charger, solar and tariff control"
           - url: https://github.com/hardbyte/ha-evnex
