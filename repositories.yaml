@@ -565,6 +565,8 @@ categories:
       - name: Maps
         repos:
           - url: https://github.com/adizanni/floor3d-card
+          - url: https://github.com/alex-2t/home-twin
+            description: "Live 3D floor plan drawn over a plan photo, or by AI"
           - url: https://github.com/azuwis/zigbee2mqtt-networkmap
             description: "Draws the Zigbee2MQTT network map"
           - url: https://github.com/fineemb/lovelace-cn-map-card
