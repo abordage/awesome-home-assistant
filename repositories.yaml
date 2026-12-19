@@ -1549,6 +1549,8 @@ categories:
             description: "Calculates body composition from weight and impedance"
           - url: https://github.com/edwork/homeassistant-peloton-sensor
             description: "integration for Peloton: live workout sensors"
+          - url: https://github.com/gregt1993/Health_Bridge
+            description: "Publishes Apple Health and Watch readings as sensors"
           - url: https://github.com/guylewin/home-assistant-lifetime-fitness
           - url: https://github.com/jcgoette/baby_buddy_homeassistant
             description: "Baby Buddy sensors, timers, and data entries"
