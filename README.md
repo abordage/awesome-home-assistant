@@ -235,7 +235,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Analog clock with a localized date [tomasrudh/analogclock](https://github.com/tomasrudh/analogclock) ☆`28`
 - Days between a date and today [a-p-z/datetime-card](https://github.com/a-p-z/datetime-card) ☆`23`
 - Controls a StarLine car alarm [Anonym-tsk/lovelace-starline-card](https://github.com/Anonym-tsk/lovelace-starline-card) ☆`38`
-- Show Nintendo Switch games on sale from your wish list [custom-cards/nintendo-wishlist-card](https://github.com/custom-cards/nintendo-wishlist-card) ☆`16`
+- Shows Switch games on sale from your wish list [custom-cards/nintendo-wishlist-card](https://github.com/custom-cards/nintendo-wishlist-card) ☆`16`
 - Shows departures and delays from HASL sensors [hasl-sensor/lovelace-hasl-departure-card](https://github.com/hasl-sensor/lovelace-hasl-departure-card) ☆`24`
 - Fullscreen, zoom, and screen lock [mathoudebine/homeassistant-browser-control-card](https://github.com/mathoudebine/homeassistant-browser-control-card) ☆`27`
 - Companion card for the Irrigation Unlimited integration [rgc99/irrigation-unlimited-card](https://github.com/rgc99/irrigation-unlimited-card) ☆`23`
@@ -346,7 +346,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Universal remote for TVs and media players [Nerwyn/universal-remote-card](https://github.com/Nerwyn/universal-remote-card) ☆`649`
 - Remote Control for LG TV WebOS [madmicio/LG-WebOS-Remote-Control](https://github.com/madmicio/LG-WebOS-Remote-Control) ☆`606`
 - Sends IR commands from an on-screen remote [dimagoltsman/generic-remote-control-card](https://github.com/dimagoltsman/generic-remote-control-card) ☆`104`
-- A card that simplifies TV interaction from HomeAssistant [iablon/HomeAssistant-Touchpad-Card](https://github.com/iablon/HomeAssistant-Touchpad-Card) ☆`23`
+- Touchpad remote for controlling a Samsung TV [iablon/HomeAssistant-Touchpad-Card](https://github.com/iablon/HomeAssistant-Touchpad-Card) ☆`23`
 
 <a id="dashboards--status"></a>
 **Status**
@@ -358,7 +358,7 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 - Buttons with tap, double-tap, and hold actions [jcwillox/lovelace-paper-buttons-row](https://github.com/jcwillox/lovelace-paper-buttons-row) ☆`370`
 - Vehicle range, status, and a small map [ngocjohn/vehicle-status-card](https://github.com/ngocjohn/vehicle-status-card) ☆`319`
 - Slider and button cards [AnthonMS/my-cards](https://github.com/AnthonMS/my-cards) ☆`177`
-- A button card with an integrated slider for your entities [custom-cards/slider-button-card](https://github.com/custom-cards/slider-button-card) ☆`145`
+- Button card with an integrated entity slider [custom-cards/slider-button-card](https://github.com/custom-cards/slider-button-card) ☆`145`
 - Neumorphic card with templated text [Savjee/button-text-card](https://github.com/Savjee/button-text-card) ☆`131`
 - Collects OpenSprinkler status on one card [rianadon/opensprinkler-card](https://github.com/rianadon/opensprinkler-card) ☆`89`
 - Two or three preset speeds for a fan [finity69x2/fan-percent-button-row](https://github.com/finity69x2/fan-percent-button-row) ☆`40`
@@ -1342,11 +1342,11 @@ Integrations, dashboards, themes, add-ons, ESPHome components, and tools for Hom
 1. XY Screens and See Max projector screens and lifts [rrooggiieerr/homeassistant-xyscreens](https://github.com/rrooggiieerr/homeassistant-xyscreens) ☆`6`
 1. ESP32 SIP phone with calls and optional video [n-IA-hane/esphome-voip-stack](https://github.com/n-IA-hane/esphome-voip-stack) ☆`15`
 1. Shifts an ESPHome light's color with the sun [mdvorak/esphome-adaptive-lighting](https://github.com/mdvorak/esphome-adaptive-lighting) ☆`11`
-1. Home Assistant integration for the water heater CLAGE DSX Touch connected through a Clage Homeserver [klacol/homeassistant-clage_homeserver](https://github.com/klacol/homeassistant-clage_homeserver) ☆`7`
+1. Controls CLAGE DSX Touch through Homeserver [klacol/homeassistant-clage_homeserver](https://github.com/klacol/homeassistant-clage_homeserver) ☆`7`
 1. Windcentrale turbine output and news [jobvk/Home-Assistant-Windcentrale](https://github.com/jobvk/Home-Assistant-Windcentrale) ☆`14`
 1. Itho fans, MiLight, LD2410S, DCF77, and an I2C sniffer [hencou/esphome_components](https://github.com/hencou/esphome_components) ☆`1`
 1. Local HIQ lights, blinds, climate, and scenes [killer0071234/ha-hiq](https://github.com/killer0071234/ha-hiq) ☆`6`
-1. Fire protection integration for Home Assistant with data provided by NÉBIH [amaximus/fire_protection_hu](https://github.com/amaximus/fire_protection_hu) ☆`8`
+1. Shows county fire-ban status from NÉBIH [amaximus/fire_protection_hu](https://github.com/amaximus/fire_protection_hu) ☆`8`
 1. Meter readings from an EMU M-Bus Center [redlukas/emu_mbus_center](https://github.com/redlukas/emu_mbus_center) ☆`5`
 1. Sentiotec sauna over RS-485 [astrandb/sentio](https://github.com/astrandb/sentio) ☆`4`
 1. Swedish coastal weather and sea level [astrandb/viva](https://github.com/astrandb/viva) ☆`8`
