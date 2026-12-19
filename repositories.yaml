@@ -244,6 +244,7 @@ categories:
           - url: https://github.com/custom-cards/group-element
             description: "Groups picture elements and toggles them"
           - url: https://github.com/custom-cards/nintendo-wishlist-card
+            description: "Shows Switch games on sale from your wish list"
           - url: https://github.com/custom-cards/pc-card
           - url: https://github.com/custom-cards/plan-coordinates
           - url: https://github.com/custom-cards/rmv-card
@@ -605,6 +606,7 @@ categories:
           - url: https://github.com/dimagoltsman/generic-remote-control-card
             description: "Sends IR commands from an on-screen remote"
           - url: https://github.com/iablon/homeassistant-touchpad-card
+            description: "Touchpad remote for controlling a Samsung TV"
           - url: https://github.com/iantrich/roku-card
           - url: https://github.com/ljmerza/harmony-remote-card
           - url: https://github.com/madmicio/channel-pad
@@ -627,6 +629,7 @@ categories:
             description: "States, attributes, and icons on one entity row"
           - url: https://github.com/custom-cards/secondaryinfo-entity-row
           - url: https://github.com/custom-cards/slider-button-card
+            description: "Button card with an integrated entity slider"
           - url: https://github.com/dooz127/swipe-glance-card
           - url: https://github.com/finity69x2/binary-control-button-row
             description: "On and off buttons for any binary entity"
@@ -1349,6 +1352,7 @@ categories:
           - url: https://github.com/jurajnyiri/homeassistant-atrea
             description: "Controls Atrea ventilation units"
           - url: https://github.com/klacol/homeassistant-clage_homeserver
+            description: "Controls CLAGE DSX Touch through Homeserver"
           - url: https://github.com/libdyson-wg/ha-dyson
             description: "Controls Wi-Fi Dyson devices"
           - url: https://github.com/mampfes/ha_freeair_connect
@@ -1851,6 +1855,7 @@ categories:
           - url: https://github.com/alryaz/hass-moscow-pgu
           - url: https://github.com/alryaz/hass-tns-energo
           - url: https://github.com/amaximus/fire_protection_hu
+            description: "Shows county fire-ban status from NÉBIH"
           - url: https://github.com/amaximus/met_alerts_hu
           - url: https://github.com/amaximus/radioactivity_hu
           - url: https://github.com/amitfin/daily_schedule
