@@ -1309,6 +1309,7 @@ categories:
       - name: Climate
         repos:
           - url: https://github.com/0xalon/dolphin
+            description: "Controls Dolphin water heaters, shower counts, and Sabbath mode"
           - url: https://github.com/aceindy/duepi_evo
             description: "Controls a Duepi Evo pellet stove over Wi-Fi"
           - url: https://github.com/amosyuen/ha-eight-sleep-climate
