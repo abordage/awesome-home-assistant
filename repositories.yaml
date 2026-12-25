@@ -2250,6 +2250,7 @@ categories:
             description: "Devices seen by a ZTE router"
           - url: https://github.com/mkerix/room-assistant
           - url: https://github.com/moox-it/hass-moox-track
+            description: "Shows MOOX vehicles on the map and geofence alerts"
           - url: https://github.com/mudape/iphonedetect
             description: "Detects iPhones on the LAN, even in deep sleep"
           - url: https://github.com/paulannekov/home-assistant-padavan-tracker
