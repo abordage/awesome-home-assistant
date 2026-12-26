@@ -2348,6 +2348,8 @@ categories:
             description: "Hourly net billing for Spanish solar exports"
           - url: https://github.com/miguelangellv/ha-octopus-spain
             description: "Spanish Octopus bills and the Solar Wallet"
+          - url: https://github.com/mandinger/fork-ha-octopus-spain
+            description: "Reads hourly Octopus Spain use, bills, and Solar Wallet"
           - url: https://github.com/mletenay/home-assistant-goodwe-inverter
             description: "GoodWe EMS and Eco charge modes"
           - url: https://github.com/nathanmarlor/foxess_modbus
@@ -2402,8 +2404,6 @@ categories:
             description: "Spain and Portugal day-ahead prices from OMIE"
           - url: https://github.com/mampfes/ha_epex_spot
             description: "Electricity prices from the EPEX Spot exchange"
-          - url: https://github.com/mandinger/fork-ha-octopus-spain
-            description: "Reads hourly Octopus Spain use, bills, and Solar Wallet"
           - url: https://github.com/markgdev/home-assistant_octopusagile
           - url: https://github.com/martinarva/dynamic_energy_cost
             description: "Cost sensors from a price and a power sensor"
