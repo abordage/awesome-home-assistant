@@ -1326,7 +1326,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
-1. Integración de Octopus Energy España para Home Assistant (HACS): consumo, precios actuales, facturas con PDF y Solar Wallet. [mandinger/fork-ha-octopus-spain](https://github.com/mandinger/fork-ha-octopus-spain) ☆`12`
+1. Reads hourly Octopus Spain use, bills, and Solar Wallet [mandinger/fork-ha-octopus-spain](https://github.com/mandinger/fork-ha-octopus-spain) ☆`12`
 1. ESP32 SIP phone with calls and optional video [n-IA-hane/esphome-voip-stack](https://github.com/n-IA-hane/esphome-voip-stack) ☆`15`
 1. Som Energia price, compensation, and tariff period [hectorespert/som-energia-hass](https://github.com/hectorespert/som-energia-hass) ☆`10`
 1. ESPHome lamps, CO2, particles, and miners [andrewjswan/esphome-components](https://github.com/andrewjswan/esphome-components) ☆`4`
