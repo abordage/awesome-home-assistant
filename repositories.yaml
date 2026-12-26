@@ -2403,6 +2403,7 @@ categories:
           - url: https://github.com/mampfes/ha_epex_spot
             description: "Electricity prices from the EPEX Spot exchange"
           - url: https://github.com/mandinger/fork-ha-octopus-spain
+            description: "Reads hourly Octopus Spain use, bills, and Solar Wallet"
           - url: https://github.com/markgdev/home-assistant_octopusagile
           - url: https://github.com/martinarva/dynamic_energy_cost
             description: "Cost sensors from a price and a power sensor"
