@@ -2,9 +2,9 @@
 
 ![Awesome](https://raw.githubusercontent.com/abordage/schemas/main/badges/awesome.svg)
 [![Last update](https://img.shields.io/github/last-commit/abordage/awesome-home-assistant?label=last%20update)](README.md)
-![Repositories](https://img.shields.io/badge/repositories-824-06b6d4)
+![Repositories](https://img.shields.io/badge/repositories-825-06b6d4)
 [![Contributors](https://img.shields.io/github/contributors/abordage/awesome-home-assistant?color=blue)](https://github.com/abordage/awesome-home-assistant/graphs/contributors)
-![Total Stars](https://img.shields.io/badge/total%20stars-622,663-gold)
+![Total Stars](https://img.shields.io/badge/total%20stars-623,047-gold)
 [![License](https://img.shields.io/github/license/abordage/awesome-home-assistant)](LICENSE)
 
 **Automated. Curated. Ranked.**
@@ -100,15 +100,15 @@ The list selects live projects by topic and activity. Repository code, dependenc
 ## Add-ons
 
 - Repository of extra add-ons from one maintainer [alexbelgium/hassio-addons](https://github.com/alexbelgium/hassio-addons) ☆`2,696`
-- The official Apps repository for Home Assistant [home-assistant/apps](https://github.com/home-assistant/apps) ☆`2,306`
+- The official Apps repository for Home Assistant [home-assistant/apps](https://github.com/home-assistant/apps) ☆`2,307`
 - Official Zigbee2MQTT Home Assistant add-on [zigbee2mqtt/hassio-zigbee2mqtt](https://github.com/zigbee2mqtt/hassio-zigbee2mqtt) ☆`2,064`
 - Community app repository, added by default [hassio-addons/repository](https://github.com/hassio-addons/repository) ☆`1,740`
 - Cloudflare tunnel for remote access, no open ports [homeassistant-apps/app-cloudflared](https://github.com/homeassistant-apps/app-cloudflared) ☆`1,612`
 - Browser VS Code with Home Assistant completion [hassio-addons/app-vscode](https://github.com/hassio-addons/app-vscode) ☆`798`
-- Wires devices, APIs, and services in a flow editor [hassio-addons/app-node-red](https://github.com/hassio-addons/app-node-red) ☆`664`
+- Wires devices, APIs, and services in a flow editor [hassio-addons/app-node-red](https://github.com/hassio-addons/app-node-red) ☆`665`
 - VPN that joins devices without opening ports [hassio-addons/app-tailscale](https://github.com/hassio-addons/app-tailscale) ☆`593`
 - SSH server and a web terminal in the frontend [hassio-addons/app-ssh](https://github.com/hassio-addons/app-ssh) ☆`564`
-- DNS that blocks ads and trackers on the network [hassio-addons/app-adguard-home](https://github.com/hassio-addons/app-adguard-home) ☆`570`
+- DNS that blocks ads and trackers on the network [hassio-addons/app-adguard-home](https://github.com/hassio-addons/app-adguard-home) ☆`571`
 - Stock, shopping lists, recipes, and chores [hassio-addons/app-grocy](https://github.com/hassio-addons/app-grocy) ☆`473`
 - Manages a UniFi network in the browser [hassio-addons/app-unifi](https://github.com/hassio-addons/app-unifi) ☆`396`
 - Sends AirPlay audio to Chromecast speakers [hassio-addons/app-aircast](https://github.com/hassio-addons/app-aircast) ☆`412`
@@ -144,7 +144,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="automations--blueprints"></a>
 **Blueprints**
 
-- Importable automation blueprints, maintained as a set [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,491`
+- Importable automation blueprints, maintained as a set [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,492`
 - Window cover blueprint, with a trace analyzer [hvorragend/ha-blueprints](https://github.com/hvorragend/ha-blueprints) ☆`179`
 
 <a id="automations--runtimes"></a>
@@ -152,7 +152,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 - Python automations, with state bound to variables [custom-components/pyscript](https://github.com/custom-components/pyscript) ☆`1,208`
 - Runs device actions on a schedule [nielsfaber/scheduler-component](https://github.com/nielsfaber/scheduler-component) ☆`941`
-- Creates and updates entities from Node-RED [zachowj/hass-node-red](https://github.com/zachowj/hass-node-red) ☆`594`
+- Creates and updates entities from Node-RED [zachowj/hass-node-red](https://github.com/zachowj/hass-node-red) ☆`595`
 ## Clients
 
 - Home Assistant Companion for Android [home-assistant/android](https://github.com/home-assistant/android) ☆`4,166`
@@ -169,7 +169,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="dashboards--calendar"></a>
 **Calendar**
 
-- Calendar card with four layouts and a visual editor [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) ☆`1,452`
+- Calendar card with four layouts and a visual editor [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) ☆`1,453`
 - Calendar card with an event list and a month view [totaldebug/atomic-calendar-revive](https://github.com/totaldebug/atomic-calendar-revive) ☆`697`
 - Week view of events from one or more calendars [FamousWolf/week-planner-card](https://github.com/FamousWolf/week-planner-card) ☆`531`
 - Shows which trash is collected, from calendar events [idaho/hassio-trash-card](https://github.com/idaho/hassio-trash-card) ☆`396`
@@ -184,15 +184,15 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="dashboards--cards"></a>
 **Cards**
 
-- Card collection you edit without writing YAML [piitaya/lovelace-mushroom](https://github.com/piitaya/lovelace-mushroom) ☆`5,369`
-- Cards with pop-ups and a module store [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) ☆`4,837`
+- Card collection you edit without writing YAML [piitaya/lovelace-mushroom](https://github.com/piitaya/lovelace-mushroom) ☆`5,371`
+- Cards with pop-ups and a module store [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) ☆`4,840`
 - Button for any entity, with its own actions [custom-cards/button-card](https://github.com/custom-cards/button-card) ☆`2,564`
 - Fills cards with entities that match a filter [thomasloven/lovelace-auto-entities](https://github.com/thomasloven/lovelace-auto-entities) ☆`1,867`
-- Edits device schedules for the scheduler component [nielsfaber/scheduler-card](https://github.com/nielsfaber/scheduler-card) ☆`1,305`
+- Edits device schedules for the scheduler component [nielsfaber/scheduler-card](https://github.com/nielsfaber/scheduler-card) ☆`1,307`
 - Shows production, storage, and use in 2.5D [ReikanYsora/Helios](https://github.com/ReikanYsora/Helios) ☆`1,096`
 - Sun position card, continued from the Sun Card [rejuvenate/lovelace-horizon-card](https://github.com/rejuvenate/lovelace-horizon-card) ☆`696`
-- Swipes between dashboard views [zanna-37/hass-swipe-navigation](https://github.com/zanna-37/hass-swipe-navigation) ☆`598`
-- Card config that can run JavaScript [iantrich/config-template-card](https://github.com/iantrich/config-template-card) ☆`576`
+- Swipes between dashboard views [zanna-37/hass-swipe-navigation](https://github.com/zanna-37/hass-swipe-navigation) ☆`599`
+- Card config that can run JavaScript [iantrich/config-template-card](https://github.com/iantrich/config-template-card) ☆`577`
 - Plant cards for readings and care tasks [Olen/lovelace-flower-card](https://github.com/Olen/lovelace-flower-card) ☆`529`
 - Dynamically replace cards depending on occasion [thomasloven/lovelace-state-switch](https://github.com/thomasloven/lovelace-state-switch) ☆`477`
 - Makes and receives SIP calls from the dashboard [TECH7Fox/sipcore-hass-integration](https://github.com/TECH7Fox/sipcore-hass-integration) ☆`343`
@@ -240,13 +240,13 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="dashboards--charts"></a>
 **Charts**
 
-- Line graph and the current value of a sensor [kalkih/mini-graph-card](https://github.com/kalkih/mini-graph-card) ☆`3,936`
-- Charts entity history with ApexCharts on Lovelace [RomRider/apexcharts-card](https://github.com/RomRider/apexcharts-card) ☆`1,953`
+- Line graph and the current value of a sensor [kalkih/mini-graph-card](https://github.com/kalkih/mini-graph-card) ☆`3,937`
+- Charts entity history with ApexCharts on Lovelace [RomRider/apexcharts-card](https://github.com/RomRider/apexcharts-card) ☆`1,954`
 - Plots interactive graphs [dbuezas/lovelace-plotly-graph-card](https://github.com/dbuezas/lovelace-plotly-graph-card) ☆`730`
 - Sankey chart of flows between numeric entities [MindFreeze/ha-sankey-chart](https://github.com/MindFreeze/ha-sankey-chart) ☆`687`
 - Progress bar for timers and timed devices [rianadon/timer-bar-card](https://github.com/rianadon/timer-bar-card) ☆`619`
 - Gauge you lay out with text, icons, and history [AmoebeLabs/flex-horseshoe-card](https://github.com/AmoebeLabs/flex-horseshoe-card) ☆`401`
-- Bar for a battery, a cycle, or a level [francois-le-ko4la/lovelace-entity-progress-card](https://github.com/francois-le-ko4la/lovelace-entity-progress-card) ☆`297`
+- Bar for a battery, a cycle, or a level [francois-le-ko4la/lovelace-entity-progress-card](https://github.com/francois-le-ko4la/lovelace-entity-progress-card) ☆`298`
 - Gauge card with a needle, half circle, or pie [selvalt7/modern-circular-gauge](https://github.com/selvalt7/modern-circular-gauge) ☆`292`
 - Sensor bars and gauges, also inside a tile [cdelaet/sensor-bar-card-plus](https://github.com/cdelaet/sensor-bar-card-plus) ☆`111`
 - Australian rain radar that pans and zooms [Makin-Things/bom-radar-card](https://github.com/Makin-Things/bom-radar-card) ☆`122`
@@ -290,7 +290,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 **Kiosk**
 
 - Wall panel mode with a photo and video screensaver [j-a-n/lovelace-wallpanel](https://github.com/j-a-n/lovelace-wallpanel) ☆`901`
-- Hides the Home Assistant header and/or sidebar [NemesisRE/kiosk-mode](https://github.com/NemesisRE/kiosk-mode) ☆`867`
+- Hides the Home Assistant header and/or sidebar [NemesisRE/kiosk-mode](https://github.com/NemesisRE/kiosk-mode) ☆`869`
 
 <a id="dashboards--layout"></a>
 **Layout**
@@ -318,13 +318,13 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="dashboards--maps"></a>
 **Maps**
 
-- Controls map-based robot vacuums [PiotrMachowski/lovelace-xiaomi-vacuum-map-card](https://github.com/PiotrMachowski/lovelace-xiaomi-vacuum-map-card) ☆`1,977`
+- Controls map-based robot vacuums [PiotrMachowski/lovelace-xiaomi-vacuum-map-card](https://github.com/PiotrMachowski/lovelace-xiaomi-vacuum-map-card) ☆`1,978`
 - 3D floor plan you draw and control [Mastershort/neonplan3d](https://github.com/Mastershort/neonplan3d) ☆`1,606`
 - Floorplan card with a drag-and-drop editor [irori-org/easy-floorplan](https://github.com/irori-org/easy-floorplan) ☆`729`
 - Draws the Zigbee2MQTT network map [azuwis/zigbee2mqtt-networkmap](https://github.com/azuwis/zigbee2mqtt-networkmap) ☆`339`
 - Floor plan panel for lights, locks, and room presence [gbroeckling/padspanHA](https://github.com/gbroeckling/padspanHA) ☆`317`
 - Map of entities, with history and extra layers [nathan-gs/ha-map-card](https://github.com/nathan-gs/ha-map-card) ☆`145`
-- Live 3D floor plan drawn over a plan photo, or by AI [Alex-2t/home-twin](https://github.com/Alex-2t/home-twin) ☆`60`
+- Live 3D floor plan drawn over a plan photo, or by AI [Alex-2t/home-twin](https://github.com/Alex-2t/home-twin) ☆`61`
 - Amap map card, a remake of the official map card [fineemb/lovelace-cn-map-card](https://github.com/fineemb/lovelace-cn-map-card) ☆`52`
 
 <a id="dashboards--media"></a>
@@ -337,8 +337,8 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="dashboards--remotes"></a>
 **Remotes**
 
-- Remotes drawn to look like the physical ones [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,136`
-- Universal remote for TVs and media players [Nerwyn/universal-remote-card](https://github.com/Nerwyn/universal-remote-card) ☆`653`
+- Remotes drawn to look like the physical ones [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,137`
+- Universal remote for TVs and media players [Nerwyn/universal-remote-card](https://github.com/Nerwyn/universal-remote-card) ☆`654`
 - Remote Control for LG TV WebOS [madmicio/LG-WebOS-Remote-Control](https://github.com/madmicio/LG-WebOS-Remote-Control) ☆`608`
 - Sends IR commands from an on-screen remote [dimagoltsman/generic-remote-control-card](https://github.com/dimagoltsman/generic-remote-control-card) ☆`104`
 - Touchpad remote for controlling a Samsung TV [iablon/HomeAssistant-Touchpad-Card](https://github.com/iablon/HomeAssistant-Touchpad-Card) ☆`23`
@@ -351,7 +351,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Slider on a row of an entities card [thomasloven/lovelace-slider-entity-row](https://github.com/thomasloven/lovelace-slider-entity-row) ☆`929`
 - Buttons, sliders, and inputs that run actions [Nerwyn/custom-card-features](https://github.com/Nerwyn/custom-card-features) ☆`460`
 - Buttons with tap, double-tap, and hold actions [jcwillox/lovelace-paper-buttons-row](https://github.com/jcwillox/lovelace-paper-buttons-row) ☆`370`
-- Vehicle range, status, and a small map [ngocjohn/vehicle-status-card](https://github.com/ngocjohn/vehicle-status-card) ☆`320`
+- Vehicle range, status, and a small map [ngocjohn/vehicle-status-card](https://github.com/ngocjohn/vehicle-status-card) ☆`321`
 - Slider and button cards [AnthonMS/my-cards](https://github.com/AnthonMS/my-cards) ☆`176`
 - Button card with an integrated entity slider [custom-cards/slider-button-card](https://github.com/custom-cards/slider-button-card) ☆`146`
 - Neumorphic card with templated text [Savjee/button-text-card](https://github.com/Savjee/button-text-card) ☆`131`
@@ -365,7 +365,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 **Strategies**
 
 - Custom dashboard, now continued in a fork [matt8707/ha-fusion](https://github.com/matt8707/ha-fusion) ☆`3,028`
-- Theme of cards and chips [UI-Lovelace-Minimalist/UI](https://github.com/UI-Lovelace-Minimalist/UI) ☆`2,110`
+- Theme of cards and chips [UI-Lovelace-Minimalist/UI](https://github.com/UI-Lovelace-Minimalist/UI) ☆`2,111`
 - Auto-built dashboard; new work is elsewhere [dwainscheeren/dwains-lovelace-dashboard](https://github.com/dwainscheeren/dwains-lovelace-dashboard) ☆`2,091`
 - Control devices by mapping them onto an SVG [ExperienceLovelace/ha-floorplan](https://github.com/ExperienceLovelace/ha-floorplan) ☆`1,688`
 - Personal mobile-first dashboard, shared as-is [Clooos/Home-Assistant-Mobile-First](https://github.com/Clooos/Home-Assistant-Mobile-First) ☆`1,402`
@@ -376,12 +376,12 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="dashboards--themes"></a>
 **Themes**
 
-- Frosted glass theme in light or dark [wessamlauf/homeassistant-frosted-glass-themes](https://github.com/wessamlauf/homeassistant-frosted-glass-themes) ☆`1,119`
+- Frosted glass theme in light or dark [wessamlauf/homeassistant-frosted-glass-themes](https://github.com/wessamlauf/homeassistant-frosted-glass-themes) ☆`1,120`
 - Themes inspired by iOS Dark and Light Mode [basnijholt/lovelace-ios-themes](https://github.com/basnijholt/lovelace-ios-themes) ☆`898`
-- Star Trek LCARS theme [th3jesta/ha-lcars](https://github.com/th3jesta/ha-lcars) ☆`634`
+- Star Trek LCARS theme [th3jesta/ha-lcars](https://github.com/th3jesta/ha-lcars) ☆`635`
 - Theme and cards in light and dark palettes [acosta290/fluvy](https://github.com/acosta290/fluvy) ☆`610`
 - Soothing pastel theme for Home Assistant [catppuccin/home-assistant](https://github.com/catppuccin/home-assistant) ☆`529`
-- Material Design 3 Theme for Home Assistant [Nerwyn/material-you-theme](https://github.com/Nerwyn/material-you-theme) ☆`500`
+- Material Design 3 Theme for Home Assistant [Nerwyn/material-you-theme](https://github.com/Nerwyn/material-you-theme) ☆`501`
 - Dark, light, and e-ink theme [TilmanGriesel/graphite](https://github.com/TilmanGriesel/graphite) ☆`490`
 - Liquid Glass theme for iOS and visionOS [Nezz/homeassistant-visionos-theme](https://github.com/Nezz/homeassistant-visionos-theme) ☆`465`
 - Dark Blue Theme for Home Assistant [aFFekopp/noctis](https://github.com/aFFekopp/noctis) ☆`316`
@@ -399,18 +399,18 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="dashboards--vacuums"></a>
 **Vacuums**
 
-- Shows and controls a robot vacuum [denysdovhan/vacuum-card](https://github.com/denysdovhan/vacuum-card) ☆`1,278`
+- Shows and controls a robot vacuum [denysdovhan/vacuum-card](https://github.com/denysdovhan/vacuum-card) ☆`1,279`
 
 <a id="dashboards--weather"></a>
 **Weather**
 
-- Animated rain radar from RainViewer, NOAA, and DWD [jpettitt/weather-radar-card](https://github.com/jpettitt/weather-radar-card) ☆`494`
+- Animated rain radar from RainViewer, NOAA, and DWD [jpettitt/weather-radar-card](https://github.com/jpettitt/weather-radar-card) ☆`495`
 - Upcoming weather as a colored hourly bar [decompil3d/lovelace-hourly-weather](https://github.com/decompil3d/lovelace-hourly-weather) ☆`413`
 - Weather, forecast, marine data, and alerts [r-renato/ha-card-weather-conditions](https://github.com/r-renato/ha-card-weather-conditions) ☆`303`
 - Meteoalarm, Meteo-France and DWD severe weather warnings [MrBartusek/MeteoalarmCard](https://github.com/MrBartusek/MeteoalarmCard) ☆`170`
 - 15-day ColorfulClouds weather forecast [fineemb/lovelace-colorfulclouds-weather-card](https://github.com/fineemb/lovelace-colorfulclouds-weather-card) ☆`121`
 - Meteo-France forecast, rain, and alerts [hacf-fr/lovelace-meteofrance-weather-card](https://github.com/hacf-fr/lovelace-meteofrance-weather-card) ☆`92`
-- Astrophotography conditions from AstroWeather [mawinkler/astroweather-card](https://github.com/mawinkler/astroweather-card) ☆`41`
+- Astrophotography conditions from AstroWeather [mawinkler/astroweather-card](https://github.com/mawinkler/astroweather-card) ☆`42`
 ## ESPHome
 
 
@@ -431,7 +431,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="esphome--components"></a>
 **Components**
 
-- Controls ESP32, ESP8266, BK72xx, and RP2040 from config files [esphome/esphome](https://github.com/esphome/esphome) ☆`12,412`
+- Controls ESP32, ESP8266, BK72xx, and RP2040 from config files [esphome/esphome](https://github.com/esphome/esphome) ☆`12,423`
 - Personal ESPHome components, some now upstream [ssieb/esphome_components](https://github.com/ssieb/esphome_components) ☆`255`
 - ESPHome components for MIoT devices [dhewg/esphome-miot](https://github.com/dhewg/esphome-miot) ☆`255`
 - Trinamic stepper drivers for ESPHome [slimcdk/esphome-custom-components](https://github.com/slimcdk/esphome-custom-components) ☆`77`
@@ -455,7 +455,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 - Local control for Panasonic air conditioners [DomiStyle/esphome-panasonic-ac](https://github.com/DomiStyle/esphome-panasonic-ac) ☆`421`
 - Controls Rheem heaters and HVAC without the cloud [esphome-econet/esphome-econet](https://github.com/esphome-econet/esphome-econet) ☆`396`
-- ESPHome component for AUX air conditioners [GrKoR/esphome_aux_ac_component](https://github.com/GrKoR/esphome_aux_ac_component) ☆`386`
+- ESPHome component for AUX air conditioners [GrKoR/esphome_aux_ac_component](https://github.com/GrKoR/esphome_aux_ac_component) ☆`388`
 - Controls Samsung HVAC units over the bus [omerfaruk-aran/esphome_samsung_hvac_bus](https://github.com/omerfaruk-aran/esphome_samsung_hvac_bus) ☆`340`
 - Wired controller for LG HVAC units using ESPHome [JanM321/esphome-lg-controller](https://github.com/JanM321/esphome-lg-controller) ☆`308`
 - Controls an Ecodan heat pump over CN105 [gekkekoe/esphome-ecodan-hp](https://github.com/gekkekoe/esphome-ecodan-hp) ☆`249`
@@ -472,10 +472,11 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="esphome--network"></a>
 **Network**
 
+- SIP phone system for Home Assistant and ESP32 [n-IA-hane/esphome-intercom](https://github.com/n-IA-hane/esphome-intercom) ☆`341`
 - HomeKit support for ESPHome on an ESP32 [rednblkx/HAP-ESPHome](https://github.com/rednblkx/HAP-ESPHome) ☆`343`
-- SIP phone system for Home Assistant and ESP32 [n-IA-hane/esphome-intercom](https://github.com/n-IA-hane/esphome-intercom) ☆`338`
 - ESPHome UART-over-TCP components and transparent UART [nebulous/esphome-uart-link](https://github.com/nebulous/esphome-uart-link) ☆`31`
 - Stratum-1 NTP server timed by GPS and PPS [tiehfood/esphome-gps-pps-ntp-server](https://github.com/tiehfood/esphome-gps-pps-ntp-server) ☆`21`
+- ESP32 SIP phone with calls and optional video [n-IA-hane/esphome-voip-stack](https://github.com/n-IA-hane/esphome-voip-stack) ☆`16`
 
 <a id="esphome--security"></a>
 **Security**
@@ -491,8 +492,8 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Wi-Fi motion sensing for ESP32 [francescopace/espectre](https://github.com/francescopace/espectre) ☆`10,124`
 ## Example configurations
 
-- Live Bear Stone Smart Home configuration to browse [CCOSTAN/Home-AssistantConfig](https://github.com/CCOSTAN/Home-AssistantConfig) ☆`5,352`
-- Modular config tested nightly on stable, beta, and dev [frenck/home-assistant-config](https://github.com/frenck/home-assistant-config) ☆`2,047`
+- Live Bear Stone Smart Home configuration to browse [CCOSTAN/Home-AssistantConfig](https://github.com/CCOSTAN/Home-AssistantConfig) ☆`5,353`
+- Modular config tested nightly on stable, beta, and dev [frenck/home-assistant-config](https://github.com/frenck/home-assistant-config) ☆`2,048`
 - Personal config built around presence detection [arsaboo/homeassistant-config](https://github.com/arsaboo/homeassistant-config) ☆`1,963`
 - Personal config with documented automations [basnijholt/home-assistant-config](https://github.com/basnijholt/home-assistant-config) ☆`1,981`
 - Personal config with 500+ automations [geekofweek/homeassistant](https://github.com/geekofweek/homeassistant) ☆`1,493`
@@ -539,11 +540,11 @@ The list selects live projects by topic and activity. Repository code, dependenc
 **Appliances**
 
 - Controls Samsung appliances over the LAN, with no cloud [mbillow/localthings](https://github.com/mbillow/localthings) ☆`2,402`
-- Controls Midea M-Smart appliances over the LAN [wuwentao/midea_ac_lan](https://github.com/wuwentao/midea_ac_lan) ☆`1,988`
+- Controls Midea M-Smart appliances over the LAN [wuwentao/midea_ac_lan](https://github.com/wuwentao/midea_ac_lan) ☆`1,990`
 - Detects cycles, names the program, and estimates time left [3dg1luk43/ha_washdata](https://github.com/3dg1luk43/ha_washdata) ☆`1,599`
 - LG ThinQ air, laundry, and kitchen devices [ollo69/ha-smartthinq-sensors](https://github.com/ollo69/ha-smartthinq-sensors) ☆`1,335`
 - Connects Haier smart-home devices [banto6/haier](https://github.com/banto6/haier) ☆`1,295`
-- Controls Bosch, Siemens, Neff, and Constructa programs [ekutner/home-connect-hass](https://github.com/ekutner/home-connect-hass) ☆`1,049`
+- Controls Bosch, Siemens, Neff, and Constructa programs [ekutner/home-connect-hass](https://github.com/ekutner/home-connect-hass) ☆`1,050`
 - Bosch and Siemens appliances over the LAN [chris-mc1/homeconnect_local_hass](https://github.com/chris-mc1/homeconnect_local_hass) ☆`579`
 - Philips purifiers and humidifiers over local CoAP [kongo09/philips-airpurifier-coap](https://github.com/kongo09/philips-airpurifier-coap) ☆`400`
 - Haier, Candy, and Hoover appliances in the hOn app [gvigroux/hon](https://github.com/gvigroux/hon) ☆`304`
@@ -559,16 +560,16 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="integrations--battery"></a>
 **Battery**
 
-- Tracks battery type, last replacement, and low level [andrew-codechimp/HA-Battery-Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) ☆`1,261`
-- Monitors BLE battery management systems [patman15/BMS_BLE-HA](https://github.com/patman15/BMS_BLE-HA) ☆`398`
+- Tracks battery type, last replacement, and low level [andrew-codechimp/HA-Battery-Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) ☆`1,262`
+- Monitors BLE battery management systems [patman15/BMS_BLE-HA](https://github.com/patman15/BMS_BLE-HA) ☆`399`
 - Computes battery charge and discharge from its level [jugla/battery_consumption](https://github.com/jugla/battery_consumption) ☆`19`
 
 <a id="integrations--bluetooth"></a>
 **Bluetooth**
 
-- Xiaomi devices over Wi-Fi, BLE, and Zigbee [al-one/hass-xiaomi-miot](https://github.com/al-one/hass-xiaomi-miot) ☆`6,337`
+- Xiaomi devices over Wi-Fi, BLE, and Zigbee [al-one/hass-xiaomi-miot](https://github.com/al-one/hass-xiaomi-miot) ☆`6,341`
 - Local control for Xiaomi and Aqara gateways [AlexxIT/XiaomiGateway3](https://github.com/AlexxIT/XiaomiGateway3) ☆`2,825`
-- BLE monitor for passive BLE sensors [custom-components/ble_monitor](https://github.com/custom-components/ble_monitor) ☆`2,263`
+- BLE monitor for passive BLE sensors [custom-components/ble_monitor](https://github.com/custom-components/ble_monitor) ☆`2,265`
 - Reads tire pressure, temperature, and battery over BLE [bkbilly/tpms_ble](https://github.com/bkbilly/tpms_ble) ☆`88`
 - Controls a Yeelight bedside lamp over Bluetooth [hcoohb/hass-yeelightbt](https://github.com/hcoohb/hass-yeelightbt) ☆`54`
 - Reads RuuviTag temperature, humidity, pressure, and motion [ruuvi-friends/ruuvi-hass.io](https://github.com/ruuvi-friends/ruuvi-hass.io) ☆`41`
@@ -577,12 +578,12 @@ The list selects live projects by topic and activity. Repository code, dependenc
 **Bridges**
 
 - Local firmware for ESP8266 and ESP32 devices [arendst/Tasmota](https://github.com/arendst/Tasmota) ☆`25,147`
-- Bridges Zigbee devices to MQTT, with no vendor hub [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,984`
+- Bridges Zigbee devices to MQTT, with no vendor hub [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,999`
 - MQTT gateway for 433MHz, IR, and BLE [1technophile/OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) ☆`4,148`
 - Controls climate, media players, fans, and lights over infrared [smartHomeHub/SmartIR](https://github.com/smartHomeHub/SmartIR) ☆`2,896`
 - Milight gateway replacement for an ESP8266 or ESP32 [sidoh/esp8266_milight_hub](https://github.com/sidoh/esp8266_milight_hub) ☆`1,053`
 - Zigbee devices on a modified Aqara gateway [niceboygithub/AqaraGateway](https://github.com/niceboygithub/AqaraGateway) ☆`653`
-- Local Bosch Smart Home Controller, no cloud [tschamm/boschshc-hass](https://github.com/tschamm/boschshc-hass) ☆`244`
+- Local Bosch Smart Home Controller, no cloud [tschamm/boschshc-hass](https://github.com/tschamm/boschshc-hass) ☆`245`
 - Hubitat devices through the Maker API [jason0x43/hacs-hubitat](https://github.com/jason0x43/hacs-hubitat) ☆`239`
 - Adds MQTT discovery for Shelly Gen2, Gen3, and Gen4 [bieniu/ha-shellies-discovery-gen2](https://github.com/bieniu/ha-shellies-discovery-gen2) ☆`193`
 - Niko Home Control II lights, switches, and climate [joleys/niko-home-control-II](https://github.com/joleys/niko-home-control-II) ☆`114`
@@ -615,12 +616,12 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="integrations--cameras"></a>
 **Cameras**
 
-- Network video recorder (NVR) with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`39,147`
-- Low-latency camera streaming gateway [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`15,084`
+- Network video recorder (NVR) with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`39,166`
+- Low-latency camera streaming gateway [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`15,096`
 - NVR that streams cameras to HomeKit, Google Home, and Alexa [koush/scrypted](https://github.com/koush/scrypted) ☆`6,389`
 - Real-time camera streams over WebRTC [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) ☆`2,248`
-- Adds Tapo cameras, doorbells, and chimes [JurajNyiri/HomeAssistant-Tapo-Control](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control) ☆`2,115`
-- Asks a vision model about cameras, images, and video [valentinfrlch/ha-llmvision](https://github.com/valentinfrlch/ha-llmvision) ☆`1,560`
+- Adds Tapo cameras, doorbells, and chimes [JurajNyiri/HomeAssistant-Tapo-Control](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control) ☆`2,117`
+- Asks a vision model about cameras, images, and video [valentinfrlch/ha-llmvision](https://github.com/valentinfrlch/ha-llmvision) ☆`1,561`
 - UI and API to train and run facial recognition [jakowenko/double-take](https://github.com/jakowenko/double-take) ☆`1,451`
 - Frigate sensors, cameras, and media browser [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) ☆`1,354`
 - Dahua and Amcrest cameras, doorbells, and NVRs [rroller/dahua](https://github.com/rroller/dahua) ☆`605`
@@ -645,7 +646,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Tesla vehicles via a third-party refresh token [alandtse/tesla](https://github.com/alandtse/tesla) ☆`798`
 - EU Volkswagen Connect, sign-in blocked [robinostlund/homeassistant-volkswagencarnet](https://github.com/robinostlund/homeassistant-volkswagencarnet) ☆`723`
 - Audi range, mileage, locks, and pre-heating [audiconnect/audi_connect_ha](https://github.com/audiconnect/audi_connect_ha) ☆`392`
-- Mercedes-Benz vehicles through the Mercedes app [ReneNulschDE/mbapi2020](https://github.com/ReneNulschDE/mbapi2020) ☆`374`
+- Mercedes-Benz vehicles through the Mercedes app [ReneNulschDE/mbapi2020](https://github.com/ReneNulschDE/mbapi2020) ☆`376`
 - FordPass vehicles, sign-in currently broken [itchannel/fordpass-ha](https://github.com/itchannel/fordpass-ha) ☆`392`
 - PSA and Leapmotor vehicle controls [andreadegiovine/homeassistant-stellantis-vehicles](https://github.com/andreadegiovine/homeassistant-stellantis-vehicles) ☆`335`
 - Charges an EV in the cheapest electricity intervals [jonasbkarlsson/ev_smart_charging](https://github.com/jonasbkarlsson/ev_smart_charging) ☆`339`
@@ -658,9 +659,9 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Nissan Leaf data sent by the LeafSpy phone app [jesserockz/ha-leafspy](https://github.com/jesserockz/ha-leafspy) ☆`39`
 - Pandora and Benish location, lock, and engine [alryaz/hass-pandora-cas](https://github.com/alryaz/hass-pandora-cas) ☆`62`
 - Tracks cars through the Bouncie web service [mandarons/ha-bouncie](https://github.com/mandarons/ha-bouncie) ☆`50`
+- Silence scooters [lorenzo-deluca/homeassistant-silence](https://github.com/lorenzo-deluca/homeassistant-silence) ☆`28`
 - Pandora and Pandect cars via the unofficial p-on.ru API [turbulator/pandora-cas](https://github.com/turbulator/pandora-cas) ☆`49`
 - Reads Vmoto and Super Soco power, battery, and location [drakhart/ha-vmoto-super-soco](https://github.com/drakhart/ha-vmoto-super-soco) ☆`19`
-- Silence scooters [lorenzo-deluca/homeassistant-silence](https://github.com/lorenzo-deluca/homeassistant-silence) ☆`28`
 - GeoRide tracker position and lock [ptimatth/GeorideHA](https://github.com/ptimatth/GeorideHA) ☆`25`
 
 <a id="integrations--chargers"></a>
@@ -720,7 +721,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="integrations--energy"></a>
 **Energy**
 
-- Estimates power and energy without a plug [bramstroker/homeassistant-powercalc](https://github.com/bramstroker/homeassistant-powercalc) ☆`1,699`
+- Estimates power and energy without a plug [bramstroker/homeassistant-powercalc](https://github.com/bramstroker/homeassistant-powercalc) ☆`1,700`
 - Reads a meter pulse LED with an ESPHome sensor [klaasnicolaas/home-assistant-glow](https://github.com/klaasnicolaas/home-assistant-glow) ☆`1,289`
 - EcoFlow stations through the EcoFlow cloud [tolwi/hassio-ecoflow-cloud](https://github.com/tolwi/hassio-ecoflow-cloud) ☆`946`
 - Minute-by-minute power from an Emporia Vue [magico13/ha-emporia-vue](https://github.com/magico13/ha-emporia-vue) ☆`785`
@@ -731,8 +732,8 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - WienerNetze smart meter sensors [DarwinsBuddy/WienerNetzeSmartmeter](https://github.com/DarwinsBuddy/WienerNetzeSmartmeter) ☆`231`
 - Simulates home-battery savings from import and export [hif2k1/battery_sim](https://github.com/hif2k1/battery_sim) ☆`232`
 - Myenergi hub devices: Zappi, Eddi, and Harvi [CJNE/ha-myenergi](https://github.com/CJNE/ha-myenergi) ☆`224`
+- Tauron use, generation [PiotrMachowski/Home-Assistant-custom-components-Tauron-AMIplus](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Tauron-AMIplus) ☆`236`
 - Danish electricity use from eloverblik.dk [JonasPed/homeassistant-eloverblik](https://github.com/JonasPed/homeassistant-eloverblik) ☆`216`
-- Tauron use, generation [PiotrMachowski/Home-Assistant-custom-components-Tauron-AMIplus](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Tauron-AMIplus) ☆`235`
 - Power meter integration for AMS, HAN, and P1 [toreamun/amshan-homeassistant](https://github.com/toreamun/amshan-homeassistant) ☆`179`
 - French Enedis electricity consumption [saniho/apiEnedis](https://github.com/saniho/apiEnedis) ☆`175`
 - South African load-shedding times from Eskom [wernerhp/ha.integration.load_shedding](https://github.com/wernerhp/ha.integration.load_shedding) ☆`130`
@@ -743,7 +744,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Leviton smart breakers and Decora Wi-Fi devices [rwoldberg/ldata-ha](https://github.com/rwoldberg/ldata-ha) ☆`67`
 - Eskom load-shedding status and schedule [swartjean/ha-eskom-loadshedding](https://github.com/swartjean/ha-eskom-loadshedding) ☆`80`
 - Ontario electricity and gas rates from OEB open data [jrfernandes/ontario_energy_board](https://github.com/jrfernandes/ontario_energy_board) ☆`79`
-- PGNiG gas use through the Orlen eBOK API [pawelhulek/pgnig-sensor](https://github.com/pawelhulek/pgnig-sensor) ☆`60`
+- PGNiG gas use through the Orlen eBOK API [pawelhulek/pgnig-sensor](https://github.com/pawelhulek/pgnig-sensor) ☆`61`
 - Inter RAO personal account data [alryaz/hass-lkcomu-interrao](https://github.com/alryaz/hass-lkcomu-interrao) ☆`73`
 - District-heating use from eforsyning.dk [kpoppel/homeassistant-eforsyning](https://github.com/kpoppel/homeassistant-eforsyning) ☆`50`
 - Norwegian and Swedish meters through an M-Bus adapter [turbokongen/hass-AMS](https://github.com/turbokongen/hass-AMS) ☆`46`
@@ -782,7 +783,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 **Health**
 
 - Garmin Connect steps, sleep, and heart rate [cyberjunky/home-assistant-garmin_connect](https://github.com/cyberjunky/home-assistant-garmin_connect) ☆`606`
-- Calculates body composition from weight and impedance [dckiller51/bodymiscale](https://github.com/dckiller51/bodymiscale) ☆`363`
+- Calculates body composition from weight and impedance [dckiller51/bodymiscale](https://github.com/dckiller51/bodymiscale) ☆`364`
 - Daily CPAP data from ResMed myAir [prestomation/resmed_myair_sensors](https://github.com/prestomation/resmed_myair_sensors) ☆`215`
 - Integration for Peloton: live workout sensors [edwork/homeassistant-peloton-sensor](https://github.com/edwork/homeassistant-peloton-sensor) ☆`104`
 - Baby Buddy sensors, timers, and data entries [jcgoette/baby_buddy_homeassistant](https://github.com/jcgoette/baby_buddy_homeassistant) ☆`99`
@@ -795,9 +796,9 @@ The list selects live projects by topic and activity. Repository code, dependenc
 **Heating**
 
 - TRV using a room sensor, with open-window shutoff [KartoffelToby/better_thermostat](https://github.com/KartoffelToby/better_thermostat) ☆`1,653`
-- Virtual thermostat for windows, motion, and presence [jmcollin78/versatile_thermostat](https://github.com/jmcollin78/versatile_thermostat) ☆`1,352`
-- PID thermostat for heaters, coolers, and valves [ScratMan/HASmartThermostat](https://github.com/ScratMan/HASmartThermostat) ☆`552`
-- MyVAILLANT and MiGo Link heat pumps and boilers [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ☆`368`
+- Virtual thermostat for windows, motion, and presence [jmcollin78/versatile_thermostat](https://github.com/jmcollin78/versatile_thermostat) ☆`1,353`
+- PID thermostat for heaters, coolers, and valves [ScratMan/HASmartThermostat](https://github.com/ScratMan/HASmartThermostat) ☆`553`
+- MyVAILLANT and MiGo Link heat pumps and boilers [signalkraft/mypyllant-component](https://github.com/signalkraft/mypyllant-component) ☆`369`
 - Bosch and Buderus thermostats [bosch-thermostat/home-assistant-bosch-custom-component](https://github.com/bosch-thermostat/home-assistant-bosch-custom-component) ☆`334`
 - Local Drayton Wiser heating, lights, and blinds [asantaga/wiserHomeAssistantPlatform](https://github.com/asantaga/wiserHomeAssistantPlatform) ☆`339`
 - OpenTherm and EMS-ESP thermostat for compatible gateways [Alexwijn/SAT](https://github.com/Alexwijn/SAT) ☆`278`
@@ -809,7 +810,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Remeha Home thermostats, also some BDR Thermea brands [msvisser/remeha_home](https://github.com/msvisser/remeha_home) ☆`119`
 - Local Daikin Altherma heat pumps over LAN [tadasdanielius/daikin_altherma](https://github.com/tadasdanielius/daikin_altherma) ☆`103`
 - Target temperature follows a sensor [custom-components/climate.programmable_thermostat](https://github.com/custom-components/climate.programmable_thermostat) ☆`117`
-- Danfoss Ally and Icon thermostats via the gateway [MTrab/danfoss_ally](https://github.com/MTrab/danfoss_ally) ☆`85`
+- Danfoss Ally and Icon thermostats via the gateway [MTrab/danfoss_ally](https://github.com/MTrab/danfoss_ally) ☆`86`
 - Local Oekofen boilers and GreenFOX heat pumps [dominikamann/oekofen-pellematic-compact](https://github.com/dominikamann/oekofen-pellematic-compact) ☆`79`
 - Vaillant vSMART thermostat and boiler [MislavMandaric/home-assistant-vaillant-vsmart](https://github.com/MislavMandaric/home-assistant-vaillant-vsmart) ☆`91`
 - Weishaupt heating sensors from the WEM portal [erikkastelec/hass-WEM-Portal](https://github.com/erikkastelec/hass-WEM-Portal) ☆`69`
@@ -830,10 +831,10 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="integrations--lighting"></a>
 **Lighting**
 
-- Adjusts light brightness and color from the sun [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting) ☆`3,657`
+- Adjusts light brightness and color from the sun [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting) ☆`3,659`
 - Syncs light color temperature with daylight [claytonjn/hass-circadian_lighting](https://github.com/claytonjn/hass-circadian_lighting) ☆`912`
 - Govee lights and switches, fixes only [LaggAt/hacs-govee](https://github.com/LaggAt/hacs-govee) ☆`369`
-- BLE LED strips and bulbs: ELK, MELK, LEDBLE, and Xrocker [dave-code-ruiz/elkbledom](https://github.com/dave-code-ruiz/elkbledom) ☆`234`
+- BLE LED strips and bulbs: ELK, MELK, LEDBLE, and Xrocker [dave-code-ruiz/elkbledom](https://github.com/dave-code-ruiz/elkbledom) ☆`237`
 - Philips Hue Play HDMI sync boxes [mvdwetering/huesyncbox](https://github.com/mvdwetering/huesyncbox) ☆`167`
 - BLE LED controllers, including SP107E and BanlanX [monty68/uniled](https://github.com/monty68/uniled) ☆`147`
 - AwoX and Eglo mesh lights, development on hold [fsaris/home-assistant-awox](https://github.com/fsaris/home-assistant-awox) ☆`94`
@@ -846,29 +847,29 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="integrations--mail"></a>
 **Mail**
 
-- Today's packages and USPS mail images [moralmunky/Home-Assistant-Mail-And-Packages](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages) ☆`911`
+- Today's packages and USPS mail images [moralmunky/Home-Assistant-Mail-And-Packages](https://github.com/moralmunky/Home-Assistant-Mail-And-Packages) ☆`913`
 - PostNord and Citymail days for a Swedish postcode [DSorlov/swemail](https://github.com/DSorlov/swemail) ☆`51`
 - Microsoft 365 mail in Home Assistant [RogerSelwyn/MS365-Mail](https://github.com/RogerSelwyn/MS365-Mail) ☆`19`
 
 <a id="integrations--media"></a>
 **Media**
 
-- Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,549`
-- Amazon Echo control through the unofficial API [alandtse/alexa_media_player](https://github.com/alandtse/alexa_media_player) ☆`2,022`
+- Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,556`
+- Amazon Echo control through the unofficial API [alandtse/alexa_media_player](https://github.com/alandtse/alexa_media_player) ☆`2,023`
 - Yandex speakers, local or cloud by model [AlexxIT/YandexStation](https://github.com/AlexxIT/YandexStation) ☆`2,055`
-- Browser as a player, camera, and dashboard [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) ☆`1,872`
+- Browser as a player, camera, and dashboard [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) ☆`1,873`
 - Exposes Home Assistant devices to Alice and Marusia [dext0r/yandex_smart_home](https://github.com/dext0r/yandex_smart_home) ☆`1,120`
-- Samsung TVs from 2016, with SmartThings [ollo69/ha-samsungtv-smart](https://github.com/ollo69/ha-samsungtv-smart) ☆`692`
+- Samsung TVs from 2016, with SmartThings [ollo69/ha-samsungtv-smart](https://github.com/ollo69/ha-samsungtv-smart) ☆`694`
 - Google Home and Nest speakers: alarms, timers and Bluetooth [leikoilja/ha-google-home](https://github.com/leikoilja/ha-google-home) ☆`586`
-- Keeps a dashboard on a Chromecast display [b0mbays/continuously_casting_dashboards](https://github.com/b0mbays/continuously_casting_dashboards) ☆`544`
-- Casts a web page to a Chromecast [AlexxIT/DashCast](https://github.com/AlexxIT/DashCast) ☆`286`
+- Keeps a dashboard on a Chromecast display [b0mbays/continuously_casting_dashboards](https://github.com/b0mbays/continuously_casting_dashboards) ☆`545`
+- Casts a web page to a Chromecast [AlexxIT/DashCast](https://github.com/AlexxIT/DashCast) ☆`291`
 - Media player from on, off, and play actions [Sennevds/media_player.template](https://github.com/Sennevds/media_player.template) ☆`152`
 - Shairport Sync player over MQTT [parautenbach/hass-shairport-sync](https://github.com/parautenbach/hass-shairport-sync) ☆`124`
 - Yamaha receivers over the YNCA protocol [mvdwetering/yamaha_ynca](https://github.com/mvdwetering/yamaha_ynca) ☆`120`
 - Sky Q boxes in the UK, Germany, and Italy [RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer](https://github.com/RogerSelwyn/Home_Assistant_SkyQ_MediaPlayer) ☆`113`
 - Sonos alert clips over the cloud, music keeps playing [jjlawren/sonos_cloud](https://github.com/jjlawren/sonos_cloud) ☆`142`
 - LG Horizon boxes: Ziggo, Telenet, Virgin, Sunrise [Sholofly/lghorizon](https://github.com/Sholofly/lghorizon) ☆`88`
-- NETGEAR Meural Canvas as a media player [GuySie/ha-meural](https://github.com/GuySie/ha-meural) ☆`73`
+- NETGEAR Meural Canvas as a media player [GuySie/ha-meural](https://github.com/GuySie/ha-meural) ☆`74`
 - Trakt calendar for the upcoming media card [dylandoamaral/trakt-integration](https://github.com/dylandoamaral/trakt-integration) ☆`62`
 - BenQ projectors over serial or the network [rrooggiieerr/homeassistant-benqprojector](https://github.com/rrooggiieerr/homeassistant-benqprojector) ☆`62`
 - HiFiBerry OS player over AudioControl [willholdoway/hifiberry](https://github.com/willholdoway/hifiberry) ☆`54`
@@ -892,8 +893,8 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="integrations--network"></a>
 **Network**
 
-- Links multiple home-assistant instances [custom-components/remote_homeassistant](https://github.com/custom-components/remote_homeassistant) ☆`1,312`
-- OpenID Connect authentication provider [christiaangoossens/hass-oidc-auth](https://github.com/christiaangoossens/hass-oidc-auth) ☆`1,225`
+- Links multiple home-assistant instances [custom-components/remote_homeassistant](https://github.com/custom-components/remote_homeassistant) ☆`1,313`
+- OpenID Connect authentication provider [christiaangoossens/hass-oidc-auth](https://github.com/christiaangoossens/hass-oidc-auth) ☆`1,226`
 - Pi-hole v6 stats and extra controls [bastgau/ha-pi-hole-v6](https://github.com/bastgau/ha-pi-hole-v6) ☆`535`
 - Mikrotik interfaces, traffic, and clients [tomaae/homeassistant-mikrotik_router](https://github.com/tomaae/homeassistant-mikrotik_router) ☆`484`
 - TP-Link and Mercusys routers [AlexandrErohin/home-assistant-tplink-router](https://github.com/AlexandrErohin/home-assistant-tplink-router) ☆`435`
@@ -916,23 +917,23 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 - Official Xiaomi Home devices [XiaoMi/ha_xiaomi_home](https://github.com/XiaoMi/ha_xiaomi_home) ☆`22,526`
 - Installs, updates, and finds custom integrations [hacs/integration](https://github.com/hacs/integration) ☆`7,930`
-- Finds broken automations, devices, and entities [frenck/spook](https://github.com/frenck/spook) ☆`4,517`
+- Finds broken automations, devices, and entities [frenck/spook](https://github.com/frenck/spook) ☆`4,632`
 - Local Tuya devices over Wi-Fi, without the cloud [make-all/tuya-local](https://github.com/make-all/tuya-local) ☆`3,998`
-- Local Tuya switches, lights, covers, fans, and climate [rospogrigio/localtuya](https://github.com/rospogrigio/localtuya) ☆`4,064`
+- Local Tuya switches, lights, covers, fans, and climate [rospogrigio/localtuya](https://github.com/rospogrigio/localtuya) ☆`4,065`
 - Sonoff eWeLink devices over LAN or the cloud [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) ☆`3,381`
 - Wyze bulbs and plugs through the unofficial API [SecKatie/ha-wyzeapi](https://github.com/SecKatie/ha-wyzeapi) ☆`1,024`
-- Tapo plugs, bulbs, light strips, and switches [petretiandrea/home-assistant-tapo-p100](https://github.com/petretiandrea/home-assistant-tapo-p100) ☆`995`
+- Tapo plugs, bulbs, light strips, and switches [petretiandrea/home-assistant-tapo-p100](https://github.com/petretiandrea/home-assistant-tapo-p100) ☆`996`
 - Tracks plant health from sensors and species data [Olen/homeassistant-plant](https://github.com/Olen/homeassistant-plant) ☆`906`
 - Controls Meross switches, lights, and covers [albertogeniola/meross-homeassistant](https://github.com/albertogeniola/meross-homeassistant) ☆`863`
-- Meross devices over LAN, local MQTT, or the cloud [krahabb/meross_lan](https://github.com/krahabb/meross_lan) ☆`793`
-- Local HomeMatic hubs, including OpenCCU [SukramJ/homematicip_local](https://github.com/SukramJ/homematicip_local) ☆`631`
+- Meross devices over LAN, local MQTT, or the cloud [krahabb/meross_lan](https://github.com/krahabb/meross_lan) ☆`794`
+- Local HomeMatic hubs, including OpenCCU [SukramJ/homematicip_local](https://github.com/SukramJ/homematicip_local) ☆`632`
 - Shelly devices, development stopped, core covers this [StyraHem/ShellyForHASS](https://github.com/StyraHem/ShellyForHASS) ☆`632`
 - Flights overhead and chosen aircraft [AlexandrErohin/home-assistant-flightradar24](https://github.com/AlexandrErohin/home-assistant-flightradar24) ☆`607`
 - Plant species and care data from OpenPlantbook [Olen/home-assistant-openplantbook](https://github.com/Olen/home-assistant-openplantbook) ☆`582`
 - Several sensors from one HTML, XML, or JSON page [danieldotnl/ha-multiscrape](https://github.com/danieldotnl/ha-multiscrape) ☆`467`
 - Handles wireless switch button presses [macpit/Home-Assistant-Switch-Manager](https://github.com/macpit/Home-Assistant-Switch-Manager) ☆`423`
 - Docker host and container stats, start and stop [ualex73/monitor_docker](https://github.com/ualex73/monitor_docker) ☆`419`
-- Live sports scores from ESPN [vasqued2/ha-teamtracker](https://github.com/vasqued2/ha-teamtracker) ☆`402`
+- Live sports scores from ESPN [vasqued2/ha-teamtracker](https://github.com/vasqued2/ha-teamtracker) ☆`403`
 - Average of sensors now, or over a time span [Limych/ha-average](https://github.com/Limych/ha-average) ☆`414`
 - Zigbee Toolkit - service for "rare" Zigbee operations using ZHA [mdeweerd/zha-toolkit](https://github.com/mdeweerd/zha-toolkit) ☆`318`
 - Timed automations for lights and other entities [danobot/entity-controller](https://github.com/danobot/entity-controller) ☆`319`
@@ -942,12 +943,12 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Grocy chores, meals, and stock, maintained elsewhere [custom-components/grocy](https://github.com/custom-components/grocy) ☆`251`
 - Virtual devices, mock hardware, and physics simulation engines [twrecked/hass-virtual](https://github.com/twrecked/hass-virtual) ☆`232`
 - Extends the Lovelace YAML parser [thomasloven/hass-lovelace_gen](https://github.com/thomasloven/hass-lovelace_gen) ☆`242`
-- Hatch Rest and Restore sound machines [dahlb/ha_hatch](https://github.com/dahlb/ha_hatch) ☆`202`
+- Hatch Rest and Restore sound machines [dahlb/ha_hatch](https://github.com/dahlb/ha_hatch) ☆`201`
 - RSS feed items for a list card [custom-components/feedparser](https://github.com/custom-components/feedparser) ☆`185`
 - Retries an action until it succeeds [amitfin/retry](https://github.com/amitfin/retry) ☆`177`
 - Publishes entity state changes to Elasticsearch [legrego/homeassistant-elasticsearch](https://github.com/legrego/homeassistant-elasticsearch) ☆`163`
 - CODESYS PLC: lights and blinds over MQTT [MichielVanwelsenaere/HomeAutomation.CoDeSys3](https://github.com/MichielVanwelsenaere/HomeAutomation.CoDeSys3) ☆`151`
-- Sinope devices on a GT130 gateway or Wi-Fi [claudegel/sinope-130](https://github.com/claudegel/sinope-130) ☆`137`
+- Sinope devices on a GT130 gateway or Wi-Fi [claudegel/sinope-130](https://github.com/claudegel/sinope-130) ☆`138`
 - Variables with a history of past values [Wibias/hass-variables](https://github.com/Wibias/hass-variables) ☆`122`
 - SmartRent locks, thermostats, sensors, switches [ZacheryThomas/homeassistant-smartrent](https://github.com/ZacheryThomas/homeassistant-smartrent) ☆`133`
 - Breaks out specified attribute from other entities [pilotak/homeassistant-attributes](https://github.com/pilotak/homeassistant-attributes) ☆`112`
@@ -956,7 +957,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - HP printers, community fixes only [elad-bar/ha-hpprinter](https://github.com/elad-bar/ha-hpprinter) ☆`115`
 - Daily min, max, sum, or average, reset at midnight [jeroenterheerdt/HADailySensor](https://github.com/jeroenterheerdt/HADailySensor) ☆`103`
 - Saves a state to restore later [PiotrMachowski/Home-Assistant-custom-components-Saver](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Saver) ☆`105`
-- Pings healthchecks.io and shows the status [custom-components/healthchecksio](https://github.com/custom-components/healthchecksio) ☆`80`
+- Pings healthchecks.io and shows the status [custom-components/healthchecksio](https://github.com/custom-components/healthchecksio) ☆`81`
 - Microsoft 365 to-do tasks in Home Assistant [RogerSelwyn/MS365-ToDo](https://github.com/RogerSelwyn/MS365-ToDo) ☆`78`
 - Syncs entities to openHASP wall panels [HASwitchPlate/openHASP-custom-component](https://github.com/HASwitchPlate/openHASP-custom-component) ☆`72`
 - Detects an active Zoom call [raman325/ha-zoom-automation](https://github.com/raman325/ha-zoom-automation) ☆`67`
@@ -1023,10 +1024,10 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="integrations--security"></a>
 **Security**
 
-- Builds an alarm from sensors, codes, and areas [nielsfaber/alarmo](https://github.com/nielsfaber/alarmo) ☆`2,424`
+- Builds an alarm from sensors, codes, and areas [nielsfaber/alarmo](https://github.com/nielsfaber/alarmo) ☆`2,426`
 - Nest Protect smoke, heat, CO, occupancy, and Yale locks [iMicknl/ha-nest-protect](https://github.com/iMicknl/ha-nest-protect) ☆`509`
 - PIN codes for Z-Wave, Zigbee, Schlage, and Akuvox [FutureTense/keymaster](https://github.com/FutureTense/keymaster) ☆`358`
-- Israeli Home Front Command alerts and a map [amitfin/oref_alert](https://github.com/amitfin/oref_alert) ☆`214`
+- Israeli Home Front Command alerts and a map [amitfin/oref_alert](https://github.com/amitfin/oref_alert) ☆`213`
 - Unofficial Alarm.com alarm, locks, lights, and cameras [pyalarmdotcom/alarmdotcom](https://github.com/pyalarmdotcom/alarmdotcom) ☆`170`
 - Verisure alarms, locks, and cameras [guerrerotook/securitas-direct-new-api](https://github.com/guerrerotook/securitas-direct-new-api) ☆`142`
 - Local Visonic PowerMax and PowerMaster panels [davesmeghead/visonic](https://github.com/davesmeghead/visonic) ☆`113`
@@ -1045,19 +1046,19 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 - Proxmox nodes, guests, and storage, beyond core [dougiteixeira/proxmoxve](https://github.com/dougiteixeira/proxmoxve) ☆`1,016`
 - TrueNAS system, disks, pools, and datasets [tomaae/homeassistant-truenas](https://github.com/tomaae/homeassistant-truenas) ☆`388`
-- Unraid system, VMs, and containers via GraphQL [tinkerologie/ha-unraid](https://github.com/tinkerologie/ha-unraid) ☆`278`
+- Unraid system, VMs, and containers via GraphQL [tinkerologie/ha-unraid](https://github.com/tinkerologie/ha-unraid) ☆`279`
 
 <a id="integrations--solar"></a>
 **Solar**
 
 - Anker Solix batteries and inverters via the Anker cloud [thomluther/ha-anker-solix](https://github.com/thomluther/ha-anker-solix) ☆`1,157`
-- Controls local evcc solar charging for an EV [marq24/ha-evcc](https://github.com/marq24/ha-evcc) ☆`1,119`
-- Huawei solar inverters over Modbus [wlcrs/huawei_solar](https://github.com/wlcrs/huawei_solar) ☆`967`
-- Solarman stick loggers over Modbus TCP [davidrapan/ha-solarman](https://github.com/davidrapan/ha-solarman) ☆`573`
-- Local Modbus for SolaX, Solis, Growatt, and Sofar [wills106/homeassistant-solax-modbus](https://github.com/wills106/homeassistant-solax-modbus) ☆`546`
+- Controls local evcc solar charging for an EV [marq24/ha-evcc](https://github.com/marq24/ha-evcc) ☆`1,132`
+- Huawei solar inverters over Modbus [wlcrs/huawei_solar](https://github.com/wlcrs/huawei_solar) ☆`968`
+- Solarman stick loggers over Modbus TCP [davidrapan/ha-solarman](https://github.com/davidrapan/ha-solarman) ☆`574`
+- Local Modbus for SolaX, Solis, Growatt, and Sofar [wills106/homeassistant-solax-modbus](https://github.com/wills106/homeassistant-solax-modbus) ☆`547`
 - Solcast PV forecast, with shading dampening [BJReplay/ha-solcast-solar](https://github.com/BJReplay/ha-solcast-solar) ☆`493`
 - Reads one SolarEdge inverter over Modbus [binsentsu/home-assistant-solaredge-modbus](https://github.com/binsentsu/home-assistant-solaredge-modbus) ☆`426`
-- Local FoxESS H-series inverters and derivatives, no cloud [nathanmarlor/foxess_modbus](https://github.com/nathanmarlor/foxess_modbus) ☆`363`
+- Local FoxESS H-series inverters and derivatives, no cloud [nathanmarlor/foxess_modbus](https://github.com/nathanmarlor/foxess_modbus) ☆`364`
 - Hoymiles inverters over Wi-Fi [suaveolent/ha-hoymiles-wifi](https://github.com/suaveolent/ha-hoymiles-wifi) ☆`370`
 - SolarEdge inverters, meters, and batteries [WillCodeForCats/solaredge-modbus-multi](https://github.com/WillCodeForCats/solaredge-modbus-multi) ☆`349`
 - Solis inverters via the unstable SolisCloud API [hultenvp/solis-sensor](https://github.com/hultenvp/solis-sensor) ☆`336`
@@ -1066,7 +1067,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - GoodWe EMS and Eco charge modes [mletenay/home-assistant-goodwe-inverter](https://github.com/mletenay/home-assistant-goodwe-inverter) ☆`253`
 - FoxESS inverters through the FoxESS cloud API [macxq/foxess-ha](https://github.com/macxq/foxess-ha) ☆`227`
 - Zonneplan solar, battery, charger, and prices [fsaris/home-assistant-zonneplan-one](https://github.com/fsaris/home-assistant-zonneplan-one) ☆`201`
-- GoodWe SEMS+ cloud data and inverter controls [TimSoethout/goodwe-sems-home-assistant](https://github.com/TimSoethout/goodwe-sems-home-assistant) ☆`148`
+- GoodWe SEMS+ cloud data and inverter controls [TimSoethout/goodwe-sems-home-assistant](https://github.com/TimSoethout/goodwe-sems-home-assistant) ☆`149`
 - Reads RCT Power inverters [weltenwort/home-assistant-rct-power-integration](https://github.com/weltenwort/home-assistant-rct-power-integration) ☆`114`
 - SunSpec inverters and meters over Modbus [CJNE/ha-sunspec](https://github.com/CJNE/ha-sunspec) ☆`89`
 - Reads an Omnik inverter on the LAN [robbinjanssen/home-assistant-omnik-inverter](https://github.com/robbinjanssen/home-assistant-omnik-inverter) ☆`71`
@@ -1082,7 +1083,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="integrations--tariffs"></a>
 **Tariffs**
 
-- UK Octopus electricity and gas tariffs [BottlecapDave/HomeAssistant-OctopusEnergy](https://github.com/BottlecapDave/HomeAssistant-OctopusEnergy) ☆`1,076`
+- UK Octopus electricity and gas tariffs [BottlecapDave/HomeAssistant-OctopusEnergy](https://github.com/BottlecapDave/HomeAssistant-OctopusEnergy) ☆`1,077`
 - Nordic, Baltic, and part of Western Europe spot prices [custom-components/nordpool](https://github.com/custom-components/nordpool) ☆`585`
 - Electricity prices from the EPEX Spot exchange [mampfes/ha_epex_spot](https://github.com/mampfes/ha_epex_spot) ☆`328`
 - Fetches spot prices from Energi Data Service [MTrab/energidataservice](https://github.com/MTrab/energidataservice) ☆`288`
@@ -1092,8 +1093,8 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Get usage data and prices from Greenely [linsvensson/sensor.greenely](https://github.com/linsvensson/sensor.greenely) ☆`57`
 - Portuguese electricity tariffs and a cost estimate [dgomes/ha_erse](https://github.com/dgomes/ha_erse) ☆`58`
 - Score how energy is utilized based on price point [knudsvik/EnergyScore](https://github.com/knudsvik/EnergyScore) ☆`40`
-- Spain hourly PVPC prices, ahead of core HA [azogue/ha-pvpc-custom](https://github.com/azogue/ha-pvpc-custom) ☆`36`
 - CEZ HDO low and high tariff schedule [Cmajda/ha_cez_distribuce](https://github.com/Cmajda/ha_cez_distribuce) ☆`38`
+- Spain hourly PVPC prices, ahead of core HA [azogue/ha-pvpc-custom](https://github.com/azogue/ha-pvpc-custom) ☆`36`
 - Norwegian grid-tariff steps from a whole-home meter [epaulsen/energytariff](https://github.com/epaulsen/energytariff) ☆`36`
 - Utility rates from OpenEI [firstof9/ha-openei](https://github.com/firstof9/ha-openei) ☆`17`
 - TotalEnergies Key Atome Linky consumption [jugla/keyatome](https://github.com/jugla/keyatome) ☆`32`
@@ -1115,7 +1116,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 **Vacuums**
 
 - Cloud replacement for vacuum robots enabling local-only operation [Hypfer/Valetudo](https://github.com/Hypfer/Valetudo) ☆`10,232`
-- Dreame, MOVA, Mijia, and Trouver vacuums, cloud or local [Tasshack/dreame-vacuum](https://github.com/Tasshack/dreame-vacuum) ☆`2,402`
+- Dreame, MOVA, Mijia, and Trouver vacuums, cloud or local [Tasshack/dreame-vacuum](https://github.com/Tasshack/dreame-vacuum) ☆`2,407`
 - Vacuum maps [PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) ☆`1,444`
 - Mammotion mowers and Spino pool cleaners [mikey0000/Mammotion-HA](https://github.com/mikey0000/Mammotion-HA) ☆`569`
 - Worx, Kress, and LandXcape mowers via the cloud [MTrab/landroid_cloud](https://github.com/MTrab/landroid_cloud) ☆`351`
@@ -1126,10 +1127,10 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="integrations--waste"></a>
 **Waste**
 
-- Pickup days from many waste collectors [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) ☆`2,433`
+- Pickup days from many waste collectors [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) ☆`2,444`
 - UK council bin days, including sites with no API [robbrad/UKBinCollectionData](https://github.com/robbrad/UKBinCollectionData) ☆`380`
 - Dutch and Belgian waste sensors and a calendar [pippyn/Home-Assistant-Sensor-Afvalbeheer](https://github.com/pippyn/Home-Assistant-Sensor-Afvalbeheer) ☆`387`
-- Dutch waste pickup dates for many collectors [xirixiz/homeassistant-afvalwijzer](https://github.com/xirixiz/homeassistant-afvalwijzer) ☆`261`
+- Dutch waste pickup dates for many collectors [xirixiz/homeassistant-afvalwijzer](https://github.com/xirixiz/homeassistant-afvalwijzer) ☆`262`
 - Dutch bin days, including Diftar and cleaning [heyajohnny/afvalinfo](https://github.com/heyajohnny/afvalinfo) ☆`119`
 - Belgian bin and recycling park days from RecycleApp [olibos/HomeAssistant-RecycleApp](https://github.com/olibos/HomeAssistant-RecycleApp) ☆`64`
 - MOHU Budapest bin days, including green waste [amaximus/fkf-garbage-collection](https://github.com/amaximus/fkf-garbage-collection) ☆`27`
@@ -1153,18 +1154,18 @@ The list selects live projects by topic and activity. Repository code, dependenc
 <a id="integrations--weather"></a>
 **Weather**
 
-- Dew point, heat index, and feels-like temperatures [dolezsa/thermal_comfort](https://github.com/dolezsa/thermal_comfort) ☆`949`
+- Dew point, heat index, and feels-like temperatures [dolezsa/thermal_comfort](https://github.com/dolezsa/thermal_comfort) ☆`950`
 - Replacement for the default Dark Sky integration [Pirate-Weather/pirate-weather-ha](https://github.com/Pirate-Weather/pirate-weather-ha) ☆`590`
 - German DWD forecast, radar, pollen, and warnings [FL550/dwd_weather](https://github.com/FL550/dwd_weather) ☆`392`
 - Weather Underground station and forecast [cytech/Home-Assistant-wundergroundpws](https://github.com/cytech/Home-Assistant-wundergroundpws) ☆`373`
 - Nearby lightning strikes from Blitzortung [mrk-its/homeassistant-blitzortung](https://github.com/mrk-its/homeassistant-blitzortung) ☆`366`
-- Australian Bureau of Meteorology weather [bremor/bureau_of_meteorology](https://github.com/bremor/bureau_of_meteorology) ☆`332`
+- Australian Bureau of Meteorology weather [bremor/bureau_of_meteorology](https://github.com/bremor/bureau_of_meteorology) ☆`333`
 - Yandex weather forecast and sensors [IATkachenko/HA-YandexWeather](https://github.com/IATkachenko/HA-YandexWeather) ☆`226`
 - US National Weather Service alerts [finity69x2/nws_alerts](https://github.com/finity69x2/nws_alerts) ☆`183`
 - KNMI weather for the Netherlands via Weerlive [golles/ha-knmi](https://github.com/golles/ha-knmi) ☆`172`
+- Astronomy conditions from Met.no and Open-Meteo [mawinkler/astroweather](https://github.com/mawinkler/astroweather) ☆`164`
 - US alerts from alerts.weather.gov [custom-components/weatheralerts](https://github.com/custom-components/weatheralerts) ☆`162`
-- Astronomy conditions from Met.no and Open-Meteo [mawinkler/astroweather](https://github.com/mawinkler/astroweather) ☆`163`
-- Caiyun forecast and the rest of its weather data [fineemb/Colorfulclouds-weather](https://github.com/fineemb/Colorfulclouds-weather) ☆`157`
+- Caiyun forecast and the rest of its weather data [fineemb/Colorfulclouds-weather](https://github.com/fineemb/Colorfulclouds-weather) ☆`158`
 - DWD station measurements and forecasts [hg1337/homeassistant-dwd](https://github.com/hg1337/homeassistant-dwd) ☆`137`
 - OpenWeatherMap history, forecast, and observations [petergridge/openweathermaphistory](https://github.com/petergridge/openweathermaphistory) ☆`77`
 - Dutch rain from Buienalarm and Buienradar [aex351/home-assistant-neerslag-app](https://github.com/aex351/home-assistant-neerslag-app) ☆`90`
@@ -1178,11 +1179,11 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Storm alerts on antistorm.eu [PiotrMachowski/Home-Assistant-custom-components-Antistorm](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Antistorm) ☆`17`
 ## Tools
 
-- Local home automation that keeps control and privacy first [home-assistant/core](https://github.com/home-assistant/core) ☆`93,490`
-- Configures and automates from Claude, ChatGPT, and others [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,684`
+- Local home automation that keeps control and privacy first [home-assistant/core](https://github.com/home-assistant/core) ☆`93,527`
+- Configures and automates from Claude, ChatGPT, and others [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,702`
 - Visual editor for ESPHome, e-paper, and HTTP displays [koosoli/ESPHomeDesigner](https://github.com/koosoli/ESPHomeDesigner) ☆`1,183`
 - Flashes ESP devices from the browser [esphome/esp-web-tools](https://github.com/esphome/esp-web-tools) ☆`716`
-- Reports missing entities and actions in YAML config [dummylabs/thewatchman](https://github.com/dummylabs/thewatchman) ☆`717`
+- Reports missing entities and actions in YAML config [dummylabs/thewatchman](https://github.com/dummylabs/thewatchman) ☆`718`
 - Backups that exclude items, expire, and use generations [jcwillox/hass-auto-backup](https://github.com/jcwillox/hass-auto-backup) ☆`470`
 - Edits configuration files in the browser [danielperna84/hass-configurator](https://github.com/danielperna84/hass-configurator) ☆`341`
 - Docker container status, start, stop, pause, and restart [philhawthorne/ha-dockermon](https://github.com/philhawthorne/ha-dockermon) ☆`287`
@@ -1198,7 +1199,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 - Speech from Microsoft Edge, no API key [hasscc/hass-edge-tts](https://github.com/hasscc/hass-edge-tts) ☆`490`
 - Wyoming server for speech to text [OHF-Voice/wyoming-faster-whisper](https://github.com/OHF-Voice/wyoming-faster-whisper) ☆`433`
 - Wyoming protocol server for Piper text to speech system [OHF-Voice/wyoming-piper](https://github.com/OHF-Voice/wyoming-piper) ☆`240`
-- Controls devices from Tmall Genie, Xiaoai, and Xiaodu speakers [Blear/HassLife](https://github.com/Blear/HassLife) ☆`229`
+- Controls devices from Tmall Genie, Xiaoai, and Xiaodu speakers [Blear/HassLife](https://github.com/Blear/HassLife) ☆`230`
 - Wyoming server for wake word detection [rhasspy/wyoming-openwakeword](https://github.com/rhasspy/wyoming-openwakeword) ☆`210`
 - Reads text aloud through a local RHVoice server [definitio/ha-rhvoice](https://github.com/definitio/ha-rhvoice) ☆`55`
 
@@ -1209,32 +1210,32 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 > The most starred projects in this list, sorted by GitHub stars.
 
-1. Local home automation that keeps control and privacy first [home-assistant/core](https://github.com/home-assistant/core) ☆`93,490`
-1. Network video recorder (NVR) with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`39,147`
+1. Local home automation that keeps control and privacy first [home-assistant/core](https://github.com/home-assistant/core) ☆`93,527`
+1. Network video recorder (NVR) with realtime local object detection for IP cameras [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) ☆`39,166`
 1. Local firmware for ESP8266 and ESP32 devices [arendst/Tasmota](https://github.com/arendst/Tasmota) ☆`25,147`
 1. Official Xiaomi Home devices [XiaoMi/ha_xiaomi_home](https://github.com/XiaoMi/ha_xiaomi_home) ☆`22,526`
-1. Bridges Zigbee devices to MQTT, with no vendor hub [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,984`
-1. Low-latency camera streaming gateway [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`15,084`
-1. Controls ESP32, ESP8266, BK72xx, and RP2040 from config files [esphome/esphome](https://github.com/esphome/esphome) ☆`12,412`
+1. Bridges Zigbee devices to MQTT, with no vendor hub [Koenkk/zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) ☆`15,999`
+1. Low-latency camera streaming gateway [AlexxIT/go2rtc](https://github.com/AlexxIT/go2rtc) ☆`15,096`
+1. Controls ESP32, ESP8266, BK72xx, and RP2040 from config files [esphome/esphome](https://github.com/esphome/esphome) ☆`12,423`
 1. Cloud replacement for vacuum robots enabling local-only operation [Hypfer/Valetudo](https://github.com/Hypfer/Valetudo) ☆`10,232`
 1. Wi-Fi motion sensing for ESP32 [francescopace/espectre](https://github.com/francescopace/espectre) ☆`10,124`
-1. Configures and automates from Claude, ChatGPT, and others [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,684`
+1. Configures and automates from Claude, ChatGPT, and others [homeassistant-ai/ha-mcp](https://github.com/homeassistant-ai/ha-mcp) ☆`8,702`
 1. Installs, updates, and finds custom integrations [hacs/integration](https://github.com/hacs/integration) ☆`7,930`
 1. NVR that streams cameras to HomeKit, Google Home, and Alexa [koush/scrypted](https://github.com/koush/scrypted) ☆`6,389`
-1. Xiaomi devices over Wi-Fi, BLE, and Zigbee [al-one/hass-xiaomi-miot](https://github.com/al-one/hass-xiaomi-miot) ☆`6,337`
-1. Card collection you edit without writing YAML [piitaya/lovelace-mushroom](https://github.com/piitaya/lovelace-mushroom) ☆`5,369`
-1. Live Bear Stone Smart Home configuration to browse [CCOSTAN/Home-AssistantConfig](https://github.com/CCOSTAN/Home-AssistantConfig) ☆`5,352`
+1. Xiaomi devices over Wi-Fi, BLE, and Zigbee [al-one/hass-xiaomi-miot](https://github.com/al-one/hass-xiaomi-miot) ☆`6,341`
+1. Card collection you edit without writing YAML [piitaya/lovelace-mushroom](https://github.com/piitaya/lovelace-mushroom) ☆`5,371`
+1. Live Bear Stone Smart Home configuration to browse [CCOSTAN/Home-AssistantConfig](https://github.com/CCOSTAN/Home-AssistantConfig) ☆`5,353`
 1. Local voice satellite on an old Echo, Alexa removed [Gamer92000/echo-dot-assist](https://github.com/Gamer92000/echo-dot-assist) ☆`4,861`
-1. Cards with pop-ups and a module store [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) ☆`4,837`
-1. Finds broken automations, devices, and entities [frenck/spook](https://github.com/frenck/spook) ☆`4,517`
+1. Cards with pop-ups and a module store [Clooos/Bubble-Card](https://github.com/Clooos/Bubble-Card) ☆`4,840`
+1. Finds broken automations, devices, and entities [frenck/spook](https://github.com/frenck/spook) ☆`4,632`
 1. Home Assistant Companion for Android [home-assistant/android](https://github.com/home-assistant/android) ☆`4,166`
 1. MQTT gateway for 433MHz, IR, and BLE [1technophile/OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) ☆`4,148`
-1. Local Tuya switches, lights, covers, fans, and climate [rospogrigio/localtuya](https://github.com/rospogrigio/localtuya) ☆`4,064`
+1. Local Tuya switches, lights, covers, fans, and climate [rospogrigio/localtuya](https://github.com/rospogrigio/localtuya) ☆`4,065`
 1. Local Tuya devices over Wi-Fi, without the cloud [make-all/tuya-local](https://github.com/make-all/tuya-local) ☆`3,998`
-1. Line graph and the current value of a sensor [kalkih/mini-graph-card](https://github.com/kalkih/mini-graph-card) ☆`3,936`
+1. Line graph and the current value of a sensor [kalkih/mini-graph-card](https://github.com/kalkih/mini-graph-card) ☆`3,937`
 1. Android kiosk with voice, music, and a photo screen [jxlarrea/kiosk-satellite](https://github.com/jxlarrea/kiosk-satellite) ☆`3,687`
-1. Adjusts light brightness and color from the sun [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting) ☆`3,657`
-1. Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,549`
+1. Adjusts light brightness and color from the sun [basnijholt/adaptive-lighting](https://github.com/basnijholt/adaptive-lighting) ☆`3,659`
+1. Library manager for music and speakers [music-assistant/server](https://github.com/music-assistant/server) ☆`3,556`
 1. Sonoff eWeLink devices over LAN or the cloud [AlexxIT/SonoffLAN](https://github.com/AlexxIT/SonoffLAN) ☆`3,381`
 1. Custom dashboard, now continued in a fork [matt8707/ha-fusion](https://github.com/matt8707/ha-fusion) ☆`3,028`
 1. Controls climate, media players, fans, and lights over infrared [smartHomeHub/SmartIR](https://github.com/smartHomeHub/SmartIR) ☆`2,896`
@@ -1244,70 +1245,70 @@ The list selects live projects by topic and activity. Repository code, dependenc
 1. Linux firmware that replaces Alexa on Echo devices [HuskerMinion/techo5](https://github.com/HuskerMinion/techo5) ☆`2,585`
 1. Button for any entity, with its own actions [custom-cards/button-card](https://github.com/custom-cards/button-card) ☆`2,564`
 1. Home Assistant for Apple platforms [home-assistant/iOS](https://github.com/home-assistant/iOS) ☆`2,464`
-1. Pickup days from many waste collectors [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) ☆`2,433`
-1. Builds an alarm from sensors, codes, and areas [nielsfaber/alarmo](https://github.com/nielsfaber/alarmo) ☆`2,424`
+1. Pickup days from many waste collectors [mampfes/hacs_waste_collection_schedule](https://github.com/mampfes/hacs_waste_collection_schedule) ☆`2,444`
+1. Builds an alarm from sensors, codes, and areas [nielsfaber/alarmo](https://github.com/nielsfaber/alarmo) ☆`2,426`
+1. Dreame, MOVA, Mijia, and Trouver vacuums, cloud or local [Tasshack/dreame-vacuum](https://github.com/Tasshack/dreame-vacuum) ☆`2,407`
 1. Controls Samsung appliances over the LAN, with no cloud [mbillow/localthings](https://github.com/mbillow/localthings) ☆`2,402`
-1. Dreame, MOVA, Mijia, and Trouver vacuums, cloud or local [Tasshack/dreame-vacuum](https://github.com/Tasshack/dreame-vacuum) ☆`2,402`
-1. The official Apps repository for Home Assistant [home-assistant/apps](https://github.com/home-assistant/apps) ☆`2,306`
-1. BLE monitor for passive BLE sensors [custom-components/ble_monitor](https://github.com/custom-components/ble_monitor) ☆`2,263`
+1. The official Apps repository for Home Assistant [home-assistant/apps](https://github.com/home-assistant/apps) ☆`2,307`
+1. BLE monitor for passive BLE sensors [custom-components/ble_monitor](https://github.com/custom-components/ble_monitor) ☆`2,265`
 1. Room from BLE proxies and Shelly devices [agittins/bermuda](https://github.com/agittins/bermuda) ☆`2,250`
 1. Real-time camera streams over WebRTC [AlexxIT/WebRTC](https://github.com/AlexxIT/WebRTC) ☆`2,248`
-1. Adds Tapo cameras, doorbells, and chimes [JurajNyiri/HomeAssistant-Tapo-Control](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control) ☆`2,115`
-1. Theme of cards and chips [UI-Lovelace-Minimalist/UI](https://github.com/UI-Lovelace-Minimalist/UI) ☆`2,110`
+1. Adds Tapo cameras, doorbells, and chimes [JurajNyiri/HomeAssistant-Tapo-Control](https://github.com/JurajNyiri/HomeAssistant-Tapo-Control) ☆`2,117`
+1. Theme of cards and chips [UI-Lovelace-Minimalist/UI](https://github.com/UI-Lovelace-Minimalist/UI) ☆`2,111`
 1. Auto-built dashboard; new work is elsewhere [dwainscheeren/dwains-lovelace-dashboard](https://github.com/dwainscheeren/dwains-lovelace-dashboard) ☆`2,091`
 1. Official Zigbee2MQTT Home Assistant add-on [zigbee2mqtt/hassio-zigbee2mqtt](https://github.com/zigbee2mqtt/hassio-zigbee2mqtt) ☆`2,064`
 1. Yandex speakers, local or cloud by model [AlexxIT/YandexStation](https://github.com/AlexxIT/YandexStation) ☆`2,055`
-1. Modular config tested nightly on stable, beta, and dev [frenck/home-assistant-config](https://github.com/frenck/home-assistant-config) ☆`2,047`
-1. Amazon Echo control through the unofficial API [alandtse/alexa_media_player](https://github.com/alandtse/alexa_media_player) ☆`2,022`
-1. Controls Midea M-Smart appliances over the LAN [wuwentao/midea_ac_lan](https://github.com/wuwentao/midea_ac_lan) ☆`1,988`
+1. Modular config tested nightly on stable, beta, and dev [frenck/home-assistant-config](https://github.com/frenck/home-assistant-config) ☆`2,048`
+1. Amazon Echo control through the unofficial API [alandtse/alexa_media_player](https://github.com/alandtse/alexa_media_player) ☆`2,023`
+1. Controls Midea M-Smart appliances over the LAN [wuwentao/midea_ac_lan](https://github.com/wuwentao/midea_ac_lan) ☆`1,990`
 1. Personal config with documented automations [basnijholt/home-assistant-config](https://github.com/basnijholt/home-assistant-config) ☆`1,981`
-1. Controls map-based robot vacuums [PiotrMachowski/lovelace-xiaomi-vacuum-map-card](https://github.com/PiotrMachowski/lovelace-xiaomi-vacuum-map-card) ☆`1,977`
+1. Controls map-based robot vacuums [PiotrMachowski/lovelace-xiaomi-vacuum-map-card](https://github.com/PiotrMachowski/lovelace-xiaomi-vacuum-map-card) ☆`1,978`
 1. Personal config built around presence detection [arsaboo/homeassistant-config](https://github.com/arsaboo/homeassistant-config) ☆`1,963`
-1. Charts entity history with ApexCharts on Lovelace [RomRider/apexcharts-card](https://github.com/RomRider/apexcharts-card) ☆`1,953`
+1. Charts entity history with ApexCharts on Lovelace [RomRider/apexcharts-card](https://github.com/RomRider/apexcharts-card) ☆`1,954`
 1. Applies CSS to cards and other frontend parts [thomasloven/lovelace-card-mod](https://github.com/thomasloven/lovelace-card-mod) ☆`1,887`
-1. Browser as a player, camera, and dashboard [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) ☆`1,872`
+1. Browser as a player, camera, and dashboard [thomasloven/hass-browser_mod](https://github.com/thomasloven/hass-browser_mod) ☆`1,873`
 1. Fills cards with entities that match a filter [thomasloven/lovelace-auto-entities](https://github.com/thomasloven/lovelace-auto-entities) ☆`1,867`
 1. Local voice assistant for old Echo devices [wilbowes/EchoMuse](https://github.com/wilbowes/EchoMuse) ☆`1,802`
 1. Minimalistic media card for Home Assistant Lovelace UI [kalkih/mini-media-player](https://github.com/kalkih/mini-media-player) ☆`1,741`
 1. Community app repository, added by default [hassio-addons/repository](https://github.com/hassio-addons/repository) ☆`1,740`
 1. Touch panel kiosk for a Linux device [leukipp/touchkio](https://github.com/leukipp/touchkio) ☆`1,740`
-1. Estimates power and energy without a plug [bramstroker/homeassistant-powercalc](https://github.com/bramstroker/homeassistant-powercalc) ☆`1,699`
+1. Estimates power and energy without a plug [bramstroker/homeassistant-powercalc](https://github.com/bramstroker/homeassistant-powercalc) ☆`1,700`
 1. ESP32 nodes for indoor positioning [ESPresense/ESPresense](https://github.com/ESPresense/ESPresense) ☆`1,689`
 1. Control devices by mapping them onto an SVG [ExperienceLovelace/ha-floorplan](https://github.com/ExperienceLovelace/ha-floorplan) ☆`1,688`
 1. TRV using a room sensor, with open-window shutoff [KartoffelToby/better_thermostat](https://github.com/KartoffelToby/better_thermostat) ☆`1,653`
 1. Cloudflare tunnel for remote access, no open ports [homeassistant-apps/app-cloudflared](https://github.com/homeassistant-apps/app-cloudflared) ☆`1,612`
 1. 3D floor plan you draw and control [Mastershort/neonplan3d](https://github.com/Mastershort/neonplan3d) ☆`1,606`
 1. Detects cycles, names the program, and estimates time left [3dg1luk43/ha_washdata](https://github.com/3dg1luk43/ha_washdata) ☆`1,599`
-1. Asks a vision model about cameras, images, and video [valentinfrlch/ha-llmvision](https://github.com/valentinfrlch/ha-llmvision) ☆`1,560`
+1. Asks a vision model about cameras, images, and video [valentinfrlch/ha-llmvision](https://github.com/valentinfrlch/ha-llmvision) ☆`1,561`
 1. Personal config with 500+ automations [geekofweek/homeassistant](https://github.com/geekofweek/homeassistant) ☆`1,493`
-1. Importable automation blueprints, maintained as a set [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,491`
+1. Importable automation blueprints, maintained as a set [EPMatt/awesome-ha-blueprints](https://github.com/EPMatt/awesome-ha-blueprints) ☆`1,492`
 1. OpenAI agent that calls services [jekalmin/extended_openai_conversation](https://github.com/jekalmin/extended_openai_conversation) ☆`1,466`
-1. Calendar card with four layouts and a visual editor [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) ☆`1,452`
+1. Calendar card with four layouts and a visual editor [alexpfau/calendar-card-pro](https://github.com/alexpfau/calendar-card-pro) ☆`1,453`
 1. UI and API to train and run facial recognition [jakowenko/double-take](https://github.com/jakowenko/double-take) ☆`1,451`
 1. Vacuum maps [PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) ☆`1,444`
 1. Personal mobile-first dashboard, shared as-is [Clooos/Home-Assistant-Mobile-First](https://github.com/Clooos/Home-Assistant-Mobile-First) ☆`1,402`
 1. Frigate sensors, cameras, and media browser [blakeblackshear/frigate-hass-integration](https://github.com/blakeblackshear/frigate-hass-integration) ☆`1,354`
-1. Virtual thermostat for windows, motion, and presence [jmcollin78/versatile_thermostat](https://github.com/jmcollin78/versatile_thermostat) ☆`1,352`
+1. Virtual thermostat for windows, motion, and presence [jmcollin78/versatile_thermostat](https://github.com/jmcollin78/versatile_thermostat) ☆`1,353`
 1. LG ThinQ air, laundry, and kitchen devices [ollo69/ha-smartthinq-sensors](https://github.com/ollo69/ha-smartthinq-sensors) ☆`1,335`
-1. Links multiple home-assistant instances [custom-components/remote_homeassistant](https://github.com/custom-components/remote_homeassistant) ☆`1,312`
+1. Links multiple home-assistant instances [custom-components/remote_homeassistant](https://github.com/custom-components/remote_homeassistant) ☆`1,313`
 1. Shows the battery level of devices [maxwroc/battery-state-card](https://github.com/maxwroc/battery-state-card) ☆`1,308`
-1. Edits device schedules for the scheduler component [nielsfaber/scheduler-card](https://github.com/nielsfaber/scheduler-card) ☆`1,305`
+1. Edits device schedules for the scheduler component [nielsfaber/scheduler-card](https://github.com/nielsfaber/scheduler-card) ☆`1,307`
 1. Connects Haier smart-home devices [banto6/haier](https://github.com/banto6/haier) ☆`1,295`
 1. Reads a meter pulse LED with an ESPHome sensor [klaasnicolaas/home-assistant-glow](https://github.com/klaasnicolaas/home-assistant-glow) ☆`1,289`
-1. Shows and controls a robot vacuum [denysdovhan/vacuum-card](https://github.com/denysdovhan/vacuum-card) ☆`1,278`
+1. Shows and controls a robot vacuum [denysdovhan/vacuum-card](https://github.com/denysdovhan/vacuum-card) ☆`1,279`
 1. Controls how cards are placed on a view [thomasloven/lovelace-layout-card](https://github.com/thomasloven/lovelace-layout-card) ☆`1,270`
-1. Tracks battery type, last replacement, and low level [andrew-codechimp/HA-Battery-Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) ☆`1,261`
+1. Tracks battery type, last replacement, and low level [andrew-codechimp/HA-Battery-Notes](https://github.com/andrew-codechimp/HA-Battery-Notes) ☆`1,262`
 1. Live camera view, with clips and snapshots [dermotduffy/advanced-camera-card](https://github.com/dermotduffy/advanced-camera-card) ☆`1,253`
 1. Power flow card, extended from the official one [flixlix/power-flow-card-plus](https://github.com/flixlix/power-flow-card-plus) ☆`1,239`
-1. OpenID Connect authentication provider [christiaangoossens/hass-oidc-auth](https://github.com/christiaangoossens/hass-oidc-auth) ☆`1,225`
+1. OpenID Connect authentication provider [christiaangoossens/hass-oidc-auth](https://github.com/christiaangoossens/hass-oidc-auth) ☆`1,226`
 1. Python automations, with state bound to variables [custom-components/pyscript](https://github.com/custom-components/pyscript) ☆`1,208`
 1. Visual editor for ESPHome, e-paper, and HTTP displays [koosoli/ESPHomeDesigner](https://github.com/koosoli/ESPHomeDesigner) ☆`1,183`
 1. Anker Solix batteries and inverters via the Anker cloud [thomluther/ha-anker-solix](https://github.com/thomluther/ha-anker-solix) ☆`1,157`
 1. Brand icons you call with the phu: prefix [elax46/custom-brand-icons](https://github.com/elax46/custom-brand-icons) ☆`1,144`
-1. Remotes drawn to look like the physical ones [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,136`
+1. Remotes drawn to look like the physical ones [PRProd/HA-Firemote](https://github.com/PRProd/HA-Firemote) ☆`1,137`
+1. Controls local evcc solar charging for an EV [marq24/ha-evcc](https://github.com/marq24/ha-evcc) ☆`1,132`
 1. Exposes Home Assistant devices to Alice and Marusia [dext0r/yandex_smart_home](https://github.com/dext0r/yandex_smart_home) ☆`1,120`
-1. Frosted glass theme in light or dark [wessamlauf/homeassistant-frosted-glass-themes](https://github.com/wessamlauf/homeassistant-frosted-glass-themes) ☆`1,119`
-1. Controls local evcc solar charging for an EV [marq24/ha-evcc](https://github.com/marq24/ha-evcc) ☆`1,119`
+1. Frosted glass theme in light or dark [wessamlauf/homeassistant-frosted-glass-themes](https://github.com/wessamlauf/homeassistant-frosted-glass-themes) ☆`1,120`
 1. Replays lights and covers from past days [slashback100/presence_simulation](https://github.com/slashback100/presence_simulation) ☆`1,112`
 
 
@@ -1317,17 +1318,20 @@ The list selects live projects by topic and activity. Repository code, dependenc
 
 > Updated in the last two months, and still under the star threshold. Newest first.
 
+1. Met.no Nowcast component for Home Assistant [toringer/home-assistant-metnowcast](https://github.com/toringer/home-assistant-metnowcast) ☆`13`
+1. Hella ONYX covers, lights, and sensors [muhlba91/onyx-homeassistant-integration](https://github.com/muhlba91/onyx-homeassistant-integration) ☆`13`
+1. G90 panels sold as Golden Security, PST, and Kerui [hostcc/hass-gs-alarm](https://github.com/hostcc/hass-gs-alarm) ☆`7`
 1. Tekmar thermostats, setpoints, and snowmelt [WillCodeForCats/tekmar-482](https://github.com/WillCodeForCats/tekmar-482) ☆`11`
-1. JDownloader downloads, speed limit, play, and pause [Nyaran/myjdownloader-card](https://github.com/Nyaran/myjdownloader-card) ☆`14`
+1. Mastertherm air, ground, and water heat pumps [sHedC/homeassistant-mastertherm](https://github.com/sHedC/homeassistant-mastertherm) ☆`8`
 1. Meter readings from an EMU M-Bus Center [redlukas/emu_mbus_center](https://github.com/redlukas/emu_mbus_center) ☆`5`
+1. ESPHome schedule whose time can change [hostcc/esphome-component-dynamic-on-time](https://github.com/hostcc/esphome-component-dynamic-on-time) ☆`9`
+1. GCE Eco-devices RT2 meters, prices, and relays [pcourbin/ecodevices_rt2](https://github.com/pcourbin/ecodevices_rt2) ☆`12`
+1. JDownloader downloads, speed limit, play, and pause [Nyaran/myjdownloader-card](https://github.com/Nyaran/myjdownloader-card) ☆`14`
 1. My configuration for my Smart Home's setup [rwarner/Home-Assistant-Config](https://github.com/rwarner/Home-Assistant-Config) ☆`10`
 1. Oclean brush battery, sessions, and settings [dzikus/esphome-oclean](https://github.com/dzikus/esphome-oclean) ☆`4`
 1. Reads an Omron blood pressure cuff over BLE [dzikus/esphome-omron](https://github.com/dzikus/esphome-omron) ☆`5`
 1. XBOT scooter telemetry and settings over BLE [dzikus/esphome-xbot](https://github.com/dzikus/esphome-xbot) ☆`1`
 1. Fiido ebike battery and controls over BLE [dzikus/esphome-fiido-bms](https://github.com/dzikus/esphome-fiido-bms) ☆`7`
-1. Hella ONYX covers, lights, and sensors [muhlba91/onyx-homeassistant-integration](https://github.com/muhlba91/onyx-homeassistant-integration) ☆`13`
-1. ESP32 SIP phone with calls and optional video [n-IA-hane/esphome-voip-stack](https://github.com/n-IA-hane/esphome-voip-stack) ☆`15`
-1. G90 panels sold as Golden Security, PST, and Kerui [hostcc/hass-gs-alarm](https://github.com/hostcc/hass-gs-alarm) ☆`7`
 1. Sentiotec sauna over RS-485 [astrandb/sentio](https://github.com/astrandb/sentio) ☆`4`
 1. Swedish coastal weather and sea level [astrandb/viva](https://github.com/astrandb/viva) ☆`8`
 1. Clock card with the date and time in kanji [sopelj/lovelace-kanji-clock-card](https://github.com/sopelj/lovelace-kanji-clock-card) ☆`4`
@@ -1354,7 +1358,6 @@ The list selects live projects by topic and activity. Repository code, dependenc
 1. Carbon Intensity UK Sensor for Home Assistant [jscruz/sensor.carbon_intensity_uk](https://github.com/jscruz/sensor.carbon_intensity_uk) ☆`10`
 1. Controls CLAGE DSX Touch through Homeserver [klacol/homeassistant-clage_homeserver](https://github.com/klacol/homeassistant-clage_homeserver) ☆`7`
 1. Shifts an ESPHome light's color with the sun [mdvorak/esphome-adaptive-lighting](https://github.com/mdvorak/esphome-adaptive-lighting) ☆`11`
-1. GCE Eco-devices RT2 meters, prices, and relays [pcourbin/ecodevices_rt2](https://github.com/pcourbin/ecodevices_rt2) ☆`12`
 1. Windcentrale turbine output and news [jobvk/Home-Assistant-Windcentrale](https://github.com/jobvk/Home-Assistant-Windcentrale) ☆`14`
 1. Stores entity states in QuestDB [CM000n/qss](https://github.com/CM000n/qss) ☆`13`
 1. ESPHome lamps, CO2, particles, and miners [andrewjswan/esphome-components](https://github.com/andrewjswan/esphome-components) ☆`4`
@@ -1364,9 +1367,7 @@ The list selects live projects by topic and activity. Repository code, dependenc
 1. Som Energia price, compensation, and tariff period [hectorespert/som-energia-hass](https://github.com/hectorespert/som-energia-hass) ☆`10`
 1. Dutch fuel prices from UnitedConsumers [metbril/home-assistant-brandstofprijzen](https://github.com/metbril/home-assistant-brandstofprijzen) ☆`10`
 1. NAD Multi-room Audio Controller HomeAssistant Integration [Breina/nad_controller](https://github.com/Breina/nad_controller) ☆`2`
-1. ESPHome schedule whose time can change [hostcc/esphome-component-dynamic-on-time](https://github.com/hostcc/esphome-component-dynamic-on-time) ☆`9`
 1. Shows MOOX vehicles on the map and geofence alerts [moox-it/hass-moox-track](https://github.com/moox-it/hass-moox-track) ☆`2`
-1. Integration for bin/waste collection by acv-groep [Cadsters/acv-hass-component](https://github.com/Cadsters/acv-hass-component) ☆`5`
 
 
 
